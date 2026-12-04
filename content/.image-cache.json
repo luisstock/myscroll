@@ -644,5 +644,9 @@
   "og:https://www.nit.pt/comida/restaurantes/um-restaurante-portugues-um-wine-bar-e-omakase-as-novidades-do-ritz-lisboa": {
     "url": "https://www.nit.pt/wp-content/plugins/madmen-opengraph-image-v2/madmen-opengraph-image.php?post_id=1735156&ts=20261128121125",
     "credit": "www.nit.pt"
+  },
+  "v2:en:Turf_maze": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg/500px-The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg"
   }
 }

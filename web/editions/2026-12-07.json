@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-07",
+  "number": 33,
+  "items": [
+    {
+      "id": "til-thunder-holes-steel-balls-and-a-secret-roman-tem",
+      "topic": "til",
+      "sub": "cracked",
+      "kind": "news",
+      "published": "2026-12-05",
+      "style": "cracked",
+      "tags": [
+        "architecture",
+        "oddities",
+        "travel"
+      ],
+      "title": "Thunder holes, steel balls, and a secret Roman temple in a mall",
+      "snippet": "From an acoustic natural wonder in Maine to a shopping mall built right over ancient Roman ruins, here are some of the most fascinating places discovered and shared by travelers recently.",
+      "body": [
+        "Atlas Obscura compiles a running map of the world's most wondrous and surprising destinations, driven by a community of curious travelers. Among their top-viewed pages are strange geological anomalies, hidden history, and questionable public art.",
+        "Take Thunder Hole in Maine, a natural rock formation that produces a booming, thunder-like sound alongside 40-foot water sprays, or Mainz in Germany, where builders simply integrated an ancient Roman temple into the structure of a brand-new shopping mall.",
+        "Other notable spots include a fairy-tale palace in Poland tied to Templar legends and a controversial $600,000 pile of stainless-steel balls in Edmonton known as the Talus Dome."
+      ],
+      "more": [
+        "The charm of these community-sourced locations lies in how they blend everyday modern life with bizarre pockets of history or raw natural phenomena. For instance, the Saugerties Lighthouse in New York has quietly guided ships away from the shallows of the Hudson River since 1869, functioning today as both a living museum and a cozy bed and breakfast.",
+        "Further afield, places like the Duong Long Cham Towers in Vietnam rise unexpectedly from rural landscapes, showcasing breathtaking architectural feats from centuries past. In Bosnia and Herzegovina, the emerald-green Buna River squeezes through a narrow limestone channel before merging with the Neretva River, creating a violent, vivid display of natural power.",
+        "Meanwhile, some entries spark local debate rather than universal awe. Edmonton's Talus Dome, composed of 1,000 stacked stainless-steel spheres, proved to be an expensive talking point for taxpayers who questioned the hefty six-figure price tag.",
+        "Whether it is an underground Roman sanctuary preserved beneath retail stores or remote coastal lighthouses weathering the centuries, these locations remind travelers that startling history and bizarre geography are often hiding in plain sight."
+      ],
+      "source": {
+        "id": "atlas-obscura",
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/articles/the-top-10-new-place-pages-of-2026"
+      },
+      "lang": "en",
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "til-keeping-gilded-age-mansions-alive-in-the-21st-ce",
+      "topic": "til",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "explainer",
+      "tags": [
+        "architecture",
+        "history",
+        "design"
+      ],
+      "title": "Keeping Gilded Age Mansions Alive in the 21st Century",
+      "snippet": "Maintaining Fifth Avenue palaces and coastal Rhode Island summer cottages takes a lot more than backroom railroad deals.",
+      "body": [
+        "Gilded Age estates from New York to Rhode Island still welcome visitors today, but keeping these mahogany-paneled mansions standing requires serious modern adaptation. Whether dealing with coastal erosion or strict humidity control for priceless art, preserving these historical relics is a delicate balancing act.",
+        "At Rough Point in Newport, Rhode Island, stewards face relentless ocean storms and rising sea levels. Built between 1887 and 1892, the estate famously survived Hurricane Bob in 1991 when eccentric heiress Doris Duke sheltered her two Bactrian camels inside the glass solarium.",
+        "Today, the property combines shoreline upkeep with creative programming, such as sustainable fashion exhibits drawn from Duke's personal wardrobe, to fund its ongoing preservation."
+      ],
+      "more": [
+        "Further north on Manhattan's Fifth Avenue, the preservation challenges shift from hurricanes to climate control. The Frick Collection, constructed between 1913 and 1914 for industrialist Henry Clay Frick, recently underwent a multi-year, $220 million renovation and expansion to modernize its infrastructure.",
+        "Behind the classical limestone facade, conservators at the revamped Sherman Fairchild Center for Art Conservation work to protect masterpieces by Rembrandt, Turner, and Bellini. This required replacing aging steam heating systems with precise climate and UV controls, alongside installing a dedicated art elevator to safely move fragile pieces between floors.",
+        "Unlike the stark white, minimalist cubes that define much of the modern art world, the Frick offers visitors a chance to view world-class collections inside pristinely preserved historical suites, grand Italian marble staircases, and a lush, glass-enclosed Garden Court centered around a rushing fountain.",
+        "By blending historic architecture with 21st-century conservation science, these estates manage to escape the fate of becoming mere ruins, offering a tangible glimpse into an over-the-top era of American history."
+      ],
+      "source": {
+        "id": "mental-floss",
+        "name": "Mental Floss",
+        "url": "https://www.mentalfloss.com/culture/architecture/gilded-age-mansion-preservation?utm_source=RSS"
+      },
+      "wiki": "The_Frick_Collection",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/til-keeping-gilded-age-mansions-alive-in-the-21st-ce.jpg",
+        "credit": "www.mentalfloss.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "motion-prand-s-fuzzy-spiders-suffer-a-romantic-disaster",
+      "topic": "motion",
+      "sub": "inspiration",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "news",
+      "tags": [
+        "3d-animation",
+        "character-design",
+        "motion-graphics",
+        "simulation"
+      ],
+      "title": "PRAND’s Fuzzy Spiders Suffer a Romantic Disaster in 'Love In The Air'",
+      "snippet": "Tbilisi studio PRAND delivers a charmingly awkward 3D short about spider courtship, built with a tactile stop-motion aesthetic and dedicated web simulations.",
+      "body": [
+        "In their short film Love In The Air, Tbilisi-based studio PRAND crafts a tactile world for a grand romantic gesture that goes horribly wrong. The story follows a fuzzy blue spider wearing a top hat and mustache as he crosses the forest floor with a flower bouquet for his love interest.",
+        "When nerves get the better of the suitor, a cloud of gas ruins the moment and launches him flying into the trees. Designed like miniature physical toys, the short pairs playful character design with clever technical touches to bring the miniature setting to life."
+      ],
+      "more": [
+        "To achieve the short’s distinctive aesthetic, PRAND designed the characters with round, furry bodies, pipe-cleaner legs, and button eyes. The team aimed for a stop-motion look despite working in 3D, striking a balance between stylized character design and a miniature environment filled with varying levels of plant realism.",
+        "The production workflow relied on a 2D FX animatic created by Nikolay Shikhachevskiy to guide the timing and humor before full character animation began under animators Alexandra Limina and Lena Marchenko.",
+        "One of the film's standout technical elements arrives at the end: a spiderweb intricate enough to spell out 'I love you' with a heart shape replacing the middle word. The web was initially hand-drawn frame by frame in 2D to refine its shape and timing during pre-visualization.",
+        "From the animatic draft, the finale was constructed in 3D using a custom web simulation developed specifically for the short by CG specialist Misha Kirshov. Sound design and music by Ilia Shibanov completed the physical, comedic tone of the piece."
+      ],
+      "source": {
+        "id": "motionographer",
+        "name": "Motionographer",
+        "url": "https://motionographer.com/quickie/prand-love-in-the-air/"
+      },
+      "wiki": "Spider_web",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/motion-prand-s-fuzzy-spiders-suffer-a-romantic-disaster.png",
+        "credit": "motionographer.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "motion-artful-being-animates-boolean-logic-through-vict",
+      "topic": "motion",
+      "sub": "inspiration",
+      "kind": "news",
+      "published": "2026-12-04",
+      "style": "explainer",
+      "tags": [
+        "2d-animation",
+        "collage",
+        "stop-motion",
+        "bbc"
+      ],
+      "title": "Artful Being Animates Boolean Logic Through Victorian Collage",
+      "snippet": "Artist Amy Tibbles uses paper cut-outs, inky drawings, and stop-motion pacing to explain how George and Mary Boole laid the groundwork for modern computing.",
+      "body": [
+        "Every digital computer relies on logic symbols devised by a self-taught Victorian mathematician. In a five-minute film titled 'The deceptively simple power of Boolean logic' for BBC Ideas, studio Artful Being traces George Boole’s mathematical system from paper to modern algorithms.",
+        "Directed and animated by Amy Tibbles, the short also spotlights his wife Mary Boole for her role in popularizing his work. The aesthetic captures the feeling of turning pages in an old Victorian notebook filled with ink sketches and paper ephemera."
+      ],
+      "more": [
+        "Commissioned alongside the Royal Society and narrated by Dr Katie Steckles, the project required a visual approach rooted firmly in the Victorian and Edwardian eras. Producer Bethan Jinkinson sought a tactile look built around vintage photography, paper textures, and historical print.",
+        "Amy Tibbles developed the art direction around cut-out collage elements and ink drawings, animating the piece using traditional stop-motion techniques and rhythms. The goal was to visual aid complex theoretical logic, showing how symbolic math connects directly to traffic lights, circuit boards, and search engines.",
+        "Creative director Bill Elliott and producer Emma Burch guided the Artful Being team, while James Rogers created an evocative sound design to complement the paper textures and historical setting.",
+        "By combining collage aesthetics with clear narrative motion, the piece demonstrates how editorial motion design can turn abstract mathematical history into an engaging visual narrative."
+      ],
+      "source": {
+        "id": "motionographer",
+        "name": "Motionographer",
+        "url": "https://motionographer.com/news/artful-being-bbc-ideas-boolean-logic-george-mary-boole/"
+      },
+      "wiki": "Boolean_algebra",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/motion-artful-being-animates-boolean-logic-through-vict.jpg",
+        "credit": "motionographer.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "books-how-the-telephone-rewired-human-consciousness-an",
+      "topic": "books",
+      "sub": "science",
+      "kind": "evergreen",
+      "published": "2026-12-06",
+      "style": "book",
+      "tags": [
+        "technology",
+        "history",
+        "mind",
+        "communication"
+      ],
+      "title": "How the Telephone Rewired Human Consciousness and Society",
+      "snippet": "Long before computers and AI, the telephone reshaped space, time, and human habits, proving that communication tools actively alter how we think and relate to one another.",
+      "body": [
+        "In 'The Telephone: A New History', James Gleick explores how the simple act of connecting voices across distances permanently altered human consciousness long before the digital age arrived.",
+        "The book reveals that technology is never just a neutral tool. It acts as a container of our priorities and self-image, quietly embedding itself into the fabric of daily life while rewiring the social organism."
+      ],
+      "source": {
+        "id": "marginalian",
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/06/telephone-james-gleick/"
+      },
+      "wiki": "Telephone",
+      "lang": "en",
+      "book": {
+        "title": "The Telephone: A New History",
+        "author": "James Gleick",
+        "lessons": [
+          {
+            "title": "Technology is never neutral",
+            "text": "Every communication technology carries our priorities and reshapes how we act and think. The paradox of the telephone was its plainness, hiding in the background while changing everything around it."
+          },
+          {
+            "title": "Metaphors help us grasp novelty",
+            "text": "In the face of incomprehensible novelty, people turn to metaphor to make sense of new technology. Early users conceptualized the telephone as a highway, a reservoir, a noble tree, or a central nervous system."
+          },
+          {
+            "title": "Space and time were permanently folded",
+            "text": "By eliminating physical proximity as a requirement for real-time contact, the telephone accelerated human expectations, shifting society from waiting weeks for letters to expecting immediate connection."
+          },
+          {
+            "title": "Inventions reshape society and work",
+            "text": "The telephone enabled the growth of cities and suburbs while bringing a generation of women into the workforce for the first time as switchboard operators, permanently altering social structures."
+          }
+        ],
+        "takeaway": "Pay attention to a seamless technology you use every day and notice how it subtly dictates your immediate expectations and social habits.",
+        "forWho": "Anyone curious about tech history, human psychology, and how tools shape society."
+      },
+      "image": {
+        "src": "editions/2026-12-07/books-how-the-telephone-rewired-human-consciousness-an.jpg",
+        "credit": "www.themarginalian.org"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "ideas-borders-don-t-just-mark-territory-they-manufactu",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "idea",
+      "tags": [
+        "politics",
+        "human-rights",
+        "sovereignty",
+        "borders"
+      ],
+      "title": "Borders don't just mark territory; they manufacture the category of the refugee",
+      "snippet": "Displacement is natural, but turning displaced people into legal anomalies is a specific creation of the modern state.",
+      "body": [
+        "While human and animal movement across the planet has existed for millennia, modern state apparatuses have turned movement into something that requires sovereign permission. As writer Willow Defebaugh notes: 'Migration is natural. Only humans criminalise it.'",
+        "By defining who belongs inside a border as a citizen, states automatically create the category of the outsider. When displaced people arrive seeking safety, the state uses their vulnerability to perform authority—either through legal inclusion or aggressive detention.",
+        "Recognizing this helps shift how we view migration: rather than seeing refugees as an unprecedented crisis, we can see them as a direct product of a political system built on state control."
+      ],
+      "more": [
+        "The modern international legal framework surrounding refugees, including the 1951 Refugee Convention, was created to restore order in post-WWII Europe. It defined a refugee as someone outside their country of origin fleeing a well-founded fear of persecution.",
+        "While intended as a humanitarian safeguard, this framework contains an inherent paradox: it relies on sovereign states to grant rights to people who have lost state protection. The condition of being a refugee is therefore continuously defined and governed by the very state system that produced their exile.",
+        "Across the world, state responses to displaced people alternate between displays of humanitarian benevolence and militarized exclusion. In both cases, the refugee remains an object of state policy rather than an autonomous actor with an inherent right to move.",
+        "Rethinking belonging means looking past the assumption that rights must flow strictly from national citizenship, acknowledging that human mobility long predates the draw of national boundaries."
+      ],
+      "source": {
+        "id": "aeon",
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/deciding-who-belongs-is-not-a-states-prerogative"
+      },
+      "wiki": "Refugee",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/ideas-borders-don-t-just-mark-territory-they-manufactu.jpg",
+        "credit": "aeon.co"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "ideas-gaslighting-works-because-our-perception-of-real",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "idea",
+      "tags": [
+        "psychology",
+        "neuroscience",
+        "gaslighting",
+        "cognition"
+      ],
+      "title": "Gaslighting works because our perception of reality relies on trust",
+      "snippet": "Gaslighting isn't just emotional manipulation; it actively hijacks the social mechanisms your brain uses to construct reality.",
+      "body": [
+        "Human cognition is fundamentally social: we don't construct our understanding of reality entirely on our own. Instead, as psychologists Jennifer Bartz, Suzanne Wood, and their team explain, our sense of truth and self is co-created with people we trust.",
+        "Gaslighting exploits this reliance. When a trusted partner insists a conversation never happened, your brain's social verification systems take their feedback seriously. Over time, this systematically undermines your confidence in your own memory and perception.",
+        "To protect your autonomy, recognize that trust should not require surrendering your internal evidence. When a discrepancy arises, ground yourself in written notes, objective records, or input from independent external friends."
+      ],
+      "more": [
+        "For decades, gaslighting was treated largely as a clinical or psychodynamic concept rather than a precise subject of cognitive neuroscience. However, modern researchers are using frameworks like prediction-error minimisation (PEM) to map out how it alters the brain's processing of information.",
+        "The brain cannot process every sensory detail in real time, so it continuously relies on internal predictions about the world. When a gap occurs between what we expect and what happens, the brain generates a 'prediction error' and adjusts its mental model. In healthy social interactions, feedback from trusted people helps fine-tune these models.",
+        "When an abuser deliberately distorts feedback—insisting you forgot an event or misinterpreted a plain statement—they exploit this prediction system. Because you trust the source, your brain treats their version as high-value input, forcing you to adjust your internal model away from your own primary sensory evidence.",
+        "Understanding this cognitive loop helps explain why even highly intelligent, grounded individuals can succumb to gaslighting. It is not a failure of logic, but a consequence of the brain using its normal social machinery in an environment of corrupted trust."
+      ],
+      "source": {
+        "id": "psyche",
+        "name": "Psyche",
+        "url": "https://psyche.co/ideas/the-neuroscience-of-how-gaslighting-makes-you-doubt-your-own-mind"
+      },
+      "wiki": "Gaslighting",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/ideas-gaslighting-works-because-our-perception-of-real.jpg",
+        "credit": "psyche.co"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "f1-bmw-and-porsche-double-down-on-racing-after-indu",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "news",
+      "tags": [
+        "porsche",
+        "bmw",
+        "motorsport"
+      ],
+      "title": "BMW and Porsche double down on racing after industry exits",
+      "snippet": "German automotive giants BMW and Porsche reaffirm their long-term commitment to motorsport.",
+      "body": [
+        "Following unexpected motorsport withdrawals across the broader automotive industry, Porsche and BMW have forcefully reaffirmed their dedication to racing. Both brands stressed that track programs remain vital development laboratories rather than mere marketing exercises.",
+        "Speaking at end-of-year celebrations, board members and executives highlighted how racing directly feeds into road car innovation, sustainability initiatives, and corporate culture."
+      ],
+      "more": [
+        "At BMW's 'Night of Trophies', development board member Joachim Post and BMW M boss Frank van Meel emphasized that motorsport is encoded into the brand's DNA. Van Meel pointed to practical trickle-down tech, such as natural flax fibers tested on race variants of the M4 GT4, which are slated for series production in upcoming M3 models.",
+        "Meanwhile, Porsche used its 'Night of Champions' gala to reiterate its foundational reliance on racing. CEO Michael Leiters noted that racing validates the durability and performance of road cars while instilling a precise, determined mindset throughout the company.",
+        "Despite challenging macroeconomic headwinds, both manufacturers underlined the stability provided by customer racing programs, ensuring that racing remains heavily integrated into their future vehicle pipelines despite upcoming management transitions and evolving regulations."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/wec/news/bmw-and-porsche-issue-clear-commitment-to-motorsport-after-stellantis-exit/10881185/"
+      },
+      "wiki": "Porsche_in_motorsport",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/f1-bmw-and-porsche-double-down-on-racing-after-indu.jpg",
+        "credit": "www.motorsport.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "f1-audi-plots-a-complete-engine-redesign-for-a-2030",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "explainer",
+      "tags": [
+        "f1",
+        "audi"
+      ],
+      "title": "Audi plots a complete engine redesign for a 2030 title charge",
+      "snippet": "Mattia Binotto reveals Audi is sacrificing part of 2027 to build a brand new power unit concept for 2028.",
+      "body": [
+        "Audi's debut Formula 1 season exposed a glaring weakness in their factory power unit, which lagged significantly behind benchmark rivals like Red Bull. Team boss Mattia Binotto has laid out a pragmatic long-term roadmap to close that gap.",
+        "Rather than attempting incremental fixes, Audi has initiated a full redesign of its engine and powertrain package, targeting a more competitive car for the 2028 season as they build toward a championship challenge in 2030."
+      ],
+      "more": [
+        "Audi finished their debut campaign eighth in the constructors' standings with 29 points, hindered by an internal power unit estimated to be over 4% down on ICE power compared to the leaders. Binotto noted that standard in-season development would not be enough to bridge such a performance deficit.",
+        "Consequently, the team has chosen to sacrifice portions of their 2027 development cycle to focus on a completely revised concept for 2028, which will overhaul the hybrid system, gearbox, and engine layout. Binotto stressed the importance of managing expectations, noting that Hinwil remains an active construction site as the team scales up its infrastructure.",
+        "Looking further ahead, Binotto emphasized that the long journey to the front must also include securing a customer team by 2030, when sport regulations begin capping power unit supplies."
+      ],
+      "source": {
+        "id": "f1-autosport",
+        "name": "Autosport",
+        "url": "https://www.autosport.com/f1/news/audi-to-build-new-engine-for-f1-2028-amid-plan-to-become-title-contender-in-2030/10881312/"
+      },
+      "wiki": "Audi_in_Formula_One",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/f1-audi-plots-a-complete-engine-redesign-for-a-2030.jpg",
+        "credit": "www.autosport.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    },
+    {
+      "id": "f1-nico-rosberg-highlights-f1-2026-regulation-winne",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-07",
+      "style": "news",
+      "tags": [
+        "f1",
+        "mercedes"
+      ],
+      "title": "Nico Rosberg highlights F1 2026 regulation winners and losers",
+      "snippet": "Nico Rosberg analyzes how the 2026 technical overhaul shifted the grid and warns Mercedes about their development rate.",
+      "body": [
+        "Formula 1's 2026 technical regulations completely shuffled the competitive order, creating unexpected winners and losers among the grid's elite drivers. According to Nico Rosberg, cars that demand precision on a knife's edge have revived drivers like Lewis Hamilton while hindering others.",
+        "Reflecting on the standings, rookie sensation Andrea Kimi Antonelli surged to the world championship, while established names like Oscar Piastri and George Russell struggled to adapt to the new handling characteristics."
+      ],
+      "more": [
+        "Speaking on the Sky Sports F1 Show, Rosberg pointed out that 2025's extreme one-lap cars allowed Max Verstappen to extract a massive qualifying advantage, a dynamic that softened significantly under the 2026 rules. Kimi Antonelli bounced back from a difficult previous year to take the title with 442 points and 10 wins, while Lewis Hamilton finished fifth and comfortably ahead of his Ferrari teammate Charles Leclerc.",
+        "Conversely, defending champion Lando Norris slipped to fourth, and Russell finished a distant 148 points behind Antonelli. Piastri saw the steepest drop, plunging from third in the standings down to seventh.",
+        "Beyond individual performances, Rosberg issued a blunt warning regarding Mercedes' trajectory. Despite kicking off the season with a dominant streak, the team's development rate stalled in the autumn. Toto Wolff previously confirmed that resources were shifted toward the 2027 car before the summer break, leaving open the question of whether Brackley is simply playing a long game or falling behind rivals like Red Bull."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/rosberg-names-f1s-biggest-2026-regulation-winners-and-losers-and-warns-mercedes-development-rate-is/10879857/"
+      },
+      "wiki": "Formula_One",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-07/f1-nico-rosberg-highlights-f1-2026-regulation-winne.jpg",
+        "credit": "www.motorsport.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-07"
+    }
+  ]
+}

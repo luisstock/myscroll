@@ -648,5 +648,13 @@
   "v2:en:Turf_maze": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg/500px-The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:The_Breamore_Mizmaze_-_geograph.org.uk_-_24118.jpg"
+  },
+  "v2:en:Kopitiam": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/CoffeeShopSG.JPG/1280px-CoffeeShopSG.JPG?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:CoffeeShopSG.JPG"
+  },
+  "v2:en:Artificial_neural_network": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Neuron3.png/330px-Neuron3.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Neuron3.png"
   }
 }

@@ -656,5 +656,13 @@
   "v2:en:Artificial_neural_network": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Neuron3.png/330px-Neuron3.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:Neuron3.png"
+  },
+  "v2:en:Black_Madonna": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Czestochowska.jpg/500px-Czestochowska.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Czestochowska.jpg"
+  },
+  "v2:en:Boolean_algebra": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/DeMorganGates.GIF/500px-DeMorganGates.GIF?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:DeMorganGates.GIF"
   }
 }

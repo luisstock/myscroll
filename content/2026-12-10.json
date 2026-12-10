@@ -1,0 +1,1017 @@
+{
+  "date": "2026-12-10",
+  "number": 36,
+  "longread": {
+    "id": "design-why-adult-animation-stopped-playing-it-safe",
+    "topic": "design",
+    "kind": "longread",
+    "published": "2026-12-10",
+    "style": "story",
+    "tags": [
+      "animation",
+      "character-design",
+      "tv-production",
+      "art-direction"
+    ],
+    "title": "Why adult animation stopped playing it safe",
+    "snippet": "From the 'bean mouth' debate to puppet-rigged animal shelters, animators explain why prime-time cartoons are suddenly leaning into gritty draftsmanship and maximalism.",
+    "body": [
+      "A decade ago, adult television animation felt largely locked into a familiar, minimalist pattern: clean lines, simplified shapes, and flat prime-time stylization. Today, the medium is undergoing a sharp shift toward maximalism. Modern animators and art directors are trading sparse layouts for dense, naturalistic worlds, pairing gritty draftsmanship with an audience that has become surprisingly literate in design choices.",
+      "This shift is visible in projects like Adult Swim’s 'Common Side Effects', a series chronicling the discovery of a cure-all mushroom and the corporate conspiracy to bury it. Rather than relying on standard cartoon visual shorthand, the series relies on intentional tension: oversized heads with tiny hands and faces set against painterly, realistic backgrounds. Art director Vincent Tsui notes that while the cast appears deceptively cartoony at first glance, the designs are difficult to draw and demand serious drafting chops to convey layered human emotion.",
+      "Much of this visual ambition stems from studios taking cues from the online indie community. As art director Jake Reeves explains, today’s viewers and creators alike draw inspiration from global sources—blending early rubber hose animation, Japanese anime, and Franco-Belgian bande dessinée. At the same time, audiences have begun openly critiquing industry trends like the rounded 'bean mouth' style, pushing artists to abandon cookie-cutter formulas and bring cinematic, auteur influences to the small screen.",
+      "To make these characters feel grounded, studios are rewriting how design pipelines function. At Green Street Pictures, the studio behind 'Common Side Effects', supervising director Benjy Brooke instituted a rule: characters are discovered through reference, not idealized sketches. Lead character designer Alejandra Guevara Cervera had artists study real-world video and photography so the cast reflected irregular anatomy, posture, and facial features. Instead of smoothing away oddities during production, the team made an explicit effort to preserve those quirks across every turnaround sheet.",
+      "Technical constraints inside studio software have also pushed artists to invent rigorous new visual rules. Working on Amazon Studios’ comedy 'Kevin'—set in an animal shelter and co-created by Aubrey Plaza and Joe Wengert—Jake Reeves had to translate filmmaker Daniel C. Katz’s stylized illustrations into digital puppet rigs. The challenge was building 2D rigs that could rotate and move as if they were fully formed 3D objects, all while preserving the charm of hand-drawn art inspired by directors like Wes Anderson and Spike Lee.",
+      "To ensure these rigs felt natural rather than stiff, the production team established microscopic visual guidelines. They implemented dynamic line weights that change according to a character's distance from the camera, and codified strict rules for eye proportions. The size of an eye's pupil was measured down to exact percentages of the eyeball: make it slightly too large, and the puppet reads as crazed; too small, and the viewer cannot track the actor’s eye line from a distance.",
+      "Between hyper-specific digital puppet parameters and a renewed respect for messy, human reference, adult animation is moving far past the generic prime-time look. What began as simple gag comedy is transforming into an effortlessly sophisticated craft, driven by teams willing to sweat the smallest details on screen."
+    ],
+    "source": {
+      "id": "creative-bloq",
+      "name": "Creative Bloq",
+      "url": "https://www.creativebloq.com/features/how-adult-animation-got-so-good"
+    },
+    "wiki": "Adult_animation",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/F6g4XEGZgh6PAhFnwPR9aT-1920-80.jpg",
+    "lang": "en"
+  },
+  "items": [
+    {
+      "id": "til-the-croatian-madonna-carving-hidden-in-church-wa",
+      "topic": "til",
+      "sub": "cracked",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "story",
+      "tags": [
+        "croatia",
+        "history",
+        "artifacts"
+      ],
+      "title": "The Croatian Madonna Carving Hidden in Church Walls for Centuries",
+      "snippet": "To protect a wooden 15th-century statue from raids, church caretakers hid it in the walls—so well that they forgot about it twice.",
+      "body": [
+        "In Marija Bistrica, Croatia, the centerpiece of the local basilica is a 15th-century wooden carving of the Virgin Mary and the infant Jesus. It is famous as a Black Madonna, though restoration work eventually revealed that its dark pigment wasn't original.",
+        "Its most unusual feature, however, is its history of repeatedly vanishing inside the very building meant to protect it. Originally kept on nearby Vinski Vrh, it was relocated to the parish church in 1545 to protect it from Ottoman raids—and promptly walled up."
+      ],
+      "more": [
+        "The statue’s caretakers hid the carving so effectively that it stayed buried in masonry for over four decades, finally being rediscovered in 1588.",
+        "Safety concerns returned, however, and the statue was walled up a second time. It took until 1684 for the figure to be located once more, bringing an end to nearly a century of intermittent wall-dwelling.",
+        "Following that second 1684 recovery, pilgrimages to Marija Bistrica took off in earnest and have continued ever since.",
+        "In 1935, pilgrims traveling from Zagreb formally crowned both Mary and the infant Jesus. Today, after centuries of hiding, the restored carving rests above the basilica's main altar in plain view."
+      ],
+      "source": {
+        "id": "atlas-obscura",
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/the-black-madonna-of-marija-bistrica"
+      },
+      "wiki": "Black_Madonna",
+      "lang": "en"
+    },
+    {
+      "id": "til-the-1960-detective-story-solved-purely-with-bool",
+      "topic": "til",
+      "sub": "til",
+      "kind": "news",
+      "published": "2026-12-09",
+      "style": "til",
+      "tags": [
+        "math",
+        "mystery-fiction",
+        "boolean-logic"
+      ],
+      "title": "The 1960 Detective Story Solved Purely with Boolean Algebra",
+      "snippet": "In 1960, an author wrote what might be the only detective fiction where the culprit was cornered using symbolic logic equations.",
+      "body": [
+        "In 1960, Ellery Queen’s Mystery Magazine published John Reese’s short story “The Symbolic Logic of Murder.” It holds a peculiar honor in the crime genre: it appears to be the only detective tale solved entirely through formal, mathematical logic.",
+        "Instead of dusting for fingerprints or interrogating suspects under a bare lightbulb, a Caltech graduate student named Darwin Carlisle simply takes down the established facts of the case, translates them into Boolean algebra, and reduces the mystery mathematically."
+      ],
+      "more": [
+        "Carlisle boils the suspects and their potential actions down to a rigorous algebraic expression: BF̅ + PF̅ + MF̅ = 0.",
+        "By applying formal algebraic rules, he narrows down eleven potential combinations to one solitary surviving scenario: BMF.",
+        "As the student explains in the story, this surviving term is not just possible, but the only true configuration remaining. The logic proves that three individuals—Boyce, Manlo, and Filette—acted together in the murder.",
+        "Because any sum equal to zero requires each component part to equal zero in a binomial system, Carlisle concludes that none of the three can mathematically deny guilt. It remains a uniquely dry, brilliant take on classic whodunits."
+      ],
+      "source": {
+        "id": "futility-closet",
+        "name": "Futility Closet",
+        "url": "https://www.futilitycloset.com/2026/12/09/elementary-4/"
+      },
+      "wiki": "Boolean_algebra",
+      "lang": "en"
+    },
+    {
+      "id": "fun-mrbeast-booked-the-roman-colosseum-and-the-inter",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "cracked",
+      "tags": [
+        "pop-culture",
+        "history",
+        "internet-culture"
+      ],
+      "title": "MrBeast Booked the Roman Colosseum and the Internet Is Furious",
+      "snippet": "No games had been played in Rome's Colosseum in 1,500 years—until a YouTuber brought in a golden stage and 196 contestants.",
+      "body": [
+        "Rome’s Colosseum has seen gladiators, wild beast hunts, and fifteen centuries of quiet archaeological conservation. Now, it can officially add a reality-show obstacle course to its resume. YouTuber Jimmy Donaldson, better known as MrBeast, announced he secured exclusive access to the ancient landmark to shoot the finale of his competition series, Beast Games: World Champions.",
+        "Donaldson posted promotional footage walking through the entirely empty amphitheater, boasting that his production had the site all to themselves. Complete with a golden stage, an orchestra, and contestants from 196 countries competing for a $5 million prize, the announcement instantly touched off an online firestorm.",
+        "Critics accused the production of turning a 2,000-year-old World Heritage site into an ordinary game-show set, with many questioning how Italian authorities could justify renting out such a fragile ruin."
+      ],
+      "more": [
+        "Historical records indicate that the last official games hosted inside the Colosseum occurred around 523 AD under the rule of Theodoric the Great, more than a century after gladiatorial combat was banned by Emperor Honorius. In Donaldson's teaser, he leaned heavily into that timeline, captioning the footage: 'For 1,500 years nobody played games here. UNTIL NOW.'",
+        "The reaction from internet commenters was immediate and largely scathing. Viewers called the shoot a 'desecration' of a fragile ruin, wondering what kind of influence could clear access to a monument where normal tourism is strictly policed. Others pointed out that Donaldson faced similar heat in May 2025 for filming promotional candy stunts at restricted Mayan archaeological sites in Mexico.",
+        "Despite the shock, filming at the Colosseum is not unprecedented. The monument served as a backdrop for classic cinema like Roman Holiday in 1953, and has hosted benefit shows by artists like Paul McCartney, Ray Charles, and Elton John. Management falls under the Parco Archeologico del Colosseo and Italy's Ministry of Culture, which regularly greenlights commercial projects under strict conservation terms to fund site upkeep.",
+        "The behind-the-scenes pitch proved remarkably modern: former crew member Will Squirrels revealed on X that the team gained permission by creating an intensive 14-hour 3D pre-visualization pitch shown to Italy's Prime Minister. Whether historical purists like it or not, the 10-episode tournament airs its ancient Roman arena showdown in early 2027."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/youtuber-mr-beast-accused-desecrating-colosseum-rome/"
+      },
+      "wiki": "Colosseum",
+      "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/cover_image_720_6b1aa316d2111.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "fun-when-ai-menu-art-meets-the-grim-reality-of-takeo",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "artificial-intelligence",
+        "food",
+        "design"
+      ],
+      "title": "When AI Menu Art Meets the Grim Reality of Takeout",
+      "snippet": "Brazilian food photographer Joanna Galvão compared algorithmic delivery photos with real customer orders, and the drop-off is brutal.",
+      "body": [
+        "Online food delivery has always relied on a bit of suspension of disbelief. A photograph styled like a glossy magazine cover usually arrives on your doorstep looking somewhat compressed after a bumpy scooter ride. Lately, though, restaurants have begun skipping kitchens and photographers entirely, generating hyper-idealized dish photos with AI prompts.",
+        "To see just how wide the chasm has grown between prompt and plate, Brazilian food photographer and digital creator Joanna Galvão launched a side-by-side comparison on social media. She paired the AI-crafted catalog pictures restaurants run on delivery apps against real photos posted by paying customers.",
+        "The results are painfully funny: towering, gravity-defying burgers deflate into tired, flat stacks, gleaming sushi rolls lose every ounce of luster, and generous family-sized platters shrink down into sad little foil trays."
+      ],
+      "more": [
+        "Galvão’s side-by-side breakdown struck a nerve after turning into two viral videos. Viewers were quick to recognize the uncanny texture of algorithms that have clearly never handled grease, dough, or actual gravity, producing meals that look more like render passes than anything ever prepared over a flame.",
+        "In Brazil, using AI-generated food photography on menus is currently permitted on the nation's largest delivery platforms. Because kitchens do not face restrictions against deploying generated imagery, smaller joints and ghost kitchens can conjure elaborate, picture-perfect menus in minutes without preparing a single sample dish.",
+        "That regulatory gap has reignited heated discussions around truth in advertising on food apps. While traditional styling tricks and studio lighting pushed the envelope of honesty, they still relied on actual ingredients existing in the real world.",
+        "Now, with fully hallucinated meals acting as store display cases, the surprise waiting inside the paper bag has turned food ordering into an unpredictable game of algorithmic roulette."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/ai-food-ads-vs-reality-joanna-galvao/"
+      },
+      "wiki": "Online_food_ordering",
+      "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/ai-food-ads-vs-reality-joanna-galvao-cover_720.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "motion-zelig-sound-and-the-art-of-scoring-the-locked-ed",
+      "topic": "motion",
+      "sub": "industry",
+      "kind": "news",
+      "published": "2026-12-09",
+      "style": "news",
+      "tags": [
+        "sound-design",
+        "motion-design",
+        "branding",
+        "studios"
+      ],
+      "title": "Zelig Sound and the Art of Scoring the Locked Edit",
+      "snippet": "From an overnight ident pitch won on £500 to scoring Nike and Microsoft, how Zelig Sound made audio the backbone of motion design.",
+      "body": [
+        "Around sixteen years ago, Matthew Wilcock moved into a flat in London Fields only to receive a text message: his audio job was gone. Rather than return to cafe work, he cold-called London production houses, landed an overnight pitch for the BAFTA award idents, and walked away with £500. Alongside co-founder Aleah Morrison-Basu, that leap paved the way for Zelig Sound.",
+        "Today, the London studio is a nine-person outfit responsible for sonic branding and scores across Hulu, Prime Video, electric buses in London, and dozens of design films for Google, Nike, and Microsoft. Rather than dreading locked picture cuts, Zelig turned inflexible timelines into their signature aesthetic, shaping rhythmic structures to whatever visual keyframes land in their inbox."
+      ],
+      "more": [
+        "The studio originally started almost by accident across the street from a neighbor's house in Manchester. Morrison-Basu, a classically trained pianist with a master’s in electroacoustic music, spent the first eighteen months lecturing and teaching private cello and piano lessons to keep their rent paid while they took low-fee portfolio jobs. It took roughly three years before both could support themselves entirely through the company.",
+        "Though Wilcock and Morrison-Basu began as a couple, their romantic relationship ended early on, leaving an intensely candid sibling-style partnership. Morrison-Basu serves as the internal compass who can mentally hear the completed track when a brief arrives, while Wilcock acts as the provocateur, continually nudging compositions toward weird, boundary-pushing territory before clients reel them back.",
+        "Their major aesthetic turning point arrived in 2017 while scoring a design piece for Danish studio Frame. Faced with an immutable cut for a Louis Poulsen lamp, Zelig chose not to fight the timing; they contorted the music to lock exactly to the frames, switching time signatures on the fly. That tight synchronization sparked an unmistakable cadence, eventually landing them over 60 films with Microsoft Design and a 2025 Motion Award for Nike’s Air Max Dn8."
+      ],
+      "source": {
+        "id": "motionographer",
+        "name": "Motionographer",
+        "url": "https://motionographer.com/2026/12/09/unsung-heroes-zelig-sound/"
+      },
+      "wiki": "Sound_design",
+      "imageUrl": "https://i0.wp.com/motionographer.com/wp-content/uploads/2010/12/TrimNikeAirMaxDn8-ezgif.com-optimize.gif?fit=600%2C337&ssl=1",
+      "lang": "en"
+    },
+    {
+      "id": "ai-google-launches-gemini-transcribe-with-live-8khz",
+      "topic": "ai",
+      "sub": "frontier",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "explainer",
+      "tags": [
+        "speech-to-text",
+        "audio",
+        "gemini",
+        "google"
+      ],
+      "title": "Google launches Gemini Transcribe with live 8kHz streaming and 8-hour batch runs",
+      "snippet": "Gemini Transcribe Live 1 and Gemini Transcribe 1 tackle noisy real-time phone calls, word-level timestamps, and multi-speaker separation.",
+      "body": [
+        "Google has released Gemini Transcribe Live 1 and Gemini Transcribe 1, introducing a dedicated naming system and major architecture updates for its specialized speech-to-text family. The release splits audio workloads into two distinct engines: real-time low-latency streaming and deep batch processing.",
+        "Gemini Transcribe Live 1 is designed for live voice agents and compressed telephony, processing noisy 8kHz phone lines, chatter, and rapid conversational interruptions while supporting 88 languages. On the batch side, Gemini Transcribe 1 handles continuous recordings up to eight hours long, complete with word-level timestamps and speaker separation for up to eight individuals.",
+        "Both models also incorporate custom vocabulary biasing, allowing teams to feed up to 1,000 domain-specific terms—like tricky medical drug names or alphanumeric account codes—to ensure accurate spelling in single requests."
+      ],
+      "more": [
+        "Real-time voice agents often struggle in production environments where callers speak over noisy phone lines and offer brief, one-word confirmations. Google tuned Transcribe Live 1 specifically for rapid turn-taking, preventing agents from prematurely cutting off users during short utterances. On the Simple Voice Queries benchmark across 12 locales, it held near clean-speech accuracy levels despite high background noise.",
+        "Benchmark figures reflect notable reductions in word error rates. On Artificial Analysis, Transcribe Live 1 posted a 2.6% streaming WER, ranking third overall and taking first place on Voice Arena for streaming entity accuracy and WER across seven evaluated accents. For non-streaming audio, Transcribe 1 achieved a 2.2% WER, processing files roughly 30% faster than Gemini 3.5 Transcribe.",
+        "Multilingual workflows also benefit from native language tagging across 93 languages in the batch model. Downstream pipelines can automatically route calls and set regional formatting without requiring human operators or separate language-detection models to pre-sort files.",
+        "Developers can access both transcription engines through Google AI Studio and the Gemini API, with real-time audio frameworks like LiveKit, Pipecat, Agora, and Stream already rolling out integrations. For consumer use, the models are taking over automatic captioning on YouTube videos and Shorts."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      "wiki": "Speech_recognition",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "ai-meta-rolls-out-paid-tier-for-edits-with-cloud-sy",
+      "topic": "ai",
+      "sub": "motion-ai",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "video-editing",
+        "mobile-apps",
+        "cloud-storage",
+        "motion-design"
+      ],
+      "title": "Meta rolls out paid tier for Edits with cloud sync and higher AI generation caps",
+      "snippet": "Meta's short-form editor Edits gets a $4.99 plan offering 200GB of cloud storage, expanded AI video limits, and an upcoming desktop version.",
+      "body": [
+        "Meta is introducing a subscription tier for Edits, its dedicated short-form video editing tool designed to rival ByteDance's CapCut. Priced at $4.99 per month, the new 'Edits Plus' tier brings 200GB of cloud storage and raised usage caps across the app's generative AI features.",
+        "Alongside the paid plan, Meta is rolling out a free 'Edits Cloud' tier that offers 10GB of storage. The cloud infrastructure is built to let mobile video creators offload heavy footage from their devices while maintaining project backups across iOS and Android.",
+        "The paid tier expands monthly allowances on generative features that were previously restricted, including automated video transitions, video restyling tools, and an AI assistant that uses Instagram performance data to suggest content concepts."
+      ],
+      "more": [
+        "Managing large quantities of 4K smartphone footage has become one of the biggest friction points for mobile editors. Meta's product team designed the sync engine with deduplication: if a creator uses the same raw video clip across several distinct projects, the cloud stores only a single copy, preserving the user's storage quota.",
+        "The app's AI assistant links directly to Instagram insights, analyzing account performance to brainstorm relevant video ideas and hooks. Subscribing to Edits Plus lifts previous limits on these brainstorming sessions, as well as creative generation tools like automatic scene restyling and generative transition effects.",
+        "The move is part of Meta's effort to contest CapCut's dominance in the short-form creator economy, where ByteDance's editor has maintained a steady spot in the top free mobile app rankings through a freemium model.",
+        "To appeal to professional workflows and motion creators, Meta is also building cross-device project syncing. A desktop version is heading to Mac first, targeting editors who require precision mouse control, keyboard shortcuts, and screen space for multi-track video layouts before finishing clips on mobile."
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch · AI",
+        "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/"
+      },
+      "wiki": "Video_editing_software",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2025/05/meta-edits.png?resize=1200,704",
+      "lang": "en"
+    },
+    {
+      "id": "ai-us-house-moves-bills-proposing-kyc-checks-and-re",
+      "topic": "ai",
+      "sub": "local-llm",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "open-source-ai",
+        "hugging-face",
+        "regulation",
+        "ai-policy"
+      ],
+      "title": "US House moves bills proposing KYC checks and release bans on open weights",
+      "snippet": "Two bipartisan bills introduced in the US House could introduce strict identity checks for downloading open AI models and impose massive daily fines on weight releases.",
+      "body": [
+        "Two bipartisan bills introduced in the US House of Representatives are targeting open-weight artificial intelligence, sparking intense debate across developer communities. The proposed legislation seeks to introduce strict identity checks for users downloading open models from abroad and penalties of up to millions of dollars per day for certain unapproved releases.",
+        "The first proposal, the TRACE Act, introduced by Representatives Josh Gottheimer and John Moolenaar, explicitly names platforms like Hugging Face and GitHub. It would require these hubs to register anyone who uploads or downloads open models, agents, or cyber tools from China, carrying reported user fines up to $10,000 and platform fines up to $50,000.",
+        "A second measure, the SAFE AI Act, spans 108 pages and proposes banning the release of model weights once the CAISI agency issues a findings letter, backed by emergency orders and fines ranging from $1 million to $10 million per day. Critics point out that its definitions also sweep up common local developer practices, including fine-tuning, merging, and quantization."
+      ],
+      "more": [
+        "The TRACE Act arrived less than 24 hours after Microsoft President Brad Smith urged Congress to implement user Know Your Customer (KYC) checks for AI. Lawmakers supporting the bill argue that users should not be allowed to anonymously download powerful autonomous software or models originating from foreign adversaries.",
+        "However, critics have highlighted corporate ties and lobbying records surrounding the sponsors. Representative Gottheimer is a former Microsoft General Manager, and Federal Election Commission records indicate employees of frontier lab Anthropic contributed tens of thousands of dollars to the sponsors shortly before the bill surfaced. Anthropic had previously declined to sign a White House letter supporting open models, noting in its prospectus that open weights create competitive pricing pressure.",
+        "The SAFE AI Act, sponsored by Representatives Sara Jacobs, Celeste Maloy, and Don Beyer with backing from California SB 1047 author Scott Wiener, goes even further into engineering workflows. Under Section 4(a)(3), common optimization techniques like quantization, distillation, fine-tuning, and model merging could be classified as frontier models under a $10 million threshold, while Section 802 introduces permanent strict liability for creators.",
+        "Leadership at Hugging Face, including Clement Delangue and Thom Wolf, have pushed back against turning open-source code repositories into identity checkpoints. Meanwhile, local AI developers are treating the legislative push as an urgent reminder to maintain offline local backups of key model weights before platform-level restrictions could take effect."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://twitter.com/superalesha/status/2130956967006908910"
+      },
+      "wiki": "Open-source_artificial_intelligence",
+      "imageUrl": "https://pbs.twimg.com/media/HZKuEC9XQAAeXCF?format=webp&name=large",
+      "lang": "en"
+    },
+    {
+      "id": "bike-shimano-di2-and-e-bike-motors-hit-by-ai-data-cen",
+      "topic": "bike",
+      "sub": "gear",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "video",
+      "tags": [
+        "shimano",
+        "bike-tech",
+        "electronic-shifting",
+        "di2"
+      ],
+      "title": "Shimano Di2 and e-bike motors hit by AI data center chip squeeze",
+      "snippet": "A global shortage of printed circuit boards driven by the AI infrastructure boom is trickling down to bike drivetrains.",
+      "body": [
+        "Shimano is facing an acute global shortage of printed circuit boards, triggering potential delivery bottlenecks across its Di2 electronic drivetrains and e-bike drive units. The root cause sits far outside the cycling industry: explosive demand from AI data center expansions.",
+        "According to GCN Tech, the electronics squeeze and related supply chain pressures could directly influence component pricing and shelf availability for groupsets throughout the coming season.",
+        "As electronic shifting and smart pedal assist become standard equipment on mid-to-high-end bikes, drivetrain manufacturers find themselves competing for raw silicon and circuit capacity against massive tech hyperscalers."
+      ],
+      "more": [
+        "In the latest GCN Tech Show, presenters Ollie and Alex highlighted how modern bicycle drivetrains are increasingly vulnerable to global semiconductor volatility. Because electronic rear mechs, batteries, shifters, and motor systems rely on printed circuit boards, any severe bottleneck in industrial manufacturing immediately pinches the bike supply chain.",
+        "The surge in capital expenditure by technology giants building AI infrastructure has crowded out component manufacturing slots. The resulting pressure on PCB availability leaves component manufacturers like Shimano scrambling to maintain smooth delivery schedules for Di2 groupsets.",
+        "The issue raises fresh questions for cyclists choosing between wired or wireless electronic systems and traditional mechanical cables. While mechanical groupsets dodge circuit availability issues entirely, high-tier mechanical options have grown increasingly scarce on premium gravel and road bikes.",
+        "Beyond the supply crisis, the show rounded up new developments across the tech sphere, covering ultralight sub-1kg wheelsets, limited-edition upgrades from CeramicSpeed, and the quiet return of Nike into the pro cycling scene."
+      ],
+      "source": {
+        "id": "gcn",
+        "name": "GCN (YouTube)",
+        "url": "https://www.youtube.com/watch?v=qjWt0DPNSnQ"
+      },
+      "video": {
+        "provider": "youtube",
+        "id": "qjWt0DPNSnQ",
+        "title": "Shimano Has A Huge Problem | GCN Tech Show 468"
+      },
+      "lang": "en"
+    },
+    {
+      "id": "bike-specialized-off-road-is-dead-making-way-for-spec",
+      "topic": "bike",
+      "sub": "gravel",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "gravel-bikes",
+        "specialized",
+        "keegan-swenson",
+        "pro-cycling"
+      ],
+      "title": "Specialized Off-Road is dead, making way for Specialized Gravel",
+      "snippet": "The sport's dominant superteam is tightening its focus around drop bars, bringing in WorldTour veteran Brent Bookwalter to direct tactics.",
+      "body": [
+        "Specialized Off-Road has officially rebranded as Specialized Gravel heading into the 2027 season, cementing its laser focus on drop-bar racing. Former WorldTour professional Brent Bookwalter joins as Head of Sport to oversee overall team logistics and race tactics.",
+        "While the identity and technical backroom have evolved, the roster remains entirely intact. All five key riders from 2026—Keegan Swenson, Mads Wurtz Schmidt, Matt Beers, Sofia Gomez Villafañe, and Geerike Schreurs—are returning to defend their status as the sport's powerhouse squad.",
+        "The move suggests gravel racing's team dynamic is shifting toward road-style discipline, building directly on the squad tactics that dominated marquee events like Unbound."
+      ],
+      "more": [
+        "Brent Bookwalter spent 14 years in the WorldTour peloton, building a reputation as a consummate domestique at BMC. Bringing that deep road racing pedigree into gravel points toward a calculated operational upgrade, replacing individual improvisation with structured tactical playbooks.",
+        "The shift isn't purely theoretical. At Unbound Gravel in 2026, the team went 1-2 in both 200-mile races. In the men's race, Swenson famously surrendered his own wheel to Wurtz Schmidt when the two broke away alone out front—a degree of self-sacrifice that was novel in privateer gravel racing.",
+        "Behind the scenes, Specialized is leaning into its mountain bike brain trust. Performance management will be spearheaded by Michael Posthumus and Simon Watts, while the operational service course will be run directly out of Salt Lake City.",
+        "The formal calendar for 2027 is still to be finalized, but the squad is expected to target the Life Time Grand Prix in the United States alongside major European fixtures, including The Traka and the UCI Gravel World Championship."
+      ],
+      "source": {
+        "id": "velo-gravel",
+        "name": "Velo · Gravel",
+        "url": "https://velo.outsideonline.com/gravel/introducing-specialized-gravel/"
+      },
+      "wiki": "Keegan_Swenson",
+      "imageUrl": "https://velo-cdn.outsideonline.com/wp-content/uploads/2026/12/Matt-Shapiro-25-scaled-e1796931839554.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-a-fragile-coalition-unseats-netanyahu-in-israel",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "israel",
+        "geopolitics",
+        "elections",
+        "knesset"
+      ],
+      "title": "A fragile coalition unseats Netanyahu in Israel",
+      "snippet": "Former army chief Gadi Eisenkot has formed a sweeping cross-spectrum government, sending Benjamin Netanyahu into opposition.",
+      "body": [
+        "Israel's parliament is set to swear in a new government led by former army chief Gadi Eisenkot, ending Benjamin Netanyahu's latest run in power. The incoming coalition brings together an unlikely spectrum of six parties from the left, center, and right, while far-right figures like Itamar Ben-Gvir and Bezalel Smotrich lose their cabinet posts.",
+        "The shift marks a dramatic political reshuffle after historic elections. The new administration holds a razor-thin minority in the Knesset, relying on the outside support of Arab parties who agreed to endorse Eisenkot primarily to block Netanyahu from returning to power.",
+        "Looking ahead, Eisenkot faces an immediate test of stability: the budget vote will determine whether this delicate alliance holds or triggers fresh elections, while the government attempts to balance domestic concessions to religious parties against pledges to curb settler violence."
+      ],
+      "more": [
+        "Eisenkot's center-right Yashar party won just 21 of the 120 parliamentary seats, forcing him through arduous negotiations to assemble a governing bloc. The resulting cabinet includes right-wing Yisrael Beiteinu leader Avigdor Lieberman as defense minister, centrist Yair Lapid as foreign minister, and leftist leader Yair Golan replacing Ben-Gvir at national security. Women will hold 40% of the ministries, a record for an Israeli administration.",
+        "Securing the coalition required major policy compromises. To bring the ultra-Orthodox United Torah Judaism party on board, Eisenkot broke several campaign promises to liberal voters, agreeing to maintain military draft exemptions for young ultra-Orthodox men.",
+        "Arab parties Ra'am and the Joint List, representing about 20% of Israel's population across 19 seats, opted to remain outside the government while endorsing it. Ra'am's leader, Mansour Abbas, may still be brought into the coalition later, provided conditions regarding a complete break with Hamas are met.",
+        "Eisenkot, who lost his son and two nephews during the fighting in Gaza, has promised legal crackdowns on settler violence in the West Bank—which he termed Jewish terrorism—and opposed building in the sensitive E1 corridor. However, he remains opposed to a two-state solution at this time, supports Donald Trump's 20-point plan for Gaza, and has vowed to dismantle Hamas while expanding regional Abraham Accords.",
+        "Netanyahu, who served 19 of the past 30 years as prime minister, has pledged to fight aggressively from the opposition. With early elections triggered automatically if the state budget fails to pass, the multi-party alliance must navigate severe ideological friction simply to stay afloat."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/10/nx-s1-6070666/israel-new-government"
+      },
+      "wiki": "Gadi_Eisenkot",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/2514x1414+0+131/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F36%2F29%2F1e3c97ca49239e576f627f41482f%2Fgettyimages-2308179905.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-putin-strikes-a-hard-line-on-ukraine-despite-dom",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "russia",
+        "ukraine",
+        "geopolitics",
+        "vladimir-putin"
+      ],
+      "title": "Putin strikes a hard line on Ukraine despite domestic economic strain",
+      "snippet": "In his marathon annual address, Russia's leader claimed battlefield momentum while downplaying fuel shortages and ballooning deficits.",
+      "body": [
+        "Russian President Vladimir Putin used his annual marathon televised press conference to project authority over the grinding war in Ukraine. He insisted that Russian troops hold the strategic initiative across the 1,200-kilometer front and touted Russia's tactical nuclear stockpile, despite independent assessments characterizing the battle lines as largely stalemated.",
+        "The broadcast offered a window into how the Kremlin seeks to frame the war at home as it approaches the five-year mark. While projecting confidence, Putin conceded that recent Ukrainian drone attacks on domestic oil refineries have created fuel shortages, forcing Russia to import petroleum products.",
+        "Looking ahead, Moscow reiterated uncompromising terms for any peace settlement, demanding that Kyiv yield unoccupied areas of Donetsk and renounce NATO membership—proposals Ukrainian leadership continues to firmly reject."
+      ],
+      "more": [
+        "Unlike past appearances where Putin led with domestic economic achievements, this year's program opened directly with the war. He insisted that a full takeover of the Donetsk region was inevitable, dismissing Ukrainian resistance there while vowing to expand land corridors to Crimea following Ukrainian missile damage to the strategic Kerch Bridge.",
+        "Behind the confident rhetoric, the financial toll of the conflict was apparent. The Kremlin has been forced to hike taxes on businesses and consumers to plug a deficit swollen by heavy defense spending, even as official projections anticipate modest growth of roughly 1% alongside rising inflation.",
+        "Putin maintained an uncompromising diplomatic posture, demanding Ukrainian troop withdrawals, formal limits on Ukraine's armed forces, and legal protections for Russian language and institutions. Ukrainian President Volodymyr Zelenskyy has countered that an immediate ceasefire must precede talks and that territorial concessions are off the table.",
+        "The Russian leader also addressed broader international tensions, threatening military buildups in Kaliningrad and mentioning direct communications with Donald Trump regarding the status of Coca-Cola assets in Russia. Just hours before the event, the domestic clampdown continued with the sentencing of investigative journalist Oleg Roldugin to nearly six years in prison."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/10/g-s1-158613/russia-putin-end-of-year-news-conference"
+      },
+      "wiki": "Vladimir_Putin",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5863x3298+0+306/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F8b%2Fd4%2Fa62e54a94db9b24adb3ccd2dc2a1%2Fap26344383101291.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "tech-google-drops-dedicated-gemini-audio-models-for-e",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "google-gemini",
+        "ai-audio",
+        "speech-to-text",
+        "software"
+      ],
+      "title": "Google Drops Dedicated Gemini Audio Models for Eight-Hour Transcripts",
+      "snippet": "New Gemini Transcribe engines take on massive 8-hour audio files, 8-speaker tracking, and 1,000 custom jargon terms.",
+      "body": [
+        "Google is bringing dedicated speech-to-text engines directly into the Gemini app, targeting long-form recordings and real-time calling setups. The release introduces two specialized models: Gemini Transcribe 1 and Gemini Transcribe Live 1.",
+        "The batch-focused Transcribe 1 handles single audio files up to eight hours long, returning word-level timestamps alongside speaker separation for up to eight individuals on shorter 15-minute tracks. Google claims it processes files 30 percent faster than the Gemini 3.5 Transcribe model shipped last summer.",
+        "For live workflows, Transcribe Live 1 targets narrow-bandwidth 8kHz telephone connections and streaming agents, improving accuracy when deciphering noisy background audio, rapid short replies, and strings of numbers and letters."
+      ],
+      "more": [
+        "Accurate automated transcription often stumbles on niche vocabulary, proper nouns, and internal industry jargon. To mitigate that, both models allow users to supply up to 1,000 custom terms ahead of processing to steer spelling and interpretation.",
+        "The architecture behind the roll-out splits tasks cleanly between batch throughput and low-latency streaming. Transcribe 1 focuses on archival digestion, offering heavy-duty lifting for multi-hour meetings and interviews, while Transcribe Live 1 is tuned specifically for cascaded conversational agents handling live calls where latency is critical.",
+        "The audio engines follow Google's recent unveiling of its Gemini 4 audio lineup. Beyond consumer app access, Google plans to push the models out across its broader web ecosystem, including YouTube's automated caption pipeline, Chrome, and its Google Antigravity project.",
+        "Embedding high-capacity audio parsing natively removes the friction of stitching external Whisper or third-party transcription APIs into everyday desktop and mobile routines, bringing fast, locally formatted text directly inside conversational workspace tools."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model"
+      },
+      "wiki": "Gemini_(language_model)",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/STK255_Google_Gemini_D.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+      "lang": "en"
+    },
+    {
+      "id": "tech-the-absurd-whack-a-mole-game-bringing-banned-dji",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "dji",
+        "action-cameras",
+        "fcc",
+        "hardware"
+      ],
+      "title": "The Absurd Whack-a-Mole Game Bringing Banned DJI Clones to the US",
+      "snippet": "Despite an FCC ban, buying a disguised DJI Pocket in America involves Hong Kong shell companies and accidental checkout buttons.",
+      "body": [
+        "The US government has attempted to restrict DJI gear from crossing its borders, but enforcement on the ground looks increasingly like a farce. The company Xtra, which packages thinly veiled DJI hardware under its own name, recently lost its pre-orders after an FCC probe confirmed it shared the exact same tech. Yet its unapproved Muse 2 Pro camera remains trivial to order in the United States.",
+        "The trick relies on a tangle of questionable corporate buffers: a pop-up redirect on Xtra's site leads to an 'authorized reseller' called Big Beautiful Bill Co., run out of Hong Kong. Place an order, and the hardware ships four days later from an obscure logistics outfit in Georgia.",
+        "When tech reporters bought one to see if the pipe actually worked, the return address pointed to a Plano, Texas facility specializing in processing returns for Chinese brands so items never have to leave American soil."
+      ],
+      "more": [
+        "The hardware in question lacks the FCC ID legally mandated to import, market, and sell radio-emitting electronics inside the United States. While Xtra’s main storefront labels the Muse 2 Pro as unavailable, an inescapable bottom-corner banner sends visitors directly to 'Xtracamera,' an affiliate storefront claiming one-day shipping.",
+        "Behind that storefront sits Big Beautiful Bill Co., Limited, registered to a man named Tiandong Sun in Hong Kong. The operation even runs an affiliate tier offering TikTokers an 8 percent cut for favorable reviews, neatly bypassing traditional retail scrutiny.",
+        "Once dispatched, the trail gets murkier. The actual parcel originates from Peachtree Corners, Georgia, bearing the label of Veritas Tech, LLC. Veritas advertises itself as a Delaware-registered startup run by former DJI, Sony, and Xiaomi staff, listing an operations base in Walnut, California. That address, however, houses Forwardepot, an industrial freight handler specializing in hazardous cargo and electric batteries.",
+        "Even Amazon found itself hosting third-party sponsored and organic listings for the Muse 2 Pro, stocked near enough to US borders to fulfill orders rapidly before the platform quietly purged the pages for violating FCC policies.",
+        "The runaround highlights the steep gap between high-level trade bans and retail enforcement. Rather than stopping imports, regulatory crackdowns often push consumers into grey networks of shell resellers, where official warranties evaporate and return logistics fall to third-party refurbishment depots."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban"
+      },
+      "wiki": "Federal_Communications_Commission",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/xtra-muse-2-pro.webp?quality=90&strip=all&crop=0%2C0%2C100%2C78.534031413613&w=1200",
+      "lang": "en"
+    },
+    {
+      "id": "tech-nvidia-stops-selling-its-latest-chips-outright-t",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "nvidia",
+        "semiconductors",
+        "ai-infrastructure",
+        "geopolitics"
+      ],
+      "title": "Nvidia Stops Selling Its Latest Chips Outright to Regional Clouds",
+      "snippet": "To dodge export crackdowns, Nvidia will retain permanent ownership of its new Vera Rubin servers, renting them instead of selling.",
+      "body": [
+        "Nvidia is overhauling its sales structure, turning from a traditional hardware vendor into an active overseer of global computing setups. CEO Jensen Huang confirmed to the US House Intelligence Committee that the company will retain ownership of its new Vera Rubin AI hardware rather than selling it to regional cloud providers.",
+        "The shift responds to intensifying US government scrutiny over remote data center access, where foreign firms bypass chip embargoes by renting computing power abroad. Under the revised framework, non-hyperscale cloud providers will lease fully integrated Nvidia systems under constant monitoring.",
+        "To enforce tracking, Nvidia will deploy its Fleet Intelligence system to verify chip locations, while requiring cloud buyers to disclose all end users and secure their own Commerce Department export licenses."
+      ],
+      "more": [
+        "The operational pivot follows weeks of sharp pressure on Capitol Hill. During classified hearings, Huang faced questioning regarding export enforcement gaps and past compliance lapses. The revised policy specifically targets mid-tier and regional operators—often termed 'neoclouds'—such as Nebius in the Netherlands and Singapore-based Megaspeed.",
+        "Major domestic hyperscalers like Google, Meta, and Amazon remain unaffected. For them, the traditional pipeline stands: TSMC fabricates silicon, engineering partners like Dell, Supermicro, HPE, and Lenovo assemble custom racks, and the data center giants buy them outright.",
+        "For regional clouds, however, outright hardware ownership is ending. Nvidia plans to deliver finished, integrated systems while retaining title over the units across their active operational lifespan. The setup gives the chipmaker visibility into who touches the machines until they are decommissioned.",
+        "The timing coincides with new Commerce Department rules designed to block Chinese entities from remotely tapping massive clusters of high-performance GPUs hosted overseas. Neocloud providers are already warning investors of disruptions, citing challenges with capital raises, power allocations, and delayed facility buildouts.",
+        "Huang took a contrite stance before lawmakers, acknowledging personal and procedural errors regarding security protocols while pitching the structural shift as a permanent safeguard for American hardware abroad."
+      ],
+      "source": {
+        "id": "wired",
+        "name": "WIRED",
+        "url": "https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/"
+      },
+      "wiki": "Nvidia",
+      "imageUrl": "https://media.wired.com/photos/6b1afaaa0f41584849e929df/master/pass/GettyImages-2309233877.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "science-interstellar-visitor-3i-atlas-matches-primitive",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "explainer",
+      "tags": [
+        "astronomy",
+        "comets",
+        "space",
+        "meteorites"
+      ],
+      "title": "Interstellar visitor 3I/ATLAS matches primitive carbon-rich meteorites",
+      "snippet": "Tracking our third known interstellar visitor revealed a pitch-black, metal-rich traveler resembling pristine bodies from the Solar System's furthest edges.",
+      "body": [
+        "The third recognized interstellar object to visit our Solar System, comet 3I/ATLAS, looks remarkably like a primitive cousin of our own deep-freeze relics. A new spectrophotometric study tracked the object from July to November 2025 as it plunged inward from 4.4 to 2.5 astronomical units from the Sun.",
+        "Its featureless red spectrum closely matches carbonaceous CR chondrite meteorites collected from Antarctica. Extremely dark, reflecting under 5% of sunlight, 3I/ATLAS offers a direct window into how outer planetary systems organize their chemistry before ejection."
+      ],
+      "more": [
+        "Interstellar comets are pristine time capsules. Because they are preserved in deep space far from stellar radiation, their chemical composition reflects conditions during the earliest phases of planet formation in their home systems.",
+        "As 3I/ATLAS approached the Sun, its brightness suddenly jumped by roughly two magnitudes around 2.5 astronomical units. Crucially, the increase stayed steady instead of fading, pointing to a sustained global awakening of its nucleus rather than a brief localized outburst.",
+        "When researchers compared its reflectance between 700 and 1,000 nanometers with NASA's Antarctic meteorite library, the closest visible-light match was a CR chondrite known as LaPaz Icefield 02342. These rocks are packed with native iron-nickel metals, sulfides, and organic material.",
+        "The researchers suspect that as heat penetrated the comet's dark shell, sub-surface ice reacted with fine-grained metallic particles. This chemical reaction could produce surplus gas and energy, helping drive its prolonged surge in brightness.",
+        "With an albedo below 5%, objects like 3I/ATLAS are extraordinarily difficult to spot until they draw close. Identifying their makeup gives astronomers a rare ground-truth sample of what trans-Neptunian analogs around other stars are actually made of."
+      ],
+      "source": {
+        "id": "sci-news",
+        "name": "Sci.News",
+        "url": "https://www.sci.news/astronomy/3i-atlas-metal-rich-cousin-primitive-meteorites-15254.html"
+      },
+      "wiki": "Interstellar_object",
+      "imageUrl": "https://cdn.sci.news/images/2026/03/image_14610f-3I-ATLAS.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "science-t-rex-sat-atop-the-same-short-food-chain-modern",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-09",
+      "style": "explainer",
+      "tags": [
+        "paleontology",
+        "dinosaurs",
+        "ecology",
+        "evolution"
+      ],
+      "title": "T. rex sat atop the same short food chain modern predators do",
+      "snippet": "Analysis of nitrogen trapped inside ancient tooth enamel shows dinosaur food webs were capped at just three tiers—plants, plant-eaters, and meat-eaters.",
+      "body": [
+        "Despite their monstrous proportions, Late Jurassic and Cretaceous ecosystems operated almost identically to modern ones. A study of 59 fossilized teeth across three North American formations found that food chains on land topped out at three tiers: plants, herbivores, and carnivores.",
+        "That means iconic predators like Tyrannosaurus rex were not sitting on a taller food chain than modern lions or hyenas. While oceans frequently support four or five trophic steps, terrestrial ecology appears to have hit a natural ceiling that has remained unchanged for 150 million years."
+      ],
+      "more": [
+        "To figure out who ate whom millions of years ago, researchers usually measure nitrogen isotopes. Animals accumulate higher levels of heavier nitrogen-15 compared to what was in their prey, jumping by about 3 to 6 parts per thousand at each step up the food web.",
+        "Normally, measuring this requires collagen, an organic protein that decays after tens of thousands of years. To look much further into deep time, scientists turned to tiny traces of organic matter preserved directly inside tooth enamel crystals, which survive decay far better than bone.",
+        "The team sampled teeth from Wyoming's 150-million-year-old Morrison Formation, Alberta's 75-million-year-old Dinosaur Park, and the 66-million-year-old Hell Creek Formation in the Dakotas. Across all sites, carnivores showed nitrogen-15 enrichments between 3.8 and 5.2 parts per thousand above herbivores—a spread matching modern African mammals.",
+        "Tyrannosaur teeth showed no elevated signatures that would suggest an extra step in the chain. While fossil evidence proves occasional scavenging or cannibalism happened, it was never a staple diet. Meanwhile, smaller dromaeosaurid raptors tracked closely alongside the giant tyrannosaurs.",
+        "Interestingly, the data shows that the energetic efficiency of land ecosystems persisted through monumental shifts, including the transition from gymnosperms to flowering forests and the eventual handover from dinosaurs to mammals."
+      ],
+      "source": {
+        "id": "sci-news",
+        "name": "Sci.News",
+        "url": "https://www.sci.news/paleontology/dinosaur-food-chains-15251.html"
+      },
+      "wiki": "Trophic_level",
+      "imageUrl": "https://cdn.sci.news/images/2019/03/image_7024-Tyrannosaurus-rex-Scotty.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "design-manual-rebrands-the-social-hub-around-the-mechan",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "branding",
+        "typography",
+        "visual-identity",
+        "motion-design"
+      ],
+      "title": "Manual Rebrands The Social Hub Around the Mechanics of Time",
+      "snippet": "Amsterdam studio Manual turned clock faces and ticking second hands into a flexible identity system for 21 hybrid hospitality venues across Europe.",
+      "body": [
+        "The Social Hub operates across 21 locations in eight European countries, combining hotel rooms, coworking spaces, event venues, and gyms under one roof. To modernize its identity for an evolving, international audience, the brand brought in Amsterdam studio Manual to design a system reflecting how guests spend multiple parts of their day in the space.",
+        "Manual anchored the identity in the concept of time. The new core mark is a 12-sided scalloped device referencing clock faces and months of the year, carrying through physical applications as frames, cut-outs, and die-cut brochure details, alongside motion assets that sweep like ticking second hands."
+      ],
+      "more": [
+        "In digital and animated touchpoints, the 12-sided mark drives kinetic wipes that slice screens into vivid blocks of cobalt blue, pillar-box red, lime, and forest green, or rotate to reveal photography. This motion language visually echoes the way guest activities overlap across hours.",
+        "Typography also reflects the horological theme. Manual partnered with Dutch type studio Blast Foundry to create 'Hour Font,' a bespoke typeface where letterforms incorporate subtle angled cuts inspired by clock dial intervals, accompanied by a custom numeral set utilized throughout communications and signage.",
+        "Rather than relying on sterile architectural photography, Manual worked with Barcelona photographer Ana Cuba to capture lived-in scenes of guests, friends, and coworkers interacting together across the properties.",
+        "The identity debuted via The Social Hub's membership system in Barcelona after trials in Rome and Florence, and is scheduled to roll out across all 21 hotel locations over the coming months."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/news/manuals-rebrand-for-the-social-hub-makes-time-the-main-ingredient/"
+      },
+      "imageUrl": "https://media.creativeboom.com/03bd63b7-abfe-4873-ab1d-96e365bcd255/conversions/4e6758a033ac16b2a75a7aada33ca73c90ca30a3-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "design-maev-reimagines-norman-rockwell-holiday-tables-f",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "branding",
+        "advertising",
+        "art-direction",
+        "photography"
+      ],
+      "title": "Maev Reimagines Norman Rockwell Holiday Tables for Pampered Dogs",
+      "snippet": "A pet food brand swaps out sentimental advertising tropes for glossy editorial spreads and formal dining settings starring hungry dogs.",
+      "body": [
+        "While owners frequently spoil their pets with premium meals, dogs are still almost universally relegated to eating from the floor. Pet food brand Maev picked at that everyday contradiction for its seasonal campaign, seating dogs at candlelit banquet tables complete with lace runners and gravy boats.",
+        "Visually inspired by the domestic paintings of Norman Rockwell, the editorial imagery promotes a seasonal 'Harvest Turkey' recipe alongside nutrient-focused bone broths. The art direction relies on straight-faced styling rather than standard cute-pet tropes."
+      ],
+      "more": [
+        "The imagery ranges from a dining scene featuring a pug, a Dalmatian, and a doodle gathered around formal place settings, to overhead compositions of a spaniel dining off red gingham alongside proper cutlery. The product packaging itself is presented on a polished silver platter.",
+        "For the ingredients, the campaign leans into high-gloss editorial treatments rare in pet food branding: levitating cross-sections of butternut squash, cut ginger root showing vibrant flesh, and splashes of apple cider vinegar.",
+        "The campaign rolled out across out-of-home posters in New York neighborhoods like SoHo and Williamsburg, backed by deadpan copy like 'We saved you a seat' and 'Nobody likes dry turkey.'",
+        "To tie the visual campaign to real-world spaces, Maev scheduled a pop-up at bone broth shop Brodo in New York, giving human customers complimentary dog broths at the takeaway window."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/news/maevs-holiday-campaign-gives-dogs-a-proper-seat-at-the-table/"
+      },
+      "wiki": "Norman_Rockwell",
+      "imageUrl": "https://media.creativeboom.com/831582f9-7ad4-4416-a6ec-0ed98affcab1/conversions/b4c98911f65538681def1d518bf0703e8709d698-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "design-a-graphic-design-activity-book-built-for-parents",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "explainer",
+      "tags": [
+        "graphic-design",
+        "parenting",
+        "creative-process",
+        "editorial-design"
+      ],
+      "title": "A Graphic Design Activity Book Built for Parents and Kids to Play Together",
+      "snippet": "Tired of crafts that felt like supervision, Milan-based designer Loredana Bontempi asked friends across European studios to build real creative prompts for families.",
+      "body": [
+        "When graphic designer Loredana Bontempi had her son Carlo in 2020, she looked for design projects they could explore together. Most online recommendations leaned heavily on pedagogical exercises where the adult’s role was reduced to passive supervising. Bontempi wanted genuine, mutual fun, so she turned to her network of designer friends and asked what they actually made with their own children.",
+        "The outcome is 'Doing Design With Kids', a 240-page publication released by Set Margins. It gathers practical mini-briefs contributed by studios like Studio òbelo, La Tigre, Studio Yukiko, Team Thursday, and Hato Press, designed to be unpacked around kitchen tables or during train rides rather than within rigid classroom workshops."
+      ],
+      "more": [
+        "Instead of uniform design templates, the contributions spread into wildly unexpected territory. Michelle Phillips of Studio Yukiko contributed an exercise titled 'Every tree, every pigeon, every rock,' which asks participants to find a setting filled with repeating items and rethink how both adults and children observe ordinary surroundings.",
+        "Another contribution, sent in by Martin Kerschbaumer of Studio Mut in Bolzano, involves heading into the woods with sticky pizza dough to sculpt faces directly onto tree trunks.",
+        "For Bontempi, the operative word of the project was 'with.' Many of the exercises evolved through trials with her son Carlo, with several ideas proposed directly by him to avoid passive tasks where children merely execute adult directions.",
+        "Alongside the physical book, Bontempi runs the Instagram account @doingdesignwithkids, archiving ongoing prompts and collaborative ideas in the same informal spirit."
+      ],
+      "source": {
+        "id": "its-nice-that",
+        "name": "It's Nice That",
+        "url": "https://www.itsnicethat.com/articles/loredana-bontempi-set-margins-doing-design-with-kids-publication-project-101226"
+      },
+      "wiki": "Graphic_design",
+      "imageUrl": "https://m.itsnicethat.com/original_images/Doing_Design_With_Kids_9.jpg?class=w1440",
+      "lang": "en"
+    },
+    {
+      "id": "pt-gil-vicente-ginja-indigitado-para-liderar-o-sis",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "politica",
+        "seguranca",
+        "portugal",
+        "governo"
+      ],
+      "title": "Gil Vicente Ginja indigitado para liderar o SIS",
+      "snippet": "O primeiro-ministro Luís Montenegro escolheu o atual diretor-adjunto para assumir a liderança da secreta portuguesa.",
+      "body": [
+        "O primeiro-ministro Luís Montenegro indigitou Gil Vicente Ginja para o cargo de diretor do Serviço de Informações de Segurança (SIS). O anúncio oficial seguiu para o parlamento, onde o responsável será ouvido antes da tomada de posse, cumprindo a Lei-Quadro do Sistema de Informações da República Portuguesa.",
+        "Ginja, que exercia as funções de diretor-adjunto do SIS desde 2015, sucede a Adélio Neiva da Cruz, que liderava a instituição desde 2014 e se reformou em julho deste ano."
+      ],
+      "more": [
+        "A escolha põe fim a um período de vacatura na liderança máxima da secreta nacional, que se encontrava sem diretor efetivo desde 15 de julho, data em que se concretizou a reforma de Neiva da Cruz.",
+        "Nascido em Lisboa em 1965 e licenciado em Direito, Gil Vicente Ginja tem uma carreira longa ligada ao setor da segurança do Estado. Ingressou originalmente nos quadros da Polícia Judiciária, estrutura a que ainda pertence, com passagens pela Direção Central de Combate ao Banditismo (atualmente designada Unidade Nacional Contraterrorismo).",
+        "A sua integração no SIS remonta a 1995, altura em que assumiu a Direção da Área de Operações do organismo. Desde essa altura, construiu um percurso operacional centrado na cooperação institucional e internacional.",
+        "Entre os cargos de relevo desempenhados no plano externo destacam-se a coordenação do Counter Terrorism Group a nível da União Europeia e a liderança do Civilian Intelligence Committee da NATO, desempenhada em articulação direta com o Serviço de Informações Estratégicas de Defesa (SIED)."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://www.dn.pt/sociedade/primeiro-ministro-indigitou-gil-vicente-ginja-diretor-do-sis"
+      },
+      "wiki": "Serviço_de_Informações_de_Segurança",
+      "imageUrl": "https://media.assettype.com/dn/2026-12-10/86lpc1ns/SIS.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-polemica-em-belmonte-apos-celebracao-de-hanukkah",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "sociedade",
+        "belmonte",
+        "politica",
+        "portugal"
+      ],
+      "title": "Polémica em Belmonte após celebração de Hanukkah",
+      "snippet": "A celebração judaica gerou uma troca de declarações entre a embaixada de Israel e o líder do movimento Reconquista.",
+      "body": [
+        "A realização da cerimónia pública de acendimento das luzes de Hanukkah em Belmonte, organizada em colaboração com a comunidade judaica local, motivou uma troca pública de acusações entre o embaixador de Israel e o dirigente do movimento nacionalista Reconquista.",
+        "Em causa esteve uma publicação na rede social X onde o dirigente partidário Afonso Gonçalves defendeu a proibição de manifestações de religiões consideradas estranhas à nação, suscitando resposta direta do corpo diplomático."
+      ],
+      "more": [
+        "O líder do Reconquista partilhou a fotografia do evento com a mensagem de que tais cultos deveriam limitar-se aos países de origem caso a sua força política integrasse o Governo, terminando com a expressão 'Portugal aos Portuguezes'.",
+        "A resposta do embaixador Oren Rozenblat surgiu em formato de vídeo nas redes sociais, classificando a mensagem como manifestação antissemita e sublinhando que os judeus de Belmonte são cidadãos portugueses, dotados de plenos direitos constitucionais.",
+        "Na mesma declaração, o diplomata apelou à liberdade religiosa e recordou o passado histórico da região, evocando que a própria Inquisição não conseguiu suprimir a presença e as práticas judaicas em Belmonte ao longo dos séculos.",
+        "Na réplica, Gonçalves rejeitou a posição diplomática e criticou a intervenção de representantes externos sobre o debate e a soberania em território nacional."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://www.dn.pt/sociedade/embaixador-de-israel-e-lder-do-movimento-reconquista-trocam-acusaes-aps-celebrao-judaica-em-belmonte"
+      },
+      "wiki": "Judeus_de_Belmonte",
+      "imageUrl": "https://media.assettype.com/dn/2026-12-10/cxm4ltyh/95055777317878278722849276428140633886368709n.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-estudo-aponta-barreiras-e-discriminacao-no-acess",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "habitacao",
+        "sociedade",
+        "imigracao",
+        "portugal"
+      ],
+      "title": "Estudo aponta barreiras e discriminação no acesso à habitação em Portugal",
+      "snippet": "Um inquérito da Casa do Brasil revela obstáculos graves na habitação, com imigrantes a reportarem recusas e exigências desproporcionadas.",
+      "body": [
+        "Um inquérito promovido pela Casa do Brasil de Lisboa revelou que encontrar habitação é a principal área onde a população imigrante relata discriminação em Portugal, surgindo à frente dos espaços públicos e dos serviços de atendimento do Estado.",
+        "Entre os 326 participantes da sexta edição do relatório #MigraMyths, 34,1% apontaram a prática de preços considerados abusivos e 22,4% relataram recusas expressas de arrendamento ou compra devido à sua condição de estrangeiro."
+      ],
+      "more": [
+        "A amostra do estudo reuniu respostas recolhidas entre julho e setembro de 2025 e é constituída maioritariamente por cidadãos brasileiros, que perfazem 86,2% do total. Da totalidade dos inquiridos, apenas 1,1% declarou nunca ter sentido qualquer tipo de discriminação em território português.",
+        "No capítulo habitacional, além da recusa direta e dos valores especulativos, 22% dos respondentes referiram exigências de documentação inviável e 18,5% mencionaram entraves ligados a género, religião, etnia ou nacionalidade. Do universo auscultado, 80,4% consideram as políticas públicas de habitação inacessíveis e 89,3% declararam não ter qualquer tipo de apoio social na área.",
+        "Os relatos estendem-se à saúde pública: cerca de 78,8% dos participantes disseram ter tido dificuldades para agendar consultas em unidades hospitalares ou centros de saúde, e 21,8% alegaram recusa de atendimento motivada pela nacionalidade.",
+        "No campo do emprego, 71,8% indicaram dificuldades em obter colocação profissional e mais de metade (56,5%) reportou não trabalhar na sua área académica ou de qualificação original, situação associada à morosidade no reconhecimento de competências e documentos."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://dnbrasil.dn.pt/imigrantes-enfrentam-recusas-e-exigncias-abusivas-para-conseguir-casa-em-portugal"
+      },
+      "wiki": "Imigração_em_Portugal",
+      "imageUrl": "https://media.assettype.com/dn/2025-06-26/6vhij0z1/frame-procuro-t.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "ideas-protecting-species-fails-if-you-ignore-the-funct",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "idea",
+      "tags": [
+        "ecology",
+        "mental-models",
+        "conservation",
+        "systems-thinking"
+      ],
+      "title": "Protecting species fails if you ignore the functional systems they belong to",
+      "snippet": "We instinctively rally around charismatic animals like pandas and whales, but nature's actual operational units are interconnected habitats.",
+      "body": [
+        "In 1935, Oxford botanist Arthur Tansley coined the word 'ecosystem' to counter the idea that nature is guided by mystical forces. He argued that living communities and their non-living physical environments—soil, climate, and water—interact as cohesive functional units. These systems, rather than isolated organisms, are the basic working units of the Earth.",
+        "Conservation often fixates on individual, photogenic species, from 'Save the Whales' campaigns to tiger counts. But pulling apart organisms from their physical context treats symptoms instead of machinery. To protect life effectively, policies and mental models must measure the broader network that produces clean water, stores carbon, and anchors life."
+      ],
+      "more": [
+        "Tansley created the concept in a pointed response to South African botanist John Phillips, who viewed plant communities as literal organisms that are born, grow, and reproduce. Tansley rejected this romanticism, preferring a mechanistic view where abiotic elements like nutrients and moisture are bound up with plants and animals in continuous exchange.",
+        "Despite its conceptual clarity, the ecosystem model took decades to translate into practical conservation. Throughout the late 20th century, charismatic megafauna dominated public imagination and funding. In 1961, the World Wildlife Fund placed Chi Chi the giant panda on its logo, and the IUCN created its famous 'Red List' of threatened species. Today, the IUCN's Species Survival Commission numbers over 11,000 volunteer experts, dwarfing its equivalent ecosystem commission by ten to one.",
+        "Studying whole systems historically suffered from a lack of computing power, satellite imagery, and complex-systems theory. While scientists could count European roe deer or condors, modelling non-linear disturbances and abiotic landforms was nearly impossible. As tools like satellite monitoring and digital ecosystem twins mature, the challenge shifts from counting charismatic survivors to mapping the health of the functional webs keeping them alive."
+      ],
+      "source": {
+        "id": "aeon",
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+      },
+      "wiki": "Arthur_Tansley",
+      "imageUrl": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=jpeg",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-dull-daily-chores-can-be-continuous-with-deep-co",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "idea",
+      "tags": [
+        "mindfulness",
+        "philosophy",
+        "habits",
+        "zen"
+      ],
+      "title": "Dull daily chores can be continuous with deep contemplative practice",
+      "snippet": "Monastic tradition shows that ordinary domestic labor doesn't distract from purpose—it can embody it.",
+      "body": [
+        "In Olivia Gorham's documentary on Thupten Choling, a Himalayan monastery in Nepal, Tibetan Buddhist nuns known as 'ani' treat routine manual labor and formal prayer as an undivided whole. The spiritual life is not separate from sweeping, cooking, and cleaning; ordinary tasks serve as the immediate ground for contentment and meditation.",
+        "As nun Nawong Diki reflects, mundane routines offer structure rather than distraction. Rather than compartmentalizing chores as friction between important tasks, treating maintenance as purposeful work dissolves the urge to rush through life to reach an idealized peace."
+      ],
+      "more": [
+        "In Tibetan Buddhist traditions, nuns take the name ani, which translates literally to 'aunt'—a lineage honoring Mahāprajāpatī, the Buddha's aunt and the first Buddhist nun. In high-altitude monasteries like Thupten Choling, monastic communities must balance ritual duties, such as prayers for the dead, with survival in an unforgiving climate.",
+        "The community functions by embedding devotional focus into the material logistics of life. Cooking, cleaning, and groundskeeping are not delegated or viewed as tedious prerequisites to meditation. Instead, repetition and care in daily chores are taught from one generation to the next as legitimate vehicles for stabilizing attention.",
+        "For modern daily routines, the insight reframes how we perceive maintenance work. Domestic chores and administrative upkeep are often treated as annoying interruptions to creative or intellectual flow. By recognizing that physical maintenance grounds attention, routine tasks become useful resets rather than wasted time."
+      ],
+      "source": {
+        "id": "aeon",
+        "name": "Aeon",
+        "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one"
+      },
+      "wiki": "Buddhist_monasticism",
+      "imageUrl": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=jpeg",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-most-of-the-cosmos-is-not-stuff-but-the-energy-o",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "idea",
+      "tags": [
+        "physics",
+        "cosmology",
+        "dark-energy",
+        "quantum-mechanics"
+      ],
+      "title": "Most of the cosmos is not stuff, but the energy of empty space",
+      "snippet": "Cosmologists thought the universe was primarily matter and light, only to discover that empty space itself drives cosmic expansion.",
+      "body": [
+        "For decades, physicists assumed the cosmos consisted almost entirely of matter and radiation. But observations in the 1990s revealed that matter accounts for only about 30% of the universe, and radiation a mere 0.01%. The remaining 70% is dark energy—a mysterious pressure intrinsic to empty space itself.",
+        "As science writer Ethan Siegel explains in Big Think, dark energy behaves just like general relativity's cosmological constant or quantum field theory's zero-point energy. It represents an unsettling paradigm shift: empty space is neither inert nor empty, but the dominant physical component of the cosmos."
+      ],
+      "more": [
+        "For over a century, general relativity established that the expansion of the universe is governed by the cumulative sum of everything within it. Tracking how this expansion changed over billions of years was expected to confirm precise balances of dark and normal matter, alongside relic radiation.",
+        "Instead, astronomers discovered in the 1990s that cosmic expansion was not decelerating under gravitational pull, but accelerating. To fit general relativity, space itself must possess an inherent energy density that exerts negative pressure, pushing the fabric of the universe apart.",
+        "The problem is not just observational; it is theoretical. In quantum field theory, virtual particles constantly appear and annihilate, giving empty space a non-zero baseline energy calculable with Feynman diagrams. However, theoretical calculations of this vacuum energy overestimate the actual observed value of dark energy by mind-boggling orders of magnitude, leaving physicists with a profound unsolved mismatch between quantum theory and gravity."
+      ],
+      "source": {
+        "id": "big-think",
+        "name": "Big Think",
+        "url": "https://bigthink.com/starts-with-a-bang/big-problem-dark-energy/"
+      },
+      "wiki": "Dark_energy",
+      "imageUrl": "https://bigthink.com/wp-content/uploads/2023/03/AllUlimits.jpg?quality=85&#038;w=640",
+      "lang": "en"
+    },
+    {
+      "id": "f1-why-gianpiero-lambiase-says-the-moaning-was-key",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "f1",
+        "max-verstappen",
+        "red-bull-racing",
+        "mclaren"
+      ],
+      "title": "Why Gianpiero Lambiase Says the 'Moaning' Was Key to Max Verstappen's Success",
+      "snippet": "After 11 seasons and 75 grand prix wins, the engineer reflects on the vocal friction that fueled Formula 1's most ruthless pairing.",
+      "body": [
+        "Eleven seasons, four consecutive drivers' championships, and 75 shared victories came to an end under the Abu Dhabi floodlights as Gianpiero Lambiase concluded his tenure as Max Verstappen's race engineer. Following a drive from fourth to first at Yas Marina—echoing their debut win at the 2016 Spanish Grand Prix—Lambiase reflected on the partnership's core strength: a shared obsession with perfection.",
+        "While their prickly pit-to-car radio exchanges famously drew comparisons to an old married couple, Lambiase insists that public friction was never an issue. Instead, challenging each other without filter was the engine that sustained their ruthless consistency across more than a decade at Red Bull."
+      ],
+      "more": [
+        "Speaking on the F1 Nation podcast alongside Tom Clarkson, Jolyon Palmer, and James Hinchcliffe, Lambiase pointed straight to Verstappen's relentless attitude as what he will miss most professionally. In his view, their success stemmed from sharing the exact same demanding mindset, even if that meant their team often heard blunt criticism rather than sunny optimism over the team radio.",
+        "Over their years together, Lambiase learned to read Verstappen's intonation instantly, gauging whether an outburst indicated a genuine safety problem with the car or simply raw competitive frustration. That understanding allowed him to avoid reacting impulsively during high-stress qualifying sessions and Grands Prix, keeping the garage anchored even when the driver was venting.",
+        "The Abu Dhabi finale served as an apt summary of their entire stint. During a difficult mid-race slump, Verstappen had floated the idea of retiring the car, only to refocus, pit for fresh soft tyres, and charge through the field to take his 76th career victory.",
+        "Professionally, the pair are now parting ways as Lambiase enters a period of gardening leave before joining McLaren as chief racing officer in 2027. Verstappen actively urged him to accept the post, insisting it would be crazy to pass up such an opportunity. Red Bull has appointed Tom Hart to take over race engineering duties alongside incoming head of racing Tom McCullough.",
+        "Before Lambiase's departure, Verstappen presented him with a signed helmet reading 'Memories made. Dreams achieved. Friends for life.' For Lambiase, that personal connection remains intact regardless of the new colours he wears on the pit wall."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/gianpiero-lambiase-opens-up-on-what-he-will-miss-most-about-relentless-max-verstappen/10881491/"
+      },
+      "wiki": "Gianpiero_Lambiase",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YMXbjXm2/s6/max-verstappen-red-bull-racing-a10881491-b707-2.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-aston-martin-confirms-jonathan-wheatley-as-team",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "f1",
+        "aston-martin",
+        "adrian-newey",
+        "jonathan-wheatley"
+      ],
+      "title": "Aston Martin Confirms Jonathan Wheatley as Team Principal in Management Overhaul",
+      "snippet": "With Adrian Newey stepping back to lead technical development, former Red Bull stalwart Jonathan Wheatley takes the operational reins.",
+      "body": [
+        "Aston Martin has officially confirmed Jonathan Wheatley as its new Formula 1 team principal, completing a sweeping management restructuring. The move allows Adrian Newey to vacate the team boss role he held temporarily in 2026 and refocus exclusively on his primary technical and design duties.",
+        "Wheatley arrives on 1 January 2027 following the conclusion of his gardening leave from Audi and Sauber. His appointment marks the fourth team principal change at Silverstone in four years, ending an unstable spell that saw Mike Krack, Andy Cowell, and Newey cycle through the post."
+      ],
+      "more": [
+        "Newey had acknowledged earlier in the year that administrative and media duties were pulling him away from his technical strengths. Operating the team principal position in practice had required former boss Mike Krack to absorb various day-to-day duties, contributing to Krack's eventual departure from the outfit.",
+        "To build a clearer chain of command, executive chairman Lawrence Stroll and Newey reorganized the senior leadership. Enrico Cardile has been promoted to Managing Director of Performance and Technical, while Wheatley will govern sporting and trackside operations. Both Cardile and Wheatley will report directly to Newey, who retains an ownership stake as managing technical partner.",
+        "Wheatley brings decades of pit-lane experience, starting out in 1991 as a junior mechanic at Benetton and rising to chief mechanic at Renault. He later spent over 18 years at Red Bull Racing as sporting director before a one-year stint leading Audi's project.",
+        "The management reset follows a brutal 2026 campaign in which Aston Martin scored just seven points, finishing 10th in the constructors' standings amid severe performance deficits from their Honda power unit. With Wheatley in place, alongside a new factory and wind tunnel, the team hopes its operational foundation is finally robust enough to reverse its fortunes."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/official-aston-martin-announces-jonathan-wheatley-as-new-f1-team-principal/10882045/"
+      },
+      "wiki": "Jonathan_Wheatley",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/6grQ4pbY/s6/jonathan-wheatley-2.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-sergio-perez-sets-f1-exit-date-for-2029-to-prior",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-10",
+      "style": "news",
+      "tags": [
+        "f1",
+        "sergio-perez",
+        "cadillac"
+      ],
+      "title": "Sergio Perez Sets F1 Exit Date for 2029 to Prioritize Family Life",
+      "snippet": "Rejecting the modern push to race well past 40, the Mexican driver commits to Cadillac for three final seasons.",
+      "body": [
+        "While contemporaries like Fernando Alonso and Lewis Hamilton continue racing past their 40th birthdays, Sergio Perez has drawn a firm line under his Formula 1 career. Having signed an extension keeping him at Cadillac through 2029, the 36-year-old veteran confirmed his current contract will be his absolute last.",
+        "Perez initially joined the nascent American outfit after a sabbatical year following his Red Bull exit, anticipating a brief stopgap before walking away. Instead, he chose to anchor the young team through its teething problems, but insists he will leave the grid when this agreement wraps up."
+      ],
+      "more": [
+        "Speaking to the media, Perez emphasized that his decision hinges entirely on his young family. While acknowledging he still possesses the passion and fitness to race into his forties, he explained that the heavy commitments of modern F1 travel make prolonged careers a sacrifice he is no longer willing to make once his contract expires.",
+        "Explicitly announcing a retirement date years ahead of time is unusual in Grand Prix racing, where drivers typically depart either when contracts dry up or via abrupt walkaways, as seen with Jackie Stewart in 1973 or Nico Rosberg in 2016.",
+        "The announcement comes on the heels of a difficult inaugural season for Cadillac. The team endured 16 retirements, a DNS, and zero points, with a best finish of 13th for team-mate Valtteri Bottas. Perez was stripped of a potential tenth-place finish in Monaco after receiving a 10-second penalty for a restart infringement.",
+        "Cadillac's ownership moved quickly to address performance issues by replacing team principal Graeme Lowdon with Marcin Budkowski. Perez admitted the initial squad framework leaned too heavily on a multi-year horizon, noting that he is actively pushing the team to modernize immediately so his final three-year stint yields competitive results."
+      ],
+      "source": {
+        "id": "f1-autosport",
+        "name": "Autosport",
+        "url": "https://www.autosport.com/f1/news/perez-to-end-f1-career-in-2029/10881959/"
+      },
+      "wiki": "Sergio_Pérez",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0kZXkdy6/s6/sergio-perez-cadillac-racing-2.jpg",
+      "lang": "en"
+    }
+  ]
+}

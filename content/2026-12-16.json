@@ -1,0 +1,1063 @@
+{
+  "date": "2026-12-16",
+  "number": 40,
+  "longread": {
+    "id": "design-the-invisible-rhythm-7-years-of-notes-on-drawing",
+    "topic": "design",
+    "kind": "longread",
+    "published": "2026-12-15",
+    "style": "story",
+    "tags": [
+      "character-design",
+      "concept-art",
+      "illustration",
+      "visual-development"
+    ],
+    "title": "The Invisible Rhythm: 7 Years of Notes on Drawing Living Characters",
+    "snippet": "Concept artist Frunze Babakhanyan shares the foundational mental checks—from silhouette tests to shape language—that keep character designs from falling apart.",
+    "body": [
+      "Every memorable character starts as an impulse, but translating that raw spark into an expressive, readable figure requires a surprising amount of quiet discipline. Concept artist Frunze Babakhanyan, drawing from over seven years in the industry, treats character design not as a rigid checklist of technical rules, but as an interconnected structure of small, deliberate habits. Whether sketching purely for fun or building assets for professional production, the ultimate test remains deceptively personal: would you want to play as this character, be them, or spend hours uncovering their story? If that magnetic pull isn't there, the drawing simply isn't finished.",
+      "The journey begins far from clean rendering. In the early ideation phase, Babakhanyan creates rough mood sketches aimed at testing unexpected, even wild directions rather than immediate polish. The key is to avoid settling on repetitive variations of the same figure. Instead, it is a deliberate search for whatever core trait makes the character unique, experimenting wildly with exaggerated silhouettes, proportions, and shapes to see what best speaks to their role and personality.",
+      "Before any fine detail is ever introduced, the silhouette must stand entirely on its own. One of Babakhanyan's favorite diagnostic tools is filling the entire sketch with a single flat color. Stripping away internal linework and rendered textures exposes the pure graphic shape, immediately spotlighting areas that feel repetitive, muddy, or visually unbalanced. A readable silhouette relies on a dynamic mix of big, medium, and small forms, preventing every edge from fighting for the exact same amount of visual weight.",
+      "Underneath that exterior contour lies the subtle psychology of shape language. The geometry chosen dictates the gut feeling an audience experiences before conscious thought kicks in. Sharp, elongated, and angled shapes convey fast movement, dynamic energy, or an edge of lethal danger. Broader, squarer forms project immobility, physical weight, and grounded power, while soft, rounded curves naturally foster approachability and warmth. Using these basic geometric archetypes gives immediate clarity to the traits you want seen first.",
+      "To keep a figure from feeling like a static collage of shapes, Babakhanyan focuses heavily on directional flow lines. When shapes are carefully oriented, their contours act as an invisible current, nudging the viewer's gaze effortlessly through the design rather than letting their attention bounce around at random. These connective paths don't always need to be literally drawn lines; the human eye will instinctively bridge the gaps across a silhouette if the rhythmic placement of the forms suggests where to travel next.",
+      "Stylized design also grants permission to discard real-world human anatomy in service of story. Exaggerating proportions—stretching out a neck, shrinking a head, or ballooning the size of the hands—can unlock completely distinct personality traits from the exact same initial concept. The trick is letting playful distortion serve the larger concept without losing coherence.",
+      "That sense of coherence is maintained through visual hierarchy. Every successful design requires a definite focal point, established through intentional value contrast, a sharp accent color, or a concentrated cluster of fine detail. Just as vital as the focal area are the quieter, simpler surfaces surrounding it. Without rest areas for the viewer's eyes, a design quickly descends into exhausting visual noise. Knowing where to subtract or leave out a detail is just as crucial as knowing where to place one.",
+      "Even external equipment must play by these rules. Rather than treating a prop or a weapon as an afterthought tacked on at the end, Babakhanyan integrates it directly into the character’s identity. The silhouette of a carried object can subtly mirror the dominant forms of the figure, while its materials and color scheme tie seamlessly into the costume. A tool should always read as an authentic extension of who is carrying it, carrying its own chapter of their history.",
+      "Interestingly, the timing of visual research is just as vital as the research itself. While references are indispensable, Babakhanyan intentionally keeps them away during the earliest sketches. Opening the blank page without outside images avoids locking into someone else's shapes, historical garments, or established archetypes too early. Only after the core idea and gesture stand firmly on their own do references enter the workflow—brought in to solve specific problems like fabric drapery, mechanical joints, or believable hardware.",
+      "The process finally resolves into three structured stages: establishing the concept through bold silhouettes and proportions, building the figure up with clean line art and a disciplined, limited palette that separates planes, and finishing with calculated accents. When all these moving parts harmonize, a character stops being a technical drawing and starts feeling like someone alive, possessing weight, intent, and an untold story waiting to unfold."
+    ],
+    "source": {
+      "id": "creative-bloq",
+      "name": "Creative Bloq",
+      "url": "https://www.creativebloq.com/features/16-pro-tips-for-better-character-design"
+    },
+    "wiki": "Character_design",
+    "imageUrl": "https://cdn.mos.cms.futurecdn.net/PxJCcPocS4BrhhoTFnpLc7-1920-80.jpg",
+    "lang": "en"
+  },
+  "items": [
+    {
+      "id": "til-how-tank-periscopes-and-train-cars-launched-the",
+      "topic": "til",
+      "sub": "story",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "story",
+      "tags": [
+        "space-race",
+        "nasa",
+        "engineering",
+        "history"
+      ],
+      "title": "How Tank Periscopes and Train Cars Launched the American Space Age",
+      "snippet": "Faced with a strict $25,000 budget cap, rocket engineers built America's foundational test stand out of salvaged railroad tankers and dirt.",
+      "body": [
+        "When Wernher von Braun and his rocket team arrived at Alabama's Redstone Arsenal under Operation Paperclip, they urgently needed a static test stand for military and space rockets. The problem was bureaucracy: any construction project exceeding $25,000 required explicit Congressional appropriation.",
+        "Refusing to wait, designer Fritz A. Vandersee drew up an interim test facility built strictly within the $25,000 budget. The bulk of the money was poured into a solid concrete foundation, while the rest of the installation was assembled from military scrap found around the base.",
+        "Three railroad tank cars previously used for wartime chemical transport were cleaned, modified, and buried under a dirt berm to serve as control bunkers. For safe viewing windows during rocket firings, the team salvaged surplus periscopes from Army tanks."
+      ],
+      "more": [
+        "Following the end of World War II, von Braun's team had been relocated first to Fort Bliss, Texas, and subsequently to Huntsville, Alabama. Their mandate was to advance propulsion systems for missile programs and, ultimately, crewed space flight as the Space Race intensified.",
+        "The cobbled-together Redstone Test Stand hosted its inaugural static firing in the spring of 1953, testing a Redstone missile. Despite its frugal beginnings, the improvised facility became the proving ground for early American spaceflight.",
+        "Between 1953 and its decommissioning in October 1961, the stand endured 362 static rocket tests. It handled developmental trials that pushed liquid rocket engines forward, as well as critical acceptance testing for operational missions.",
+        "Among its milestones, the stand cleared the Juno I vehicle that launched Explorer 1, America's first satellite. It also qualified the Jupiter vehicles carrying the first American primates into space, and every Mercury-Redstone rocket that sent America's initial astronauts into suborbital space.",
+        "In 1976, the site was restored for the United States Bicentennial and fitted with a display Redstone missile. Today, the facility holds dual recognition as an Alabama Historic Civil Engineering Landmark and a National Historic Landmark—sitting directly in view of Huntsville's modern active engine test stands."
+      ],
+      "source": {
+        "id": "atlas-obscura",
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/historic-redstone-test-stand"
+      },
+      "wiki": "Redstone_Test_Stand",
+      "lang": "en"
+    },
+    {
+      "id": "til-why-game-theorists-say-you-should-bluff-in-scrab",
+      "topic": "til",
+      "sub": "til",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "til",
+      "tags": [
+        "scrabble",
+        "game-theory",
+        "mathematics",
+        "board-games"
+      ],
+      "title": "Why Game Theorists Say You Should Bluff in Scrabble",
+      "snippet": "It turns out Scrabble isn't just about vocabulary and tile counts—under the right conditions, optimal play requires poker-style bluffing.",
+      "body": [
+        "In a study published in the Recreational Mathematics Magazine, researchers Nick Ballard and Timothy Y. Chow proved that the mathematically optimal move in certain Scrabble endgames is an intentional bluff.",
+        "When trailing late in a match with specific tile distributions, a player's best course can be to adopt a mixed equilibrium strategy—bluffing with a probability of exactly 2/3. By projecting an empty threat they cannot actually fulfill, the player tricks their opponent into wasting a turn to block the feint, clearing the path for their true winning play.",
+        "The scenario represents what the authors believe is the first published Scrabble position where an equilibrium strategy strictly demands a randomized, mixed approach."
+      ],
+      "more": [
+        "Consider a scenario where you've managed a high-scoring bingo like GROGSHOP, only for your opponent to counter with UNUSUAL, leaving you trailing 476 to 344 near the end of the match. With a difficult rack such as MKNOSYZ and only nine unseen letters remaining, standard point-maximization leaves you with virtually no chance of closing the gap.",
+        "That is where game theory steps in. Ballard and Chow analyzed the information asymmetry of Scrabble endgames, where you know your own rack, the board layout, and the pool of unseen tiles, but cannot be sure which tiles sit on your rival's rack versus in the bag.",
+        "By playing a word that threatens an enormous subsequent score on the following turn—even though you lack the specific tile to complete it—you force an opponent into a defensive dilemma. If they move to block the fictitious attack, they surrender tempo and board control, opening up the alternative path you actually had planned.",
+        "The analysis highlights just how complex tournament Scrabble mechanics can be. According to statistics on the NWL2023 tournament word list, competitive players operate within a pool of 196,601 valid words. Among those, there are 64 words containing Q without U (like FAQIR), 139 with no standard vowels (like RHYTHMS), and 2,248 containing all five vowels (such as DIALOGUE).",
+        "Furthermore, 34,163 words in the official list possess at least one anagram. The most versatile stem of all is SPARE, which belongs to an anagram family spanning 12 distinct tournament-legal words."
+      ],
+      "source": {
+        "id": "futility-closet",
+        "name": "Futility Closet",
+        "url": "https://www.futilitycloset.com/2026/12/14/bluffing-in-scrabble/"
+      },
+      "wiki": "Scrabble",
+      "imageUrl": "https://www.futilitycloset.com/wp-content/uploads/2026/12/2026-12-14-bluffing-in-scrabble.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "motion-adobe-ships-substance-3d-designer-16-1",
+      "topic": "motion",
+      "sub": "tools",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "news",
+      "tags": [
+        "substance-designer",
+        "3d-design",
+        "materials",
+        "vfx"
+      ],
+      "title": "Adobe Ships Substance 3D Designer 16.1",
+      "snippet": "Substance 3D Designer gets open-standard MaterialX support alongside an updated visual redesign for its node graph.",
+      "body": [
+        "Adobe has rolled out version 16.1 of Substance 3D Designer, its node-based material authoring software widely used across games, visual effects, and 3D pipelines.",
+        "The major highlight of this update is the integration of MaterialX support, along with a refreshed look for the core node graph workspace to streamline material creation."
+      ],
+      "more": [
+        "Substance 3D Designer has long been a staple in production environments for generating procedural textures, materials, and 3D patterns via node networks.",
+        "With the release of version 16.1, Adobe introduces MaterialX support to the tool. MaterialX, originally developed by Lucasfilm and Industrial Light & Magic, acts as an open standard for describing rich material networks across different render engines and applications.",
+        "Alongside MaterialX capabilities, the update delivers a refreshed visual interface specifically focused on the node graph, refining usability when building complex procedural graphs.",
+        "The update also incorporates additional workflow changes across the authoring pipeline to enhance day-to-day material and pattern development."
+      ],
+      "source": {
+        "id": "cgchannel",
+        "name": "CG Channel",
+        "url": "https://www.cgchannel.com/2026/12/adobe-releases-substance-3d-designer-16-1/"
+      },
+      "wiki": "Substance_Designer",
+      "lang": "en"
+    },
+    {
+      "id": "motion-how-the-third-floor-built-optimus-prime-awakenin",
+      "topic": "motion",
+      "sub": "techniques",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "explainer",
+      "tags": [
+        "the-third-floor",
+        "vfx",
+        "lighting",
+        "rigging",
+        "animation"
+      ],
+      "title": "How The Third Floor Built Optimus Prime: Awakening",
+      "snippet": "A behind-the-scenes look reveals the clever rigging tricks and real-time lighting system behind the Transformers animated short.",
+      "body": [
+        "Visualization powerhouse The Third Floor has revealed the production methods behind their animated short, Optimus Prime: Awakening.",
+        "The project relied heavily on custom rigging tricks alongside Hummingbird, the studio's in-house real-time lighting setup, to bring the Autobot leader to life."
+      ],
+      "more": [
+        "Known primarily for its extensive previsualization and postvis contributions to Hollywood blockbusters, The Third Floor stepped directly into animated short production with Optimus Prime: Awakening.",
+        "Key to the production workflow was the handling of complex mechanical transformations and character movement, achieved through specialized rigging tricks designed for the short's dynamic sequences.",
+        "Lighting the short required rapid feedback, which the team accomplished using Hummingbird—their proprietary real-time lighting platform.",
+        "The workflow demonstrates how real-time lighting pipelines and focused technical rigging can speed up asset iteration for cinematic stylized animation."
+      ],
+      "source": {
+        "id": "cgchannel",
+        "name": "CG Channel",
+        "url": "https://www.cgchannel.com/2026/12/discover-how-the-third-floor-created-optimus-prime-awakening/"
+      },
+      "wiki": "The_Third_Floor,_Inc.",
+      "lang": "en"
+    },
+    {
+      "id": "motion-base-fx-breaks-down-684-shots-for-visionquest",
+      "topic": "motion",
+      "sub": "techniques",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "explainer",
+      "tags": [
+        "base-fx",
+        "vfx",
+        "marvel",
+        "compositing"
+      ],
+      "title": "Base FX Breaks Down 684 Shots for VisionQuest",
+      "snippet": "From citywide environments to gruesome macro elements, Base FX details its extensive shot work on the Marvel series.",
+      "body": [
+        "Visual effects studio Base FX has shared a comprehensive breakdown of its work on Marvel's superhero series VisionQuest, covering 684 delivered visual effects shots.",
+        "The reel showcases the wide range of effects required by the production, spanning sprawling digital environment builds to detailed biological visual elements."
+      ],
+      "more": [
+        "Base FX handled a broad spectrum of post-production visuals for Marvel's VisionQuest series, touching hundreds of distinct shots across multiple sequences.",
+        "The studio's breakdown details the digital construction of the fictional city of Madripoor, blending environmental assets, matte paintings, and set extensions to ground the backdrop.",
+        "Contrasting the large-scale architectural shots, the work also involved visceral, hyper-detailed CG elements, including the digital execution of a severed eyeball.",
+        "Breakdowns like this highlight the sheer breadth of assets modern episodic visual effects vendors must deliver under unified pipeline workflows."
+      ],
+      "source": {
+        "id": "cgchannel",
+        "name": "CG Channel",
+        "url": "https://www.cgchannel.com/2026/12/watch-basefxs-varied-vfx-breakdown-for-visionquest/"
+      },
+      "wiki": "Base_FX",
+      "lang": "en"
+    },
+    {
+      "id": "ai-why-anthropic-and-openai-sdks-blew-up-a-tiny-go",
+      "topic": "ai",
+      "sub": "innovation",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "reddit",
+      "tags": [
+        "golang",
+        "llm-apis",
+        "software-engineering",
+        "anthropic",
+        "openai"
+      ],
+      "title": "Why Anthropic and OpenAI SDKs blew up a tiny Go binary to 100 MB",
+      "snippet": "A simple Go utility jumped to over 100 MB just by importing LLM client libraries, revealing a clash between SDK design and Go's linker.",
+      "body": [
+        "While assembling a basic Go project to call LLM APIs, developer Joel discovered his compiled binary suddenly ballooned over 100 MB. Roughly 75 MB of that dead weight stemmed entirely from importing official client SDKs from Anthropic and OpenAI.",
+        "The Anthropic SDK source tree is notoriously massive—requiring 2 GB just to build—and both libraries generate extensive codebases straight from API schemas. But the real culprit behind the binary bloat turned out to be an unfortunate interaction with Go's dead-code elimination."
+      ],
+      "more": [
+        "Go's linker relies on static analysis to discard unused functions, but this process breaks whenever runtime reflection gets involved. If a program calls `reflect.Value.MethodByName` with an unknown string, the linker conservatively retains all exported methods across the codebase.",
+        "Joel had imported standard HTML templating (`html/template`) for a lightweight interface. Because `html/template` relies heavily on runtime reflection to inspect dynamic context fields, every service method attached to `openai.Client` and `anthropic.Client` was forcefully linked into the final binary—pulling along roughly 500 API service routines despite making only one basic call.",
+        "Even without templating reflection, the libraries still left massive traces: 25 MB for OpenAI and 8 MB for Anthropic. In OpenAI's Go package, complex union response types are registered inside global `func init()` routines to parse polymorphic JSON discriminators. Because `init()` functions execute unconditionally at startup, dead-code analysis can never discard those referenced types.",
+        "While frontier AI labs operate advanced internal coding models capable of catching software inefficiencies, their published SDKs remain sprawling auto-generated monoliths. For lightweight projects, bypassing client libraries in favor of plain HTTP calls immediately drops the binary back down to lightweight sizes."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://jo3-l.dev/posts/chonky-sdk/"
+      },
+      "wiki": "Go_(programming_language)",
+      "lang": "en"
+    },
+    {
+      "id": "ai-marie-kondo-for-neural-networks-fine-tuning-by-d",
+      "topic": "ai",
+      "sub": "local-llm",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "explainer",
+      "tags": [
+        "fine-tuning",
+        "local-llm",
+        "neural-networks",
+        "machine-learning"
+      ],
+      "title": "Marie Kondo for neural networks: fine-tuning by deleting weights",
+      "snippet": "New research shows you can fine-tune a model simply by zeroing out a tiny fraction of its gate weights instead of updating them.",
+      "body": [
+        "In modern language models, feed-forward layers rely on Gated Linear Units (like SwiGLU) to manage information flow. One matrix determines what should pass through, while another controls the actual transformation. Normally, fine-tuning involves either tweaking all parameters or appending adapters via LoRA.",
+        "A recent paper titled 'The Surprising Effectiveness of Deleting Weights in LLM Post-Training' demonstrated an intriguing alternative: you can effectively train a model simply by zeroing out selective gate weights. By generating a compact binary mask covering less than 0.05% of parameters, the model adapts cleanly to new tasks while preserving prior knowledge far better than full fine-tuning."
+      ],
+      "more": [
+        "Developer Ian Barber decided to test the concept empirically by training Liquid's compact LFM3-1.7B on Wordle tasks. While the untreated base model scored zero, applying deletion tuning pushed success to 81%, outperforming traditional full fine-tuning (69%) and LoRA (68%) across his early seeds.",
+        "Deleting weights in this context does not simply silence neurons. Because some parameters are negative, wiping them out actually forces gates open, allowing dormant pathways to activate. The result behaves like a suppression mechanism that sculpts around mistakes without warping the base geometry of the learned latent space.",
+        "Crucially, the resulting binary mask occupied roughly 4MB, offering full fine-tuning-tier performance at the storage footprint of a low-rank adapter. The baseline model degradation remained minimal under recommended learning rates, though pushing rates too aggressively eventually warped performance.",
+        "The strangest revelation lay in how arbitrary the zeroed weights appeared. When running two separate seeds that achieved identical benchmarks, the sets of deleted weights overlapped by merely 6%. While the model consistently targeted the same transformer blocks, the exact coordinates chosen made little difference—proving that in neural networks, where you prune matters far more than the specific individual weights you discard."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://ianbarber.blog/2026/11/18/this-weight-does-not-spark-joy/"
+      },
+      "wiki": "Fine-tuning_(deep_learning)",
+      "imageUrl": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvaTAud3AuY29tXC9pYW5iYXJiZXIuYmxvZ1wvd3AtY29udGVudFwvdXBsb2Fkc1wvMjAyNFwvMTFcL2Nyb3BwZWQtbG9nby1yZW1vdmViZy1wcmV2aWV3LnBuZz9maXQ9NDI1JTJDNDI1JnNzbD0xIiwidHh0IjoiSWFuXHUyMDE5cyBCbG9nIiwidGVtcGxhdGUiOiJlZGdlIiwiZm9udCI6IiIsImJsb2dfaWQiOjIzODYzMzU2NX0.fq3U-V5MT1pTFs8OrXpT6sb83b9JfIPBwAcqO8AHRQQMQ",
+      "lang": "en"
+    },
+    {
+      "id": "ai-nvidia-releases-nemotron-3-5-decision-to-take-on",
+      "topic": "ai",
+      "sub": "local-llm",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "nvidia",
+        "open-weights",
+        "ai-agents",
+        "nemotron"
+      ],
+      "title": "Nvidia releases Nemotron 3.5 Decision to take on fast agent routing",
+      "snippet": "Nvidia has launched an open-weight 8-billion parameter decision model tailored for quick logic evaluations in agent workflows.",
+      "body": [
+        "Agentic workflows often do not require massive reasoning models just to evaluate simple probabilities or run pre-action checks. Nvidia has entered the race with Nemotron 3.5 Decision, an 8-billion parameter open-weight model engineered specifically for high-speed, repeatable decisions.",
+        "The model targets a category popularized earlier this year by startup TypeSafe AI's Jev model, which rapidly captured a quarter of all routing queries across developer platforms like Vercel's AI gateway."
+      ],
+      "more": [
+        "Unlike proprietary decision services offered by Microsoft, Google, or TypeSafe AI, Nvidia's offering is freely accessible on Hugging Face. The open-weight architecture allows developers to self-host and customize post-training routines on proprietary enterprise datasets.",
+        "Decision models essentially act as lightweight gatekeepers inside autonomous agent stacks. They assess risks, evaluate intermediate probabilities, run security checks, and determine whether a task can proceed autonomously or needs to escalate to an expensive frontier model or a human supervisor.",
+        "Naturally, Nvidia heavily optimized Nemotron 3.5 Decision to extract peak performance when running on its own hardware platforms. It is also being supported across third-party infrastructure providers including neoclouds like OpenRouter, Baseten, and Lambda.",
+        "Enterprise adoption has started early, with companies including CrowdStrike, ServiceNow, Docusign, and SAP already deploying the model to streamline their automated logic pipelines without running up frontier API costs."
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch · AI",
+        "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+      },
+      "wiki": "Nvidia",
+      "imageUrl": "https://techcrunch.com/wp-content/uploads/2019/10/GettyImages-491580488.jpg?resize=1200,900",
+      "lang": "en"
+    },
+    {
+      "id": "bike-why-canyon-just-doubled-down-on-cyclocross-when",
+      "topic": "bike",
+      "sub": "gear",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "video",
+      "tags": [
+        "canyon",
+        "cyclocross",
+        "gravel-bikes",
+        "bike-geometry"
+      ],
+      "title": "Why Canyon Just Doubled Down on Cyclocross When Everyone Else Gave Up",
+      "snippet": "With gravel bikes dominating showroom floors and squeezing cyclocross toward extinction, Canyon went ahead and released a brand-new Inflite anyway.",
+      "body": [
+        "Gravel bikes have spent the last few years quietly swallowing the off-road drop-bar market whole, leaving traditional cyclocross machines facing near extinction. With their slacker head angles, massive tire clearances, and all-day comfort, gravel setups have become the default choice for anyone heading away from tarmac.",
+        "Yet Canyon has decided to swim against the current, unveiling a brand-new version of their dedicated cyclocross racer, the Inflite. The launch raises an obvious question for modern riders: why invest heavy engineering resources into a hyper-specific race platform when most brands are dropping their cross lineups entirely?",
+        "In a deep dive on GCN Tech, Si Richardson breaks down what actually changed on the new Inflite frame, the crucial geometry differences separating aggressive cross racing from endurance gravel, and who this uncompromising machine is actually for."
+      ],
+      "more": [
+        "The fundamental divergence between cyclocross and gravel comes down to handling and intended terrain. While gravel rigs prioritize stable, relaxed wheelbases that can cruise down washboard fire roads for six hours, cyclocross frames are designed around tight, aggressive handling. Higher bottom brackets are mandatory to avoid pedal strikes on off-camber ruts and over hurdles, while steep head angles deliver instant flickability around tight grassy tape.",
+        "Over the past decade, general consumers consistently opted for versatility over pure racing edge. The everyday utility of mounting wider rubber and frame bags turned gravel bikes into bestsellers, leading several major bike manufacturers to quietly consolidate their catalogs by pushing gravel models into cross races instead.",
+        "Canyon's decision to revitalize the Inflite highlights an enduring commitment to specialized racing performance. For athletes contending through an hour of full-gas mud, sand, and sharp switchbacks, compromise means lost seconds. The Inflite's distinctive top tube kink—originally sculpted to make shoulder-carrying effortless on steep run-ups—remains a hallmark of that singular race focus.",
+        "The new model introduces subtle refinement rather than a complete philosophical shift, maintaining pure racing geometry while updating tube shaping and integration. For dedicated winter mud racers and anyone who prefers sharp, twitchy handling over leisurely gravel cruising, the release is a rare bit of good news in an increasingly homogenized market."
+      ],
+      "source": {
+        "id": "gcn",
+        "name": "GCN (YouTube)",
+        "url": "https://www.youtube.com/watch?v=6GU9qc0Yar0"
+      },
+      "video": {
+        "provider": "youtube",
+        "id": "6GU9qc0Yar0",
+        "title": "Why Have Canyon Released A Type Of Bike That No One Buys?"
+      },
+      "lang": "en"
+    },
+    {
+      "id": "bike-anti-cyclist-hostility-on-the-costa-blanca-reach",
+      "topic": "bike",
+      "sub": "gravel",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "costa-blanca",
+        "road-safety",
+        "training",
+        "spain"
+      ],
+      "title": "Anti-Cyclist Hostility on the Costa Blanca Reaches a Tipping Point",
+      "snippet": "Local Spanish pro Juan Ayuso speaks out as winter training hubs face mounting friction, graffiti, and pins scattered across roads.",
+      "body": [
+        "Spain's Costa Blanca has long been cycling's winter capital, attracting hundreds of professional squads and amateur pelotons chasing mild weather and mountain climbs. But local frustration with the massive seasonal influx has reached an alarming breaking point.",
+        "Recent incidents across the region have escalated beyond grumbles to open sabotage, including reports of pins deliberately scattered on popular tarmac descents and graffiti reading 'cyclists go home'.",
+        "Local resident and pro cyclist Juan Ayuso has stepped forward to address the hostility, expressing sympathy for frustrated residents while calling for urgent solutions to de-escalate tensions before serious injuries occur."
+      ],
+      "more": [
+        "Every winter, the southeastern coast of Spain transforms into an open-air training camp for WorldTour squads and holidaying amateur groups alike. While the annual arrival fuels local hospitality businesses during off-peak tourism months, it also chokes narrow mountain passes and rural secondary roads with large, slow-moving packs of riders.",
+        "The friction between regular motorists trying to go about their daily routines and pelotons taking up full lanes has boiled over into outright hostility. The deliberate deployment of pins on roads poses extreme hazards not just for bike riders at high descending speeds, but also for standard car tires and local motorcycle commuters.",
+        "Ayuso, who grew up riding these exact roads, acknowledged that the volume of cyclists can easily overwhelm quiet local infrastructure. Admitting that he understands why residents are getting tired of the constant congestion, he stressed that coexistence requires compromise and mutual respect from both sides rather than aggressive escalation.",
+        "Finding actionable solutions will likely require cycling teams and tour operators to take greater accountability for group discipline, road etiquette, and peak-hour training routes to preserve safe access to some of Europe's premier riding terrain."
+      ],
+      "source": {
+        "id": "cyclingnews-gravel",
+        "name": "Cyclingnews · Gravel",
+        "url": "https://www.cyclingnews.com/pro-cycling/safety/i-do-understand-people-getting-tired-of-us-local-lad-juan-ayuso-tries-to-find-sympathy-and-solutions-amid-anti-cyclist-anger-on-the-costa-blanca/"
+      },
+      "wiki": "Costa_Blanca",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/FbUN6WFB6nNGUaMswKmZjH-1920-80.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-amazon-defender-chief-raoni-metuktire-dies-at-94",
+      "topic": "news",
+      "sub": "climate",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "amazon",
+        "indigenous-rights",
+        "conservation",
+        "brazil"
+      ],
+      "title": "Amazon defender Chief Raoni Metuktire dies at 94",
+      "snippet": "The Kayapó leader spent seven decades championing rainforest conservation and Indigenous land rights.",
+      "body": [
+        "Chief Raoni Metuktire, one of the most prominent defenders of the Amazon rainforest, has died at the age of 94. A leader of the Kayapó people in eastern Brazil, Metuktire was globally recognized for his tireless advocacy for Indigenous rights and environmental protection.",
+        "His activism began in the 1950s, confronting the rapid destruction of the rainforest and campaigning against deforestation. In the 1980s, an international tour alongside musician Sting elevated the struggle of the Amazon to global prominence.",
+        "Throughout his life, Metuktire met with world leaders, popes, and monarchs to demand the protection of Indigenous lands, leaving behind a profound legacy in global environmental advocacy."
+      ],
+      "more": [
+        "Distinctive in his traditional feather headdress and lip plate, Raoni Metuktire became an enduring global symbol of resistance against the destruction of the world's largest rainforest. Born in the heart of the eastern Amazon, he witnessed decades of industrial encroachment upon ancestral territories.",
+        "His campaigning started in the 1950s, focused on securing demarcation and legal protections for Indigenous lands within Brazil. At a time when rainforest destruction was often overlooked internationally, he warned about the long-term ecological consequences of unchecked deforestation.",
+        "Metuktire gained international fame during the late 1980s through a high-profile world tour alongside British musician Sting. The campaign raised widespread awareness and funding for Amazonian conservation, establishing Indigenous rights as central to global climate discussions.",
+        "Over subsequent decades, Metuktire maintained pressure on Brazilian and international politicians. He frequently engaged with heads of state, popes, and royalty, consistently arguing that preserving the forest required recognizing the territorial rights of the communities living within it.",
+        "His passing marks the end of an era for Amazonian leadership, even as the environmental and territorial pressures he spent seven decades fighting remain urgent across South America."
+      ],
+      "source": {
+        "id": "bbc-world",
+        "name": "BBC News · World",
+        "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss"
+      },
+      "wiki": "Raoni_Metuktire",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/88a7/live/63a7a260-f83d-11f1-a177-cdd300155b36.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-israel-and-the-eu-signal-an-effort-to-mend-fract",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "diplomacy",
+        "israel",
+        "european-union",
+        "foreign-policy"
+      ],
+      "title": "Israel and the EU signal an effort to mend fractured ties",
+      "snippet": "Top diplomats from Israel and the EU met in Jerusalem to reset relations strained by the Gaza conflict and West Bank settler violence.",
+      "body": [
+        "Israel's new foreign minister, Yair Lapid, and EU foreign policy chief Kaja Kallas have met in Jerusalem to begin repairing deeply damaged diplomatic ties. Kallas termed the gathering an opportunity to place EU-Israel relations on a new footing.",
+        "The shift marks a sharp contrast from the prior Israeli government, which had cut off contact with Kallas entirely. The EU remains Israel's largest trading partner, and Lapid indicated initial diplomatic goodwill by announcing the reopening of Israel's embassy in Ireland and returning an ambassador to Spain.",
+        "While Lapid acknowledged a terrible human tragedy in Gaza and noted past failures to curb extremist settlers, European officials now expect concrete policy moves: establishing a Gaza peace plan, unfreezing Palestinian Authority tax revenues, and stopping illegal settlement expansion."
+      ],
+      "more": [
+        "Under the previous government of Benjamin Netanyahu, diplomatic relations between Brussels and Jerusalem reached historic lows. Former foreign minister Gideon Saar broke contact with Kallas after accusing her of privately comparing Israel to apartheid-era South Africa.",
+        "Tuesday’s reception offered a notably warmer tone. Lapid, while firmly rejecting apartheid and genocide allegations, explicitly distanced current leadership from past failures regarding settler violence in the occupied West Bank. He noted that the prior administration had failed to combat extremist Jewish settlers targeting Palestinians.",
+        "For Kallas, the change in tone reflected what she described as a domestic desire in Israel for a shift away from earlier extremist policies. However, European officials emphasize that diplomatic language alone will not alter European public sentiment, which has grown increasingly critical of Israel.",
+        "Brussels has set clear policy benchmarks for any genuine reset. These include halting settler violence, stopping settlement expansion deemed illegal under international law, and transferring withheld tax revenues vital to the solvency of the Palestinian Authority.",
+        "What comes next hinges on actual implementation. While Lapid's steps regarding Spain and Ireland reopen lines of communication, enduring cooperation with the European Union will depend entirely on tangible progress toward a sustainable peace framework for Gaza."
+      ],
+      "source": {
+        "id": "bbc-world",
+        "name": "BBC News · World",
+        "url": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss"
+      },
+      "wiki": "European_Union–Israel_relations",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2acb/live/69ed2d90-f88b-11f1-a177-cdd300155b36.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-at-the-g20-putin-s-talk-of-peace-meets-sharp-eur",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "g20",
+        "russia",
+        "ukraine",
+        "geopolitics"
+      ],
+      "title": "At the G20, Putin's talk of peace meets sharp European rebuke",
+      "snippet": "In a rare video address, Vladimir Putin claimed openness to Ukraine talks, drawing immediate pushback from European leaders.",
+      "body": [
+        "Russian President Vladimir Putin addressed the G20 summit via videolink from northwest Russia, stating that Moscow is open to a peaceful settlement in Ukraine. The gathering was hosted at President Donald Trump's golf resort in Doral, Florida.",
+        "European leaders swiftly confronted the claim, arguing that Putin bears sole responsibility for the nearly five-year war. British Prime Minister Andy Burnham and European Commission President Ursula von der Leyen urged Moscow to end the conflict immediately, while Italian Prime Minister Giorgia Meloni called for a lasting ceasefire.",
+        "Despite talk of short holiday ceasefires and a prisoner exchange, the front line remains stalled amid heavy aerial strikes, leaving little sign of a genuine breakthrough."
+      ],
+      "more": [
+        "Speaking remotely from his Valdai residence, Putin insisted that Russian military actions were not an invasion, instead framing them as defense of self-determination under international law. It was only his second address to the G20 since the full-scale conflict began in February 2022.",
+        "European leaders present in Florida offered direct pushback. German Chancellor Friedrich Merz confronted Russian Foreign Minister Sergey Lavrov in the room, highlighting that Russian forces had failed to gain a single square meter of territory over the past year despite heavy casualties.",
+        "The summit highlighted deep divisions between Western allies and Washington's approach. While European officials demanded an immediate withdrawal, Trump brushed off criticism of Putin, stating that Ukrainian President Volodymyr Zelenskyy also bore responsibility for negotiating an end to the war.",
+        "On the diplomatic front, Putin placed conditions on peace talks, demanding that the Ukrainian government confirm its legitimacy through elections—which are currently barred under Ukrainian martial law—and restore powers to its Constitutional Court.",
+        "On the ground, fighting along the 750-mile front line remains a virtual stalemate. Long-range aerial strikes have escalated sharply on both sides, with Russian strikes targeting Ukrainian electrical grids and bridges while Ukrainian strikes hit Russian oil refineries, causing domestic fuel shortages."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine"
+      },
+      "wiki": "G20",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/5616x3159+0+293/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F05%2F0e%2Faa2e0a614a76a579ee9402473a71%2Fap26348614770317.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "tech-meta-brings-its-muse-ai-agent-to-windows",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "ai-agents",
+        "meta",
+        "windows",
+        "desktop-apps"
+      ],
+      "title": "Meta Brings Its Muse AI Agent to Windows",
+      "snippet": "Months after rolling out to Mac, Meta's agentic AI assistant lands on Windows as a native app for both Intel and ARM PCs.",
+      "body": [
+        "Meta is expanding the footprint of its AI agent, Muse, by releasing an official Windows desktop app via the Microsoft Store. The launch fulfills a promise made in October and arrives shortly after the tool’s Mac release in September.",
+        "Unlike lightweight browser wrappers, this is a full Windows client supporting both x64 and ARM64 architectures. The software also offers optional deeper system permissions, enabling the agent to interact directly with PC workflows.",
+        "The move underscores the industry-wide race for desktop workspace control. With over 10 million users having created Muse agents by October, Meta joins rivals like OpenAI, Anthropic, and Google in keeping AI chat pinned directly to the operating system."
+      ],
+      "more": [
+        "Meta initially launched Muse in late summer and rapidly deployed a Mac desktop client just over a week later. Windows users, however, had to wait through the autumn months while the desktop client underwent development, despite earlier assurances.",
+        "Technical execution matters here: building a native application rather than a Progressive Web App (PWA) gives Muse smoother system integration, responsive performance, and broader compatibility across newer ARM-based laptops as well as traditional Intel and AMD hardware.",
+        "Muse's rapid adoption—scaling past 10 million agent configurations within weeks of debut—has forced competing model developers to rethink user engagement. When an AI moves from a browser tab into a system tray or shortcut key, it transitions from a search engine substitute into an active task assistant.",
+        "Desktop apps from Anthropic, Google, and OpenAI already allow users to draft documents, manipulate code, and query local contexts with minimal friction. Muse’s optional OS-level permissions hint at Meta’s long-term aim to let autonomous agents handle tasks directly across software environments."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/games/1056824/meta-muse-windows-app"
+      },
+      "wiki": "Meta_Platforms",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/apps.13769.14325599819234386.7ff47740-58c6-4e2e-b03b-aee3db111d92.ee4f1b8e-8e09-41d8-9e3e-f888dec85289.jpeg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "lang": "en"
+    },
+    {
+      "id": "tech-the-current-best-picks-in-truly-wireless-earbuds",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "list",
+      "tags": [
+        "audio-gear",
+        "wireless-earbuds",
+        "hardware",
+        "gadgets"
+      ],
+      "title": "The Current Best Picks in Truly Wireless Earbuds",
+      "snippet": "From clip-on ambient designs to class-leading mic isolation, here are the wireless earbuds standing out across platforms.",
+      "body": [
+        "Modern wireless earbuds have matured into highly specialized tools. While noise cancellation and seamless phone integration remain baseline expectations, recent tests highlight major leaps in ambient awareness and microphone clarity.",
+        "For daily usability across varying phone ecosystems, Soundcore’s Liberty 5 Pro punch well above their weight with exceptional background noise filtering on phone calls. Meanwhile, Apple’s third-generation AirPods Pro add foam-lined tips and integrated heart-rate monitoring to an already polished package.",
+        "Specialized form factors are also gaining ground: open-ear designs like the Soundcore AeroClip 2 wrap gently around the ear, allowing natural situational awareness during runs or rides without blocking out ambient traffic."
+      ],
+      "more": [
+        "Testing across busy street crossings, highway overpasses, and cafes shows microphone isolation has become the new audio frontier. The Soundcore Liberty 5 Pro stand out precisely because their onboard filtering manages to isolate speech from loud urban noise far better than several flagship models costing twice as much.",
+        "For iOS users, Apple’s AirPods Pro 3 lean harder into everyday convenience and fitness. Alongside standard active noise cancellation and transparency modes, the inclusion of integrated heart-rate sensors eliminates the need to strap on an Apple Watch purely for basic workout tracking. Upgraded foam-backed ear tips also provide noticeably improved passive physical isolation right out of the box.",
+        "Android users face a platform split: Samsung’s Galaxy Buds4 Pro replicate the tight ecosystem perks of iOS—delivering natural transparency audio, custom equalizers, and voice assistants—while Google’s Pixel Buds Pro 2 provide a much more compact, featherlight shell that secures tightly via stabilizing wing tips.",
+        "At the extreme ends of the spectrum, Bose’s QuietComfort Ultra (Gen 2) retain the crown for absolute noise reduction against droning subway and airplane frequencies, while ultra-budget alternatives like the $30 JLab Go Pop ANC prove that working active cancellation and app-based parametric EQ have trickled down to almost disposable price tags."
+      ],
+      "source": {
+        "id": "wired",
+        "name": "WIRED",
+        "url": "https://www.wired.com/story/best-wireless-earbuds/"
+      },
+      "wiki": "Headphones",
+      "imageUrl": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "tech-the-minimalist-formula-for-streamlined-travel-po",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "explainer",
+      "tags": [
+        "travel-gear",
+        "usb-c",
+        "chargers",
+        "hardware"
+      ],
+      "title": "The Minimalist Formula for Streamlined Travel Power",
+      "snippet": "Consolidating tangled adapters into multi-device GaN wall units and retractable power banks makes packing light genuinely effortless.",
+      "body": [
+        "Traveling with multiple electronics often results in dopp kits jammed with redundant proprietary bricks and tangled cords. By pivoting to modular GaN components and multi-device designs, it is possible to power an entire portable kit with just a few versatile pieces.",
+        "A compact multi-port GaN wall plug (such as a 67W unit featuring dual USB-C ports and a legacy USB-A socket) delivers enough sustained wattage to charge a laptop, wireless station, and smaller peripheral simultaneously without generating excessive bulk or heat.",
+        "Complementing that hub with a high-wattage 100W cable and a pocketable power bank featuring a built-in retractable cord ensures on-the-go phones, audio accessories, and laptops remain topped off without cord clutter."
+      ],
+      "more": [
+        "Gallium Nitride (GaN) semiconductors have fundamentally altered the size-to-power ratio of modern travel adapters. Because GaN components waste less energy as heat compared to traditional silicon, multi-port wall plugs can output laptop-grade power (such as 67 watts) from an enclosure small enough to fit into a jacket pocket.",
+        "On the move, portable power banks with integrated, retractable USB-C cables eliminate the common headache of hunting through bags for a loose tether. Units weighing around half a pound provide enough juice to bridge long train rides or flights while keeping cables neatly recessed when stowed.",
+        "For multi-device setups involving an ecosystem of phones, smartwatches, and earbuds, foldable magnetic Qi2 charging pads condense what used to be three separate wall plugs into a puck-sized disc weighing roughly four ounces.",
+        "Ultra-streamlined setups can take this one step further with hybrid 'fusion' battery banks that integrate folding wall prongs directly into the battery pack itself. These double as pass-through wall chargers when connected to an outlet, removing the separate wall adapter entirely from the packing list."
+      ],
+      "source": {
+        "id": "wired",
+        "name": "WIRED",
+        "url": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/"
+      },
+      "wiki": "USB-C",
+      "imageUrl": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "science-a-110-million-year-old-dino-trail-proves-trackwa",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "explainer",
+      "tags": [
+        "paleontology",
+        "dinosaurs",
+        "fossils",
+        "biomechanics"
+      ],
+      "title": "A 110-Million-Year-Old Dino Trail Proves Trackways Can Lie",
+      "snippet": "By analyzing a 158-meter trail of fossil footprints in 3D software, a researcher showed that a dinosaur's walk was far more erratic than short trackways suggest.",
+      "body": [
+        "In Dinosaur Valley State Park near Glen Rose, Texas, lies the 'Lone Ranger'—a 158-meter fossil trail containing 158 surviving footprints left by a large, two-legged carnivore roughly 110 million years ago. It remains the longest theropod trackway documented along the Paluxy River.",
+        "Instead of traveling to Texas, University of Queensland paleontologist Anthony Romilio studied the site by extracting footprint coordinates from publicly available park maps published by the Texas Parks and Wildlife Department. Importing them into 3D software allowed him to evaluate step-by-step gait and biomechanics from across the globe.",
+        "The analysis revealed an animal that meandered far more than expected. While the trail appears straight from above, the dinosaur's heading shifted by roughly six degrees between steps, with stride lengths swinging dramatically between 0.7 and 2.6 meters—all while simply walking."
+      ],
+      "more": [
+        "The project demonstrates how digital archives can yield fresh scientific insights from well-trodden ground. The maps used were originally created after a 2008–2009 survey designed simply to help state park visitors spot fossil prints in the riverbed. Yet their georeferenced accuracy proved sharp enough to reconstruct an ancient stride sequence in fine detail.",
+        "Crucially, the sheer length of the path offered a warning to paleontologists studying movement. In one isolated 26-meter stretch, the dinosaur's left-to-right steps were about 11 centimeters longer than its right-to-left steps. Had researchers examined only that single snippet, standard interpretations might have declared that the carnivore walked with a pronounced limp.",
+        "Looking across the entire 158-meter expanse told a different story. The asymmetry was entirely absent from the initial 110-meter stretch and proved statistically weak overall. Rather than suffering from a persistent injury, the dinosaur was simply adjusting its posture and foot placement across shifting ground.",
+        "Calculations also showed the predator never broke into a run, even as its stride lengthened in the second half of the path. The findings highlight the danger of drawing definitive conclusions about dinosaur locomotion from the tiny fragments of trackways that typically survive in the fossil record."
+      ],
+      "source": {
+        "id": "sci-news",
+        "name": "Sci.News",
+        "url": "https://www.sci.news/paleontology/lone-ranger-trackway-15266.html"
+      },
+      "wiki": "Acrocanthosaurus",
+      "imageUrl": "https://cdn.sci.news/images/2026/12/image_15266-Acrocanthosaurus-atokensis.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "design-how-sainte-maria-turns-graphic-ad-language-into",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "explainer",
+      "tags": [
+        "illustration",
+        "graphic-design",
+        "visual-culture",
+        "fine-art"
+      ],
+      "title": "How Sainte Maria Turns Graphic Ad Language Into Painterly Fine Art",
+      "snippet": "Drawing on commercial design and Matisse, the artist isolates grocery packaging and luxury loafers to reveal the hidden beauty of everyday objects.",
+      "body": [
+        "Artist and graphic designer Sainte Maria uses the visual syntax of commercial product marketing to create striking, contemplative still life paintings. Based between Paris and Düsseldorf, she isolates items like Alessi homeware, Prada loafers, and paper coffee bags, stripping away background clutter to elevate ordinary shapes and packaging into art.",
+        "Rather than using clean layouts to trigger a transaction, Maria reclaims the tools of advertising to invite slow observation. Working in opaque gouache and mixed media, she balances crisp silhouettes with tactile, hand-drawn warmth."
+      ],
+      "more": [
+        "Maria holds a Master’s degree in graphic design, an academic background that strongly informs her compositional choices. In commercial advertising, consumer goods are routinely isolated against clean fields of color so that logos, typography, and product silhouettes capture instant attention. Maria embraces that exact formula but subverts its purpose, focusing the viewer’s eye on texture, silhouette, and color balance rather than a sales pitch.",
+        "Her subject matter ranges effortlessly between elite fashion and neighborhood market stalls. She has illustrated Jil Sander garments, Céline necklaces, and a 2014 paper collage of a runway dress that landed early commissions with labels like Lela Rose. Yet she finds equal inspiration wandering supermarket aisles, captivated by the graphic vernacular of food packaging and vegetable crates.",
+        "Her painterly style blends naive art, the vibrant palettes of Henri Matisse, and the graphic sharpness of Saul Steinberg. A childhood fascination with Kuzma Petrov-Vodkin’s 1918 painting 'Still Life with a Herring' cemented her lifelong devotion to gouache, an opaque medium that provides rich, flat tones with just enough physical surface friction.",
+        "Personal moments often anchor these still lifes. During her first year living as an immigrant in Tbilisi, Georgia, she painted an issue of Luncheon magazine tied with red string—a meditation on how modest physical artifacts offer stability during major life disruptions. In other experiments, like her 'Elephant in the Field' art-book poster, she mixes fluid gouache with coarse digital brushstrokes, playing with the tension between organic gesture and modern visual tools."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/inspiration/instead-of-selling-the-object-i-turn-the-object-itself-into-a-piece-of-art-sainte-maria-on-finding-beauty-in-the-everyday/"
+      },
+      "wiki": "Still_life",
+      "imageUrl": "https://media.creativeboom.com/a80c65a3-05e2-4f38-8ca6-fbb556669d3a/conversions/9bcd4e4d272943610ed0bd2367174fa5cc0f2bdb-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "design-analogue-friction-and-bucket-verses-what-designe",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "list",
+      "tags": [
+        "graphic-design",
+        "branding",
+        "printmaking",
+        "typography"
+      ],
+      "title": "Analogue Friction and 'Bucket-Verses': What Designers Cared About in 2026",
+      "snippet": "From DIY Risograph archives to cinematic brand universes, design readers this year gravitated toward physical grit, candid critiques, and world-building.",
+      "body": [
+        "Design publication It's Nice That looked back at its 50 most-read features of 2026, revealing strong reader appetite for tangible craft and candid industry critique. Print culture and physical imperfections took center stage, with extensive interest in DIY Risograph printmaking, retro Photoshop friction, and analogue filmmaking.",
+        "Branding, meanwhile, leaned heavily into expansive world-building. Major commercial identities embraced cinematic storytelling, from dedicated in-house filmmaking crews to immersive narratives like KFC's 'bucket-verse'. On the editorial front, readers flocked to honest reckonings around ADHD, burnout, the perils of data-driven design, and the viability of the traditional agency model."
+      ],
+      "more": [
+        "A clear recurring theme of the year was the rejection of frictionless digital sheen. Readers spent significant time exploring Risotto's 50 Years of Print exhibition and independent publications like The Cloud Report, showing that hands-on DIY printing techniques continue to hold immense sway in an increasingly screen-dominated world.",
+        "This taste for tactile grit was echoed in moving image and digital art. Pieces spotlighting analogue filmmaking imperfections—exemplified in work like Olivia Rodrigo's music video for The Cure and Mackenzie Crook's Small Prophets—drew large audiences. In an interview, artist Robert Beatty made the case for retro Photoshop and deliberate friction, while writer Elizabeth Goodspeed analyzed why design flaws and imperfections serve as effective creative strategy.",
+        "Visual history also provided rich material. Deep dives into past aesthetics dominated traffic, including celebrations of 50 years of AIGA New York's poster archive, three decades of Pokémon art, and curated retrospectives of vintage matchbox designs.",
+        "Finally, the community showed an appetite for unvarnished professional debates. The year's single most-read piece questioned whether the creative agency model is officially dead, accompanied by viral essays unpacking freelance burnout, neurodiversity, and how obsessive reliance on user data can stifle genuine aesthetic invention."
+      ],
+      "source": {
+        "id": "its-nice-that",
+        "name": "It's Nice That",
+        "url": "https://www.itsnicethat.com/features/review-of-the-year-2026-top-50-most-read-141226"
+      },
+      "wiki": "Graphic_design",
+      "imageUrl": "https://m.itsnicethat.com/original_images/meta_images-06.png?class=w1440",
+      "lang": "en"
+    },
+    {
+      "id": "design-sanremo-s-hand-lettered-2027-logo-sparks-a-war-o",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "branding",
+        "identity-design",
+        "typography",
+        "controversy"
+      ],
+      "title": "Sanremo’s Hand-Lettered 2027 Logo Sparks a War Over Craft and Anti-AI Design",
+      "snippet": "Italy's most famous music festival unveiled a rough, hand-drawn logo explicitly designed to push back against generative AI—igniting fierce debate.",
+      "body": [
+        "The Sanremo Italian Song Festival has revealed the visual identity for its upcoming 77th edition, and it looks nothing like standard corporate branding. Designed by contemporary artist Marcello Maloberti, the logo features an irregular, hand-drawn 'S' shaped like a winding path, followed by loose, handwritten lettering.",
+        "Artistic director Stefano De Martino commissioned the raw identity as a direct reaction against generative AI visual backlash from the previous year. The deliberate celebration of human imperfection quickly sparked an online frenzy, with critics calling it amateurish and designers debating whether an artistic gesture truly functions as an effective brand identity."
+      ],
+      "more": [
+        "The Sanremo Festival, which originated in 1951 and served as the direct template for the Eurovision Song Contest, carries massive cultural weight in Italy. Following vocal pushback against AI-generated graphics during its 2026 broadcast, the festival deliberately pivoted toward visible human intervention for 2027. Maloberti was selected specifically for his Martellate ('hammer blows') practice, which centers on raw, compulsive handwritten text.",
+        "The artist's hand-lettering is slated to extend across the entire broadcast packaging, including singer names and song titles. De Martino framed the concept during a press conference as an essential defense of physical gesture and human craft in an age of automated digital polish.",
+        "Predictably, the unpolished identity provoked backlash across social media. Critics responded with the usual chorus of 'a child could do that' and flooded platforms with sarcastic redesigns, some even employing generative AI to produce glossy, hyper-detailed alternatives in minutes. Others mocked the simplicity by redrawing logos for global brands like Airbnb in the same scratchy handwriting.",
+        "Design observers, however, pointed out the underlying irony: attempting to automate or mock Maloberti’s idiosyncratic lines merely proved how resistant genuine human handwriting is to algorithmic imitation. While some typographers question the mark's functional legibility and scalability across tight broadcast UI, others argue that for an institution dedicated to human music performance, an imperfect, expressive signature is the ultimate brand statement."
+      ],
+      "source": {
+        "id": "creative-bloq",
+        "name": "Creative Bloq",
+        "url": "https://www.creativebloq.com/news/historic-music-festivals-anti-ai-logo-sparks-fierce-debate"
+      },
+      "wiki": "Sanremo_Music_Festival",
+      "imageUrl": "https://cdn.mos.cms.futurecdn.net/QGNJPv6g4S3cLBHisRZnBY-1920-80.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "pt-fatura-do-gas-natural-sobre-mais-2-em-janeiro-no",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "gas-natural",
+        "erse",
+        "energia",
+        "economia"
+      ],
+      "title": "Fatura do gás natural sobre mais 2% em janeiro no mercado regulado",
+      "snippet": "A ERSE anunciou um aumento adicional nas tarifas de gás a partir do início do ano, justificado pela volatilidade no Médio Oriente.",
+      "body": [
+        "A Entidade Reguladora dos Serviços Energéticos (ERSE) confirmou uma subida adicional de cerca de 2% no gás natural para a maioria das famílias no mercado regulado a partir de 1 de janeiro. A atualização do preço da tarifa de energia situa-se em 0,002 euros por quilowatt-hora (kWh).",
+        "Esta subida soma-se ao aumento médio de 6,4% aplicado em outubro, no âmbito da fixação tarifária para o período 2026-2027. O regulador atribui este novo ajustamento à instabilidade internacional provocada pelo conflito no Médio Oriente, que tem pressionado os mercados de petróleo e gás."
+      ],
+      "more": [
+        "A alteração tarifária abrange perto de 420 mil clientes que continuam no mercado regulado em Portugal continental, representando cerca de 4,7% do consumo nacional de gás.",
+        "Em termos práticos, as contas da ERSE apontam para um acréscimo mensal de 33 cêntimos na fatura de um casal sem filhos no primeiro escalão de consumo (com consumo anual estimado de 1.610 kWh), passando o custo médio para 17,71 euros.",
+        "Para um casal com dois filhos no segundo escalão e um consumo anual de 3.407 kWh, o encargo adicional será de cerca de 70 cêntimos, fixando a conta mensal em 33,23 euros com taxas e impostos incluídos.",
+        "A revisão trimestral serve para aproximar os preços aos custos reais de aquisição do fornecedor grossista: a estimativa inicial do custo unitário era de 0,022959 euros por kWh, mas acabou corrigida para 0,027384 euros por kWh devido à subida continuada nos mercados grossistas."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "http://dinheirovivo.dn.pt/economia/gs-natural-com-aumento-adicional-de-cerca-de-2-em-janeiro-no-mercado-regulado"
+      },
+      "wiki": "Natural_gas",
+      "imageUrl": "https://media.assettype.com/dn/import/dncxpgxxypnfpero/jt2xnjuvc5ac.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-preco-da-eletricidade-no-mercado-regulado-sobe-1",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "eletricidade",
+        "erse",
+        "energia",
+        "economia"
+      ],
+      "title": "Preço da eletricidade no mercado regulado sobe 1,9% em janeiro",
+      "snippet": "A ERSE reviu em alta o ajustamento para 2027, empurrando as contas mensais para aumentos até 1,50 euros nas famílias.",
+      "body": [
+        "A ERSE aprovou um agravamento de 1,9% no preço da eletricidade em baixa tensão normal para o mercado regulado em 2027. O valor fica acima da subida de 1,5% que tinha sido inicialmente proposta pelo regulador em outubro.",
+        "A medida abrange cerca de 775 mil clientes residenciais em Portugal continental. Segundo o regulador, a revisão decorre do impacto do cenário geopolítico no Médio Oriente sobre as matérias-primas e os preços da eletricidade nos mercados grossistas de futuros."
+      ],
+      "more": [
+        "Com esta decisão, a fatura média de um casal sem filhos (potência de 3,45 kVA e consumo de 1.900 kWh/ano) aumentará 0,73 euros por mês, atingindo os 38,50 euros. No caso de uma família com dois filhos (potência de 6,9 kVA e consumo de 5.000 kWh/ano), a despesa mensal sobre 1,50 euros para os 99,23 euros.",
+        "Nas regiões autónomas, os aumentos na baixa tensão normal serão mais contidos em janeiro: 1,1% nos Açores e 1,4% na Madeira, face a dezembro de 2026.",
+        "Para tentar amortecer estas subidas, as tarifas de acesso às redes — que incidem tanto no mercado regulado como no liberalizado — vão ter descidas expressivas em todos os escalões de tensão, incluindo um alívio de 18,6% na baixa tensão normal, impulsionado pela redução de custos com renováveis de remuneração garantida.",
+        "Os clientes com tarifa social mantêm a bonificação de 33,8%, o que representa um desconto mensal na ordem dos 14,08 euros para casais sem filhos e de 34,56 euros para famílias com dois filhos."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "http://dinheirovivo.dn.pt/economia/erse-aprova-subida-de-19-do-preo-da-eletricidade-no-mercado-regulado"
+      },
+      "wiki": "Electricity",
+      "imageUrl": "https://media.assettype.com/dn/2025-02-26/ms785up8/eletricidade.avif",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-premios-internacionais-e-de-legado-distinguem-cr",
+      "topic": "pt",
+      "sub": "curiosidades",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "arte",
+        "moda",
+        "cultura",
+        "premios"
+      ],
+      "title": "Prémios internacionais e de legado distinguem criadoras portuguesas",
+      "snippet": "Uma artista plástica foi galardoada com o Prémio Julio González em Espanha e a designer Alexandra Moura venceu o Prémio Legado Jovens Criadores.",
+      "body": [
+        "O panorama criativo português somou distinções relevantes esta semana: em Valência, uma artista plástica nacional foi homenageada com o prestigiado Prémio Internacional Julio González, acompanhado por uma exposição com três instalações de grande escala.",
+        "Na moda de autor, Alexandra Moura recebeu o Prémio Legado Jovens Criadores 2026, destacando a sua influência duradoura nas novas gerações e o reforço da identidade artística do design português fora do circuito fabril tradicional."
+      ],
+      "more": [
+        "O galardão atribuído em Espanha reconhece uma trajetória dedicada à pesquisa estética e à experimentação, projetando instalações de grande escala num dos circuitos artísticos mais conceituados da região valenciana.",
+        "Já o prémio atribuído a Alexandra Moura destaca a capacidade de afirmação do design de autor nacional num setor frequentemente visto apenas pela sua capacidade industrial e fabril ao serviço de marcas estrangeiras.",
+        "Ao mesmo tempo, as atenções na atualidade nacional dividiram-se com o início dos depoimentos do antigo presidente da Portugal Telecom no âmbito da Operação Marquês, num processo que avalia suspeitas de corrupção e branqueamento de capitais rejeitadas pelo gestor."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://www.dn.pt/sobe-e-desce/sobe-desce-16-de-dezembro"
+      },
+      "wiki": "Contemporary_art",
+      "imageUrl": "https://media.assettype.com/dn/2026-11-30/qf6nyujc/Sobe-E-Desce.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "ideas-body-trust-is-a-measurable-scientific-trait-not",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "idea",
+      "tags": [
+        "interoception",
+        "neuroscience",
+        "mental-health",
+        "body-trust"
+      ],
+      "title": "Body trust is a measurable scientific trait, not just a metaphor",
+      "snippet": "How accurately you sense and honor internal bodily signals directly dictates emotional regulation and mental health outcomes.",
+      "body": [
+        "Body trust—the practice of accurately reading internal signals like hunger, fatigue, joy, or tension—is rooted in interoception, the physical mechanism by which the brain integrates internal bodily inputs. Rather than being a vague wellness concept, neuroscientists measure it as a core psychological construct.",
+        "Research shows that low body trust acts as a key predictor for various psychiatric disorders and influences how well someone responds to mental health interventions. Overriding physical cues with external demands creates a disconnection that destabilizes emotional control and heightens stress responses."
+      ],
+      "more": [
+        "Interoception research has grown significantly since the early 2000s as scientists realized that emotional regulation depends heavily on bodily feedback loops. When you ignore physical strain—such as ignoring chronic shoulder tightness or brushing off visceral discomfort during a stressful interaction—you train your brain to distrust its own alarm systems.",
+        "This breakdown in body trust constrains what researchers call the \"Perception Box\"—the subconscious lens through which an individual interprets themselves and the outside world. When internal signals are treated as noise or inconveniences, emotional reactions become unpredictable because the mind lacks accurate baseline data about its physical state.",
+        "Improving interoception involves actively tuning into physiological feedback throughout the day instead of waiting for severe pain or exhaustion to force a pause. Noticing physical shifts in real time without immediate judgment helps restore accurate communication between brain and body."
+      ],
+      "source": {
+        "id": "big-think",
+        "name": "Big Think",
+        "url": "https://bigthink.com/perception-box/the-science-of-body-trust-how-interoception-shapes-mental-health-and-well-being/"
+      },
+      "wiki": "Interoception",
+      "imageUrl": "https://bigthink.com/wp-content/uploads/2026/12/Article1_BODY_TRUST_Gif_Web_f.gif?w=480",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-devotion-thrives-on-attentiveness-not-self-punis",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "idea",
+      "tags": [
+        "spirituality",
+        "mindfulness",
+        "embodiment",
+        "psychology"
+      ],
+      "title": "Devotion thrives on attentiveness, not self-punishing obligation",
+      "snippet": "True commitment to a practice emerges from present, embodied connection rather than forcing yourself through painful discipline.",
+      "body": [
+        "Writer and horseback rider Experience explores how mechanical obligation often gets mistaken for authentic devotion. When spiritual or personal discipline is reduced to memorization, cold rituals, and enduring difficulty for its own sake, it can leave a person feeling emotionally hollow.",
+        "The shift occurs when discipline changes from a chore into active presence. Observing the subtle physical signals of a horse—the twitch of an ear or the rhythm of a stride—demonstrates that true devotion feels like attentiveness and delight rather than punitive endurance."
+      ],
+      "more": [
+        "Many traditional approaches to mastery and discipline emphasize self-suppression and difficulty as proof of commitment. If a task isn't hard or uncomfortable, the logic goes, it isn't building character or demonstrating real effort. However, this mindset creates a dangerous rift between intellectual execution and genuine emotional investment.",
+        "By focusing purely on rules and metrics, practitioners risk going through the motions without experiencing any real connection. Real engagement arises when duty gives way to embodied presence—paying full attention to the immediate reality of what you are doing without measuring performance.",
+        "This perspective transforms routine obligations into meaningful practices. Whether practicing a craft, engaging in physical training, or studying, replacing the instinct to suffer through a routine with curiosity and sensory focus makes the commitment sustainable and deeply fulfilling."
+      ],
+      "source": {
+        "id": "psyche",
+        "name": "Psyche",
+        "url": "https://psyche.co/turning-points/how-horse-riding-opened-me-up-to-a-new-form-of-spirituality"
+      },
+      "wiki": "Mindfulness",
+      "imageUrl": "https://images.aeonmedia.co/images/fc0190f2-ca96-4052-83c8-c37dac2fd48c/img_2254.jpeg?top=107&left=0&cropWidth=2048&cropHeight=1152&width=1200&quality=75&format=jpeg",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-you-cannot-build-a-system-to-answer-how-you-shou",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "idea",
+      "tags": [
+        "philosophy",
+        "poetry",
+        "albert-camus",
+        "life-questions"
+      ],
+      "title": "You cannot build a system to answer how you should live",
+      "snippet": "No philosophy, discipline, or guru can hand you a ready-made formula for living; the answer only exists through the act of living itself.",
+      "body": [
+        "In an essay reflecting on Marie Howe’s poem *The Maples*, writer Maria Popova examines the fundamental existential question posed by Albert Camus: once you decide life is worth living, how should you live it? The trap is searching for a pre-packaged answer in Stoicism, scriptures, therapy, or philosophy. None can give it to you.",
+        "Instead, the answer comes from what poet Seamus Heaney called your own secret knowledge. When Howe asks a stand of maples how to live, their only answer is *\"shhh shhh shhh\"*—a prompt to stand still, pay attention, and inhabit your existence directly rather than seeking external formulas."
+      ],
+      "more": [
+        "Popova notes that Friedrich Nietzsche was right when he wrote that no one can build the bridge upon which you must cross the river of life. However, he was slightly off in depicting life as a river you stand on the bank watching. In reality, you are the water itself—a molecule afloat among all other living things, letting the flow of life express itself through you.",
+        "Instead of treating existence as an academic problem requiring a master doctrine, the insight suggests that quiet attentiveness yields better guidance than rigid intellectual systems. When we quiet the constant clamor of external \"shoulds,\" we allow our immediate experience to guide our actions.",
+        "To apply this insight, resist the urge to find a totalizing framework for your personal decisions. Practice brief moments of stillness—much like the speaker in Howe's poem watching the birds and squirrels—to notice what your immediate experience and inner compass are telling you before reaching for external advice."
+      ],
+      "source": {
+        "id": "marginalian@ideas",
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/"
+      },
+      "wiki": "Albert_Camus",
+      "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2025/04/MoonTrees_MariaPopova.jpg?fit=1200%2C630&ssl=1",
+      "lang": "en"
+    },
+    {
+      "id": "f1-villeneuve-pins-ferrari-s-turmoil-on-cockpit-pow",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-16",
+      "style": "news",
+      "tags": [
+        "f1",
+        "ferrari",
+        "lewis-hamilton",
+        "charles-leclerc"
+      ],
+      "title": "Villeneuve pins Ferrari's turmoil on cockpit power struggles",
+      "snippet": "Jacques Villeneuve says Fred Vasseur couldn't control Hamilton and Leclerc as Ferrari's season unraveled.",
+      "body": [
+        "Following Fred Vasseur's abrupt resignation as Ferrari team principal citing personal reasons, 1997 champion Jacques Villeneuve argued that Maranello's cockpit dynamic made Vasseur's job nearly impossible. Villeneuve compared the internal friction between Lewis Hamilton and Charles Leclerc to bickering children throwing toys out of a pram.",
+        "Despite Ferrari securing second place in the constructors' championship with 545 points, Villeneuve pointed out that repeated wheel-to-wheel run-ins cost both drivers critical points and shattered the team's internal cohesion."
+      ],
+      "more": [
+        "Villeneuve argued that Ferrari management miscalculated the driver dynamic from the beginning. Maranello originally anticipated Hamilton arriving in the twilight of his career while Leclerc cemented his position as team leader, but Hamilton took charge of the environment instead.",
+        "The track numbers demonstrated that shift: after trailing Leclerc by 86 points in 2025, Hamilton rebounded to finish fifth with 283 points to Leclerc's 262 in sixth. Each took a single grand prix win in 2026—Hamilton in Barcelona and Leclerc at Silverstone.",
+        "The rivalry flared on circuit at Monza, Mexico City—where Turn 4 friction let Max Verstappen through—and Las Vegas, where a clash spun Hamilton and prompted Leclerc to publicly lament that too many incidents were occurring.",
+        "Villeneuve highlighted that Vasseur lacked leverage, especially after Ferrari granted Leclerc a massive multi-year contract extension right before Monaco. With interim boss Benedetto Vigna taking over temporarily, any incoming principal inherits two dominant drivers without an obvious number one."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/jacques-villeneuve-blasts-hamilton-and-leclerc-as-children-throwing-their-toys-out-of-the-pram/10882942/"
+      },
+      "wiki": "Scuderia_Ferrari",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/0mXylA46/s6/charles-leclerc-ferrari-lewis-a10882942-b704-2.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-martin-brundle-notes-lewis-hamilton-s-unilateral",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-16",
+      "style": "news",
+      "tags": [
+        "f1",
+        "ferrari",
+        "lewis-hamilton",
+        "contracts"
+      ],
+      "title": "Martin Brundle notes Lewis Hamilton's unilateral 2028 Ferrari option",
+      "snippet": "Despite Fred Vasseur's departure, Hamilton holds the contractual keys to extend his stay in Maranello.",
+      "body": [
+        "Fred Vasseur's exit as Ferrari team principal has disrupted Maranello, but it hasn't weakened Lewis Hamilton's contractual standing. According to Sky F1 pundit Martin Brundle, the 41-year-old holds a unilateral driver option that allows him to extend his Ferrari contract through 2028.",
+        "Hamilton's base agreement runs through 2027, but the optional extra year leaves the power firmly in his court. While Vasseur was the executive who originally brought Hamilton into the team, Brundle notes the driver is far from ready to hang up his helmet."
+      ],
+      "more": [
+        "The unilateral clause, which Brundle first highlighted around the Canadian Grand Prix, gains extra leverage with Ferrari CEO Benedetto Vigna currently running the Scuderia on an interim basis. Whoever takes the team principal job cannot simply ease Hamilton out at the end of 2027.",
+        "Vasseur's departure nevertheless breaks a 20-year working relationship. The two had won F3 and GP2 titles together at ASM and ART Grand Prix two decades ago, creating a long-standing trust that proved pivotal in Hamilton leaving Mercedes.",
+        "On track, Hamilton showed renewed form in 2026, scoring seven podiums, a pole in Mexico City, and a race victory at Barcelona to outscore Leclerc 283 to 262. However, Ferrari still lagged 191 points behind champions Mercedes.",
+        "Brundle characterized Vasseur's departure as ultimately performance-driven, questioning whether a single race victory satisfied Hamilton's ambition. The next leadership group at Maranello will face the pressure of demonstrating that an eighth world title remains reachable."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/martin-brundle-reveals-lewis-hamilton-holds-a-unilateral-2028-ferrari-option-after-fred-vasseurs-ex/10882944/"
+      },
+      "wiki": "Lewis_Hamilton",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/2jEAe5g0/s6/lewis-hamilton-ferrari-a10882944-b704-2.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-gianpiero-lambiase-s-mclaren-start-date-is-locke",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-15",
+      "style": "news",
+      "tags": [
+        "f1",
+        "mclaren",
+        "red-bull-racing",
+        "engineering"
+      ],
+      "title": "Gianpiero Lambiase's McLaren start date is locked in for July 2027",
+      "snippet": "Max Verstappen's longtime race engineer is heading to McLaren as chief racing officer once his gardening leave clears.",
+      "body": [
+        "Gianpiero Lambiase, known across the paddock as 'GP', will officially begin his role as McLaren's chief racing officer on July 1, 2027. The move comes after he served his final race engineer stint for Max Verstappen at the 2026 Abu Dhabi finale, signing off with a victory.",
+        "Lambiase had engineered Verstappen at Red Bull since 2016, but after a six-month gardening leave, he will pivot to papaya. At McLaren, he will take over major trackside and racing duties, directly lightening the load on team principal Andrea Stella."
+      ],
+      "more": [
+        "McLaren initially announced Lambiase's signing back in April, though negotiating his release date from Red Bull had pushed potential start windows out as far as 2028. The agreed July 1 start gives Stella and McLaren a clear timeline to integrate the experienced race engineer mid-season.",
+        "Over at Red Bull, the transition has already taken shape. Tom Hart is stepping in as Verstappen's race engineer, while Tom McCullough arrives from Aston Martin in January to assume the broader head of racing duties that Lambiase previously handled alongside race engineering.",
+        "Stella explained that taking on the racing duties alongside overall team leadership and technical oversight had stretched him thin. With Lambiase taking the operational helm trackside, Stella intends to dedicate more focus to McLaren's technical department.",
+        "Bringing in Lambiase adds championship-winning pedigree to McLaren's pit wall, tapping into a decade of high-pressure operational experience built alongside a multi-time world champion."
+      ],
+      "source": {
+        "id": "f1-autosport",
+        "name": "Autosport",
+        "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/"
+      },
+      "wiki": "McLaren",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YBe5ZPl2/s6/gianpiero-lambiase-red-bull-ra-2.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "health-why-our-evolved-bodies-struggle-with-the-modern",
+      "topic": "health",
+      "kind": "news",
+      "published": "2026-12-14",
+      "style": "video",
+      "tags": [
+        "evolutionary-biology",
+        "longevity",
+        "exercise-science",
+        "healthspan"
+      ],
+      "title": "Why Our Evolved Bodies Struggle with the Modern World",
+      "snippet": "Harvard evolutionary biologist Dr. Daniel Lieberman argues that modern chronic physical health issues stem from a mismatch between our evolutionary biology and our current lifestyle.",
+      "body": [
+        "In a discussion on the Huberman Lab podcast, Dr. Daniel Lieberman, professor of Human Evolutionary Biology at Harvard University, broke down the core reason so many people struggle with physical vitality today. He points to an evolutionary 'mismatch': human biology spent millennia adapting to demands and environments that look virtually nothing like modern life.",
+        "Rather than suggesting we blindly copy ancient habits, Lieberman explores how understanding our evolutionary history helps identify the specific forms of exercise, nutrition, and daily movement that truly protect long-term health.",
+        "His work focuses on actionable ways to boost healthspan and vigor at any age, targeting often-overlooked levers that support bone density, cardiovascular health, functional posture, endurance, and mental well-being."
+      ],
+      "more": [
+        "The premise of evolutionary mismatch isn't about romanticizing primitive life or abandoning modern comforts. As an expert on the evolution of physical activity, Lieberman emphasizes that humans evolved under selective pressures that required regular, varied exertion simply to survive. When modern conveniences eliminate those baseline physical demands, our bodies do not adapt gracefully; instead, chronic ailments arise.",
+        "Lieberman’s research looks specifically at which forms of training deliver genuine health dividends. Because human physiology developed around functional endurance, walking, running, and carrying loads, neglecting these mechanical inputs can lead to accelerated declines in bone strength and cardiovascular resiliency as we age.",
+        "A major focus of his dialogue with Andrew Huberman is identifying evidence-based tools that translate evolutionary principles into modern habits. That includes refining posture, building functional strength, and maintaining bone density through targeted physical stress rather than passive resting.",
+        "Ultimately, the goal is not to live like hunter-gatherers, but to leverage evolutionary science to design practical daily routines that preserve vigor, endurance, and metabolic health well into older age."
+      ],
+      "source": {
+        "id": "health-huberman-lab",
+        "name": "Huberman Lab",
+        "url": "https://www.youtube.com/shorts/kuKBOvGO_jg"
+      },
+      "video": {
+        "provider": "youtube",
+        "id": "kuKBOvGO_jg",
+        "title": "You Shouldn't Do Everything Your Ancestors Did | Dr. Daniel Lieberman"
+      },
+      "lang": "en"
+    }
+  ]
+}

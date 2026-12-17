@@ -692,5 +692,9 @@
   "v2:en:Go_(programming_language)": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Golang.png/500px-Golang.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:Golang.png"
+  },
+  "v2:en:Vancouver": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Skyline_of_Vancouver%2C_Canada.jpg/1280px-Skyline_of_Vancouver%2C_Canada.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Skyline_of_Vancouver,_Canada.jpg"
   }
 }

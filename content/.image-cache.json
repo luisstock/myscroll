@@ -696,5 +696,10 @@
   "v2:en:Vancouver": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Skyline_of_Vancouver%2C_Canada.jpg/1280px-Skyline_of_Vancouver%2C_Canada.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:Skyline_of_Vancouver,_Canada.jpg"
+  },
+  "og:https://www.futilitycloset.com/2026/12/19/general-interest/": null,
+  "v2:en:Ste._Genevieve,_Missouri": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Maison_Bequette-Ribault.jpg/1280px-Maison_Bequette-Ribault.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Maison_Bequette-Ribault.jpg"
   }
 }

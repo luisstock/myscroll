@@ -1,0 +1,1015 @@
+{
+  "date": "2026-12-19",
+  "number": 42,
+  "items": [
+    {
+      "id": "til-a-headless-macbeth-and-166-spiders-cambridge-s-m",
+      "topic": "til",
+      "sub": "cracked",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "explainer",
+      "tags": [
+        "math-puzzles",
+        "cambridge",
+        "curiosities"
+      ],
+      "title": "A Headless Macbeth and 166 Spiders: Cambridge's Most Bizarre Math Puzzle",
+      "snippet": "In 1978, Cambridge mathematicians published a puzzle about an audience of spiders, tapeworms, and a corpse. The smallest headcount is absurd.",
+      "body": [
+        "In the Spring 1978 issue of Eureka, the journal of the Cambridge University Mathematical Society, an oddly grotesque puzzle appeared. It proposed a natural science colloquium where three different lecturers made simple observations about the anatomy of the crowd.",
+        "The first speaker noted there were just as many arms as legs. The second saw equal numbers of arms and eyes. The third observed twice as many eyes as heads. The catch? The audience consisted entirely of spiders, starfish, tapeworms, cyclopes, a single peacock (sporting 1,002 decorative eyes on its plumage), and the decapitated corpse of Macbeth.",
+        "When you translate the anatomical inventory into a system of equations, the question is deceptively modest: what is the smallest possible audience that could satisfy all three statements?"
+      ],
+      "more": [
+        "The problem relies on an unusual breakdown of features. Each spider contributes one head, two eyes, zero arms, and eight legs. A starfish has five arms but neither head nor eyes nor legs. A tapeworm provides a head and nothing else. A cyclops offers one head, one eye, two arms, and two legs.",
+        "Macbeth’s corpse adds two arms and two legs, but having met his literary fate, zero heads and zero eyes. Meanwhile, the solitary peacock carries one head, two legs, zero arms, and an overwhelming 1,002 eyes thanks to its tail feathers.",
+        "Balancing three linear constraints against non-negative integers across six variables leads to surprisingly ballooning figures. The puzzle requires the crowd to offset that massive peacock eye count while balancing the zero-arm spiders against the arm-heavy starfish.",
+        "The minimal solution demands a staggering assembly: exactly 166 spiders, 266 starfish, 2 tapeworms, 2,553 cyclopes, 1 peacock, and 1 headless Macbeth. That makes a total audience of 2,989 attendees, proving that 1970s Cambridge mathematicians were willing to go to extreme lengths for a recreational system of equations."
+      ],
+      "source": {
+        "id": "futility-closet",
+        "name": "Futility Closet",
+        "url": "https://www.futilitycloset.com/2026/12/19/general-interest/"
+      },
+      "wiki": "Eureka_(Cambridge_journal)",
+      "lang": "en"
+    },
+    {
+      "id": "til-the-oldest-brick-house-west-of-the-mississippi-s",
+      "topic": "til",
+      "sub": "til",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "til",
+      "tags": [
+        "culinary-history",
+        "missouri",
+        "odd-traditions"
+      ],
+      "title": "The Oldest Brick House West of the Mississippi Serves Liver Dumplings",
+      "snippet": "Built in the 1780s, Sainte Geneviève's Old Brick House serves a 19th-century German comfort food called knaeflies.",
+      "body": [
+        "In Sainte Geneviève, Missouri, sits a structure documented by the National Register of Historic Places as likely the oldest brick building west of the Mississippi River. Known as The Old Brick House, it dates to around 1785 and was originally linked to John Price, a merchant and ferry operator.",
+        "Local legend says its bricks were fired in France and shipped across the Atlantic as ballast. Over two centuries, the building functioned as a courthouse, school, and trading post before transforming into a restaurant in the 20th century.",
+        "Its claim to modern fame is just as unexpected as its age: it is the premier guardian of a hyper-local German-American delicacy known as knaeflies, or liver dumplings."
+      ],
+      "more": [
+        "The Old Brick House sits at the intersection of Third and Market Streets, its handmade bricks laid in traditional Flemish bond. Despite centuries of regional changes along the Mississippi Valley, the structure has managed to anchor the historic French settlement while quietly preserving a later German wave of culture.",
+        "Liver dumplings arrived in the mid-1800s with German immigrants settling in Missouri. The recipe involves a stiff, carefully seasoned mixture of liver, flour, eggs, and herbs, shaped into dumplings, boiled, and typically served doused in gravy.",
+        "While liver dumplings might raise eyebrows among modern diners unfamiliar with organ meats, in Sainte Geneviève they remain a fixture at local church picnics, family celebrations, and the restaurant’s dinner plates alongside fried chicken.",
+        "The dish is so intertwined with the town's identity that in 2025, it earned a dedicated historic marker through the William G. Pomeroy Foundation's Hungry for History program. The marker now stands outside the old brick walls, commemorating a culinary tradition that outlasted the frontier era."
+      ],
+      "source": {
+        "id": "atlas-obscura",
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/the-old-brick"
+      },
+      "wiki": "Ste._Genevieve,_Missouri",
+      "lang": "en"
+    },
+    {
+      "id": "fun-why-laughing-at-your-own-clumsy-self-is-actually",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "cracked",
+      "tags": [
+        "humor",
+        "psychology",
+        "self-deprecation"
+      ],
+      "title": "Why Laughing at Your Own Clumsy Self Is Actually a Power Move",
+      "snippet": "Ever waved at someone who was looking behind you? Go ahead and laugh—science says it makes you look more competent.",
+      "body": [
+        "Adulthood frequently feels like an ongoing series of minor embarrassments: botched DIY attempts, staring into the middle distance while tasks pile up, or accidentally opening your phone's front camera at chin level. But psychology researcher Sonja Heintz notes that the science on self-directed humor is clear: people can laugh at themselves, and doing so brings surprising benefits.",
+        "Rather than being a sign of low self-esteem as long assumed, self-deprecating humor actually signals confidence and self-acceptance. In fact, research shows that when people laugh at their own harmless social blunders, onlookers rate them as warmer, more authentic, and more capable."
+      ],
+      "more": [
+        "In a 2011 study, volunteers were secretly filmed and later shown distorted, funhouse-mirror recordings of their own faces. While reactions varied, 80% smiled and 40% laughed out loud at the unflattering, warped footage of themselves.",
+        "The effect gets even more pronounced in public. A 2026 study evaluating more than 3,000 participants found that laughing off minor slip-ups made individuals appear significantly more competent to their peers. As Cornell co-author Övül Sezer noted, the reaction signals self-acceptance, though there is a catch: it only works if the blunder is victimless. Spilling coffee down your own shirt is endearing; spilling it onto a colleague's laptop is decidedly not.",
+        "Relationship experts point out that this trait pays off in romance, too. Writing for Verywell Mind, Kendra Cherry highlighted that both men and women find the ability to poke fun at oneself an attractive trait in a prospective long-term partner.",
+        "Historically, humor aimed at oneself was flagged by psychologists as a red flag for poor self-esteem. But in a 2018 study led by Heintz and Willibald Ruch, researchers discovered the exact opposite: people who regularly poke fun at their own shortcomings often display higher self-esteem, healthier adjustment, and sturdier personal relationships."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/sarcasm-daily-memes-sarcasmx9/"
+      },
+      "wiki": "Humour",
+      "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/sarcasm-daily-memes-sarcasmx9-cover_720.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "fun-absurd-workplace-dictates-screwed-windows-vanish",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "list",
+      "tags": [
+        "workplace",
+        "absurd",
+        "office-culture"
+      ],
+      "title": "Absurd Workplace Dictates: Screwed Windows, Vanished Chairs, and 10 Years of ChatGPT",
+      "snippet": "From posting schedules forty minutes prior to shifts to demanding a decade of ChatGPT experience, office bureaucracy has gone off the deep end.",
+      "body": [
+        "Every workplace has its quirks, but some managers take control to surreal heights. Recent employee accounts shed light on office dynamics that sound like parody: one company demanded a recruit with a full decade of ChatGPT experience, while a boss who disliked the hue of break-room chairs opted to remove all chairs entirely.",
+        "Other managers seem allergic to basic practicality. One worker reported a boss who literally screwed the office's solitary window shut to avoid heating costs, leaving staff boiling inside, while another workplace waited until 9:25 AM to post that morning's schedule."
+      ],
+      "more": [
+        "These bizarre rules fit into a broader trend of micro-surveillance and management friction. According to workplace surveys, 54% of American workers have their start and finish times monitored, 44% have employer-checked internal messages, and 43% work under systems tracking task speeds.",
+        "That intensity takes a measurable toll. In a workplace study, 45% of employees dissatisfied with their immediate supervisors reported emotional exhaustion over a single month, compared with 23% of those satisfied with management. Disgruntled workers were also over three times more likely to want to quit (48% versus 13%).",
+        "Even corporate gestures of goodwill routinely miss the mark. Employees shared stories of display-only food setups labeled 'don’t touch, the food is just for show' alongside corporate 'Employee Appreciation Day' gifts that workers described as outright degrading.",
+        "Tellingly, in 2025 data on voluntary departures, toxic work environments (26.8%), poor corporate leadership (24.2%), and bad supervisors (22.8%) all outranked unsatisfactory salary (15.1%) as reasons people walked away."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/horrible-workplaces/"
+      },
+      "wiki": "Micromanagement",
+      "imageUrl": "https://static.boredpanda.com/blog/wp-content/uploads/2026/12/horrible-workplaces-cover_720.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "motion-jake-in-motion-s-standout-after-effects-plugins",
+      "topic": "motion",
+      "sub": "tools",
+      "kind": "news",
+      "published": "2026-12-17",
+      "style": "video",
+      "tags": [
+        "after-effects",
+        "motion-design",
+        "plugins"
+      ],
+      "title": "Jake In Motion's Standout After Effects Plugins of 2026",
+      "snippet": "A curated rundown of the tools and plugins that genuinely sped up workflows or made motion design more fun this year.",
+      "body": [
+        "Educator and animator Jake Bartlett (Jake In Motion) has put together his annual roundup of favorite After Effects plugins and workflow tools for 2026. Rather than listing every single release from the calendar year, the list focuses strictly on utilities, scripts, and apps that tangibly improved everyday production speed or daily motion design work.",
+        "The featured lineup spotlights utilities tackling everyday interface friction and color workflows, alongside asset hubs and creative accelerators. Among the highlighted tools are MotionLens, X-Ray, Better Gradient, FrameRate, Matter AE, and Caddis, along with Motion Dock, Atom, and Element Supply Co."
+      ],
+      "more": [
+        "Keeping up with the After Effects third-party ecosystem can feel overwhelming, with dozens of niche scripts released across independent storefronts and platforms each year. Roundups like Bartlett's serve as a practical filter, prioritizing utilities that solve genuine day-to-day pain points over gimmicks.",
+        "A recurring theme among this year's picks is reducing UI friction within After Effects itself. Tools like Better Gradient tackle long-standing pain points in default native tools, while inspectors and layout managers like X-Ray, MotionLens, and Motion Dock help streamline comp navigation and layer management.",
+        "The breakdown also looks at broader studio tools like FrameRate and creative resources from Element Supply Co and Atom, highlighting how modern motion design workflows increasingly bridge AE with lightweight companion apps.",
+        "Bartlett's full video walks through hands-on demos of each utility, detailing specific production scenarios where each one earns its place on an animator's dock."
+      ],
+      "source": {
+        "id": "jake-in-motion-yt",
+        "name": "Jake In Motion (YouTube)",
+        "url": "https://www.youtube.com/watch?v=306EaZplaFo"
+      },
+      "video": {
+        "provider": "youtube",
+        "id": "306EaZplaFo",
+        "title": "The Best After Effects Plugins of 2026"
+      },
+      "lang": "en"
+    },
+    {
+      "id": "ai-anthropic-reveals-rattle-a-verified-systems-lang",
+      "topic": "ai",
+      "sub": "innovation",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "explainer",
+      "tags": [
+        "anthropic",
+        "rattle",
+        "formal-verification",
+        "systems-programming",
+        "rust"
+      ],
+      "title": "Anthropic reveals Rattle, a verified systems language built for an AI-coded future",
+      "snippet": "Rattle borrows Rust’s syntax and adds mathematical contracts to formally prove that code won't crash or break.",
+      "body": [
+        "Anthropic has unveiled Rattle, an experimental systems programming language designed to solve software reliability in an era where AI writes most code. Combining Rust-like syntax with dependent types and formal proof obligations, Rattle enables end-to-end mathematical verification down to the raw x86 assembly emitted for Linux.",
+        "Rather than relying strictly on run-time safety checks or unit tests, Rattle functions use preconditions and postconditions written in AnTT, a companion proof assistant. If a caller proves that an index is in-bounds at compile time, for example, the compiler can omit the runtime bounds check entirely, preserving raw performance alongside ironclad correctness.",
+        "Anthropic built the project to scale alongside advancing model intelligence, anticipating that future AI agents will mechanize formal proofs as they generate implementations. The repo includes verified demos, including a ray tracer proved against the physics of the rendering equation and a zlib implementation faster than libdeflate."
+      ],
+      "more": [
+        "Rattle’s design aims to solve the core dilemma of modern systems software: manual testing cannot cover every edge case, yet traditional formal methods are too tedious for human engineers. Anthropic argues that formal verification is the ultimate companion to AI coding. Sparing humans from writing endless proofs, frontier models can generate both the logic and the mathematical verification together.",
+        "The language borrows heavily from the Rust ecosystem, adopting its syntax, intermediate representation (MIR), type system, and borrow checker foundations (drawing on Polonius and RustBelt research). However, Rattle lifts function contracts directly into proof obligations over MIR, passing verified code down to an optimizing backend that rivals LLVM O3 while targeting 10x faster debug builds than Rust.",
+        "To showcase what verified software looks like in practice, the repository includes a self-hosting x86 Linux processor model executable in Lean. This model boots a Linux kernel, runs GCC, Python, and Doom, and even hosts Lean checking proofs about the model itself. The showcase also features an AnTT-translated version of Lean's Mathlib containing over 230,000 theorems, including a machine-checked proof of the Generalized Riemann Hypothesis.",
+        "Despite the ambitious scope, Anthropic clearly labeled Rattle as an unmaintained research preview. The system has known security holes and relies on trusted assumptions, including the accuracy of the underlying x86 model and the absence of kernel-level memory tampering via /proc.",
+        "Crucial open questions remain before such languages reach production. Rattle currently targets single-process Linux binaries without glibc, lacks an effect system to unify panics and system calls, and cannot yet prove constant-time execution or out-of-memory protections. Nonetheless, it offers a fascinating glimpse into how systems programming might evolve when language design assumes the author is an LLM."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://github.com/anthropics/rattle"
+      },
+      "wiki": "Formal_verification",
+      "imageUrl": "https://opengraph.githubassets.com/aa1069825d089f602848ed0fcec488fefeedbc24ef7ce4c4a5e5d3147b7dc463/anthropics/rattle",
+      "lang": "en"
+    },
+    {
+      "id": "ai-google-launches-gemini-helium-for-fast-disciplin",
+      "topic": "ai",
+      "sub": "frontier",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "google",
+        "gemini",
+        "code-generation",
+        "subagents",
+        "llm-benchmarks"
+      ],
+      "title": "Google launches Gemini Helium for fast, disciplined subagent workflows",
+      "snippet": "Built for parallel agents and tight coding loops, Helium matches flagship reasoning while slashing output tokens by over 40%.",
+      "body": [
+        "Google has rolled out Gemini Helium, a high-efficiency model tuned specifically for high-volume tasks, code editing, and multi-agent coordination. Replacing Gemini Hydrogen in production, Helium matches its predecessor's top intelligence scores while cutting output tokens by more than 40% at standard thinking settings.",
+        "Designed to solve the sluggishness and high cost of larger frontier models in agentic loops, Helium is priced at $1.50 per million input tokens and $7.50 per million output tokens, backed by a 1-million-token context window. It is rolling out immediately across the Gemini API, Google AI Studio, and developer tooling.",
+        "Internal benchmarks show significant discipline gains in existing codebases: Helium reduces developer reverts and cancellations by 40%, cuts unrequested code modifications by over half, and slices redundant file reads by 54% compared to Hydrogen."
+      ],
+      "more": [
+        "As frontier models take on multi-agent execution, latency and cost quickly compound. Google built Gemini Helium around the concept of parallel subagent execution. Rather than relying on a massive model to execute basic research or search file trees, a larger orchestrator like Gemini Neon can delegate batches of targeted tasks to multiple Helium instances working in tandem.",
+        "To test this setup, Google ran an experiment dispatching a swarm of 25 parallel Helium instances across a live WebGL2 3D game to hunt down bugs. Neon coordinated the reports, fixed four verified issues, and used replay checks to validate the patches. In interactive trials, Helium also built playable 3D game levels and synthesized multi-step vector animations in Google Slides from single prompts.",
+        "Helium's performance on long-context processing saw notable jumps. On the GraphWalks benchmark (spanning 256k to 1M tokens), it scored 86.8% compared to Hydrogen's 58.5%. It also posted a 74.3% score on Agents' Last Exam and scored 52.0% on Zapier's AutomationBench v1.5, besting some heavier frontier models on multi-step business automations.",
+        "A critical focus for this release is programmatic restraint. When modifying software, developers frequently struggle with models rewriting unrelated code blocks or inventing dependencies. Google claims Helium nearly halves fabricated claims and unrequested edits while generating substantially more secure baseline code on its TrustyWebBench evaluations.",
+        "The model is now accessible across the Gemini app as the baseline agent engine, inside Google Antigravity, and for Google AI Pro and Ultra subscribers using AI Mode in Google Search. A minimal thinking level has also been brought back to the API for low-latency routing."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      "wiki": "Google_Gemini",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "lang": "en"
+    },
+    {
+      "id": "ai-openai-unveils-gpt-live-1-2-with-full-duplex-liv",
+      "topic": "ai",
+      "sub": "frontier",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "openai",
+        "gpt-live",
+        "computer-vision",
+        "multimodal",
+        "voice-ai"
+      ],
+      "title": "OpenAI unveils GPT‑Live‑1.2 with full-duplex live video and screen sharing",
+      "snippet": "ChatGPT can now listen, speak, and see the world at the same time, offering real-time feedback through your camera or screen.",
+      "body": [
+        "OpenAI has introduced GPT‑Live‑1.2, a multimodal upgrade that natively supports full-duplex video. Rather than waiting for a turn to process an image, the model can now continuously monitor visual feeds and speech simultaneously, chiming in naturally or delegating harder reasoning to frontier models in the background.",
+        "The model is now the default voice interface for Plus, Pro, Business, and Enterprise tiers across iOS and Android, replacing the retired Advanced Voice Mode. A streamlined variant, GPT‑Live‑1.2 Quip, becomes the baseline for free users. Users can stream their camera to troubleshoot hardware, decipher foreign street signage, or share their screen to navigate complicated forms and apps.",
+        "Alongside 15 new spoken voices and broader language coverage, OpenAI released the model to its API with a new 'speech eagerness' parameter. This allows developers to tune how aggressively an agent jumps in, opening doors for hands-free visual coaching and accessibility tools like Be My Eyes."
+      ],
+      "more": [
+        "Full-duplex audio architecture arrived in earlier GPT-Live models to allow users and machines to talk over one another naturally. GPT-Live-1.2 extends that same real-time paradigm to vision. By continuously ingesting video frames directly alongside audio tokens, the model removes the awkward latency of snapping photos and waiting for answers.",
+        "The practical use cases lean heavily into real-time physical interaction. OpenAI highlighted live step-by-step guidance, such as assembling furniture, changing flat tires, or even offering posture corrections during yoga as soon as form begins to break down. Screen sharing functions similarly, letting users talk through tricky software settings on mobile devices.",
+        "One standout early implementation comes from Be My Eyes, an application providing visual assistance to blind and low-vision users. In internal testing, users reported using live video guidance to apply symmetrical makeup and navigate unfamiliar surroundings without human assistance—tasks previously hamstrung by slow response times.",
+        "On benchmarks, OpenAI claims the model topped or tied rivals in four out of five video benchmarks and four out of five voice benchmarks. The update also includes expanded audio and video safety systems, evaluated against both filmed and synthetic footage to curb unwanted interruptions and risky guidance.",
+        "For developers, the API release provides direct access to the full-duplex stream, along with ten additional multilingual voices. The introduced speech eagerness slider offers a way to balance conversational pace, allowing slower pauses for thoughtful users or snappier back-and-forth for customer service bots."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      "wiki": "Multimodal_interaction",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "lang": "en"
+    },
+    {
+      "id": "bike-desert-tracks-highland-parity-and-the-science-of",
+      "topic": "bike",
+      "sub": "gravel",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "gravel-racing",
+        "bikepacking",
+        "ultra-distance",
+        "tyre-tech"
+      ],
+      "title": "Desert Tracks, Highland Parity, and the Science of Rough Rolling",
+      "snippet": "From gravel races across Moroccan dunes to equal gender turnouts in the Scottish Highlands, the off-road landscape is shifting fast.",
+      "body": [
+        "The gravel calendar is widening its horizons into genuinely unforgiving environments. The long-running Titan Desert Morocco mountain bike stage race has officially added a dedicated gravel format for its 2027 edition, pushing riders across sand, desert navigation, and extreme heat over six days.",
+        "Meanwhile, ultra-endurance racing marked an encouraging milestone in inclusivity. The Highland Trail 550—one of the UK’s most grueling self-supported off-road challenges—featured a 50/50 gender split on the start line in 2026, with 32 women and 32 men competing, up from just seven female starters five years earlier.",
+        "On the equipment front, Continental teamed up with the German Sport University Cologne to study gravel tyre performance, focusing on how width, tread patterns, and vibration interact to impact overall fatigue and efficiency over long distances."
+      ],
+      "more": [
+        "The addition of a dedicated gravel category to Titan Desert Morocco, sponsored alongside hearing healthcare specialist Aural, takes place from late April 2027. Desert gravel introduces distinct challenges that traditional gravel circuits rarely encounter: fine sand drifts, relentless heat, and demanding self-navigation across vast, empty landscapes. It underlines how gravel is stepping beyond well-graded dirt roads into multi-day adventure formats previously dominated by mountain bikes.",
+        "Over in the UK, the Highland Trail 550's shift to gender parity highlights a significant evolution in ultra-distance bikepacking culture. The event is famous for demanding terrain and remote Highland topography, where riders are entirely self-supported. Reaching parity without compromise shows how grassroots encouragement and representation have shifted perceptions around who tackles extreme ultra-endurance challenges.",
+        "High-stakes competition is also locking in its future. The Life Time Grand Prix confirmed all 23 automatic qualifiers for 2027, featuring returning champions Keegan Swenson and Sofía Gómez Villafañe. With 25 men and 25 women competing for an $800,000 prize purse, the commercial weight behind off-road endurance racing continues to grow.",
+        "Finally, Continental's 'Science of Performance' study addresses a reality familiar to experienced gravel riders: theoretical rolling resistance on smooth rollers means little when rough ground saps energy through vibration. By measuring how tyre pressure, volume, and casing flex dampen vibration and maintain traction, the study reinforces that comfort and vibration damping are critical components of long-distance speed."
+      ],
+      "source": {
+        "id": "beyond-tarmac",
+        "name": "Beyond Tarmac",
+        "url": "https://beyondtarmac.substack.com/p/this-weeks-gravel-news-desert-racing"
+      },
+      "wiki": "Gravel_bicycle",
+      "imageUrl": "https://substackcdn.com/image/youtube/w_728,c_limit/99ztVVASw8U",
+      "lang": "en"
+    },
+    {
+      "id": "news-a-fight-in-brazil-over-whether-data-centers-runn",
+      "topic": "news",
+      "sub": "climate",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "brazil",
+        "data-centers",
+        "renewable-energy",
+        "climate-policy"
+      ],
+      "title": "A fight in Brazil over whether data centers running on gas get green tax breaks",
+      "snippet": "Tech giants flocked to Brazil for its clean grid, but a dispute over fossil fuel incentives is testing the nation's climate commitments.",
+      "body": [
+        "Brazil is facing a sharp policy battle over its expanding data center industry. Tech companies have made the country Latin America's primary destination for computing infrastructure, drawn largely by an electric grid powered roughly 87% by renewable sources such as hydro, solar, and wind.",
+        "Tensions surfaced after the government passed the ReData law to offer tax incentives for facility construction. The legislation's criteria were expanded to include 'low carbon' energy alongside renewables, triggering a dispute over whether natural gas should be classified as low-carbon and rewarded with fiscal perks.",
+        "The federal government is set to decide formally in the coming weeks whether natural gas qualifies, setting up a direct confrontation between the Ministry of Environment and industry lobbyists."
+      ],
+      "more": [
+        "Major technology companies, including Amazon, Microsoft, and Equinix, have established operations across Brazil, drawn by the country's high share of renewable generation. The Ministry of Finance defended offering incentives, citing data sovereignty concerns and the fact that most Brazilian consumer data is currently housed on servers abroad.",
+        "However, the potential classification of natural gas as low-carbon has generated fierce backlash from climate groups and energy analysts. Rosana Santos of the E+ Energy Transition Institute warned that relying on fossil plants could expose consumers to volatile international fuel prices while moving the country's energy matrix in reverse.",
+        "The fossil fuel lobby, represented by the Brazilian Petroleum, Gas and Biofuels Institute, argues that natural gas is necessary because data facilities operate continuously and require round-the-clock baseload power to complement intermittent solar and wind. In contrast, renewable associations argue that grid storage solutions and utilizing peak mid-day excess energy offer a clean path forward.",
+        "Brazil's Ministry of Environment and Climate Change has formally opposed the idea, stating that granting tax breaks to fossil natural gas would be an economic, energy, and environmental contradiction."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas"
+      },
+      "wiki": "Renewable_energy_in_Brazil",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/3000x1688+0+157/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2Fa4%2F55%2F8b929e20498fb32f361b2de57f73%2Fdsc8774.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-joshua-wong-receives-an-additional-ten-year-sent",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "hong-kong",
+        "human-rights",
+        "joshua-wong",
+        "china"
+      ],
+      "title": "Joshua Wong receives an additional ten-year sentence in Hong Kong",
+      "snippet": "Two months before his release, the pro-democracy activist was handed another decade behind bars under national security rules.",
+      "body": [
+        "Joshua Wong, one of the prominent figures of Hong Kong's 2014 Umbrella Movement, has been sentenced to an additional ten years in prison under the territory's national security law. The new conviction for colluding with foreign forces came just two months before his existing term was scheduled to conclude.",
+        "Wong, now 29, has already spent nearly five years detained across various charges. The extended sentence keeps him isolated in Stanley Prison, a maximum-security facility, meaning he could remain incarcerated until he reaches his early 40s.",
+        "The ruling underscores the long-term impact of Beijing's sweeping legal framework, which has dismantled the city's opposition through widespread arrests, disbanded political parties, and driven prominent organizers into exile."
+      ],
+      "more": [
+        "Wong first gained attention at age 14 by establishing Scholarism to campaign against a government-proposed national curriculum, which was ultimately dropped after street demonstrations. In 2014, he played a central role in the months-long Umbrella Movement, later co-founding the pro-democracy party Demosisto.",
+        "He was first jailed in 2017 at the age of 20. While earlier detentions were defined by active correspondence and plans for political organizing immediately upon release, friends noted a significant shift following the implementation of the 2020 national security law. As successive charges accumulated and civic organizations dissolved, the prospects for early release diminished.",
+        "Letters exchanged with close contacts, including former Scholarism members, reveal the emotional strain of long-term isolation in a separate maximum-security cell. Friends describe an activist who had once planned visits and future meals gradually shifting toward fears of being forgotten as peers moved abroad or adapted to a changed city.",
+        "With thousands of activists arrested and most pro-democracy institutions shuttered, Wong's extended sentence leaves him in legal and personal limbo, while friends abroad continue waiting for his release decades after their initial student campaigns."
+      ],
+      "source": {
+        "id": "bbc-world",
+        "name": "BBC News · World",
+        "url": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss"
+      },
+      "wiki": "Joshua_Wong",
+      "imageUrl": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cc8/live/5e593c70-fae4-11f1-9a3b-5d1eca5dc5f4.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "news-antonio-guterres-departs-the-un-after-a-decade-o",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "united-nations",
+        "diplomacy",
+        "antonio-guterres",
+        "geopolitics"
+      ],
+      "title": "António Guterres departs the UN after a decade of geopolitical fractures",
+      "snippet": "Ending a tumultuous ten-year tenure, the UN secretary-general leaves behind an organization facing historic global divisions.",
+      "body": [
+        "António Guterres will conclude his ten-year mandate as United Nations secretary-general on December 31, departing an institution operating amid historic geopolitical friction. Reflecting on his decade at the helm, the former Portuguese prime minister stated he remains deeply troubled by the condition of global affairs, warning that international rules are actively eroding.",
+        "His two terms coincided with widespread instability, including conflicts in Ukraine, Gaza, and Sudan, escalating tensions between major powers, and recurrent trade disputes. International observers note that while Guterres advocated clearly for climate action and artificial intelligence governance, major diplomatic divisions have left the UN Security Council gridlocked.",
+        "With his term ending at the end of the month, the Security Council remains deadlocked on appointing a successor, pointing toward continued uncertainty over the UN's future diplomatic leverage."
+      ],
+      "more": [
+        "First taking office on January 1, 2017, Guterres encountered an immediate shift in international multilateralism. His tenure spanned two terms under Donald Trump, whose administration withdrew the United States from several key global entities, including the World Health Organization, the UN Human Rights Council, and UNESCO. At Guterres's farewell tribute in the General Assembly, U.S. Ambassador Dan Negrea criticized the organization as bloated and ineffective in major crises.",
+        "Other observers point to structural caution. Author Thant Myint-U noted that previous leaders faced Cold War friction by putting diplomatic reputation on the line to mediate peace, arguing that the UN over the past decade appeared overly risk-averse. Guterres defended his stance during his final press briefing, noting that direct violations of international charters, such as the invasion of Ukraine, leave no room for transactional negotiations that sacrifice fundamental principles.",
+        "Guterres warned that when permanent Security Council members violate the charter, global impunity spreads quickly. He declined to engage in debates about his legacy, stating that preoccupation with personal legacies fosters narcissism, which he described as one of the world's primary contemporary threats.",
+        "The outgoing secretary-general, now 77, stated he has no immediate personal plans for what comes next, while the global institution prepares for a complex and contested transition period."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres"
+      },
+      "wiki": "António_Guterres",
+      "imageUrl": "https://npr.brightspotcdn.com/dims3/default/strip/false/crop/7500x4219+0+391/resize/1400/quality/85/format/webp/?url=https%3A%2F%2Fnpr-production-npr.s3.us-east-1.amazonaws.com%2Fbrightspot%2F3e%2F85%2Fc0dd2dcd439ebe70562363b983a8%2Fgettyimages-2296022629.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "tech-googlebooks-finally-get-full-linux-desktop-app-s",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "explainer",
+      "tags": [
+        "linux",
+        "chrome-os",
+        "googlebook",
+        "software"
+      ],
+      "title": "Googlebooks Finally Get Full Linux Desktop App Support",
+      "snippet": "Google’s new Apps Lab feature lets Googlebook users install native Linux desktop applications, solving the platform's long-standing reliance on mobile-optimized software.",
+      "body": [
+        "When early Googlebooks hit the market, they were heavily constrained by mobile versions of Android apps and a scaled-down browser that lacked essential desktop features like multiple user profiles. The launch of Apps Lab changes that setup by bringing native Linux software support directly into the operating system.",
+        "Installing Linux software is straightforward: users can drop a standard .deb package into the Apps Lab section of the native Files app. The system scans the package automatically and installs it, creating launch icons alongside standard Android apps and integrating system notifications.",
+        "While native desktop Chrome, Slack, and Discord install smoothly through this method, support for other desktop browsers and software like Steam remains hit-or-miss in early testing."
+      ],
+      "more": [
+        "The introduction of Apps Lab targets one of the most frustrating bottlenecks of Googlebook hardware: forcing heavy users into underpowered mobile software. Running the full Linux desktop version of Google Chrome gives users access to multiple login profiles, proper desktop tab bars, and standard extensions without resort to workaround hacks.",
+        "Apps Lab includes a built-in app catalog featuring pre-packaged desktop builds of tools like Slack and Discord. Rather than dealing with clunky mobile layouts or running services inside browser tabs, users can launch fully functional desktop environments with native system notification support.",
+        "However, the preview nature of the feature is clear when stepping outside curated applications. In testing across alternate Linux web browsers—including Firefox, LibreWolf, Zen, and Helium—only the Chromium-based Helium rendered pages without crashing new tabs. Similarly, while game launchers like Heroic and Lutris install successfully, running games often requires manual configuration of Wine display settings and compatibility layers.",
+        "Despite these early quirks, native Linux application support represents a significant leap forward for Googlebook OS, turning limited hardware into far more capable productivity machines."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab"
+      },
+      "wiki": "ChromeOS",
+      "imageUrl": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&strip=all&crop=0%2C10.741906587151%2C100%2C78.516186825698&w=1200",
+      "lang": "en"
+    },
+    {
+      "id": "tech-underwater-drones-are-mimicking-dolphins-to-hide",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "drones",
+        "underwater-tech",
+        "robotics",
+        "sonar",
+        "defence-tech"
+      ],
+      "title": "Underwater Drones Are Mimicking Dolphins to Hide In Plain Sight",
+      "snippet": "European nations are preparing to deploy autonomous underwater vehicles that use dolphin-like acoustic communications to avoid revealing their locations while patrolling subsea infrastructure.",
+      "body": [
+        "Defense technology firms Euroatlas and EvoLogics have developed an autonomous underwater vehicle called the Greyshark, designed to patrol subsea internet cables, monitor pipelines, and map naval mines. Deliveries to two European governments are scheduled before the end of 2026.",
+        "What makes the 21-foot drone unusual is its covert communication strategy. Rather than transmitting standard signals that could expose its position to hostile submarines, the Greyshark swarm uses encrypted acoustic signals inspired by dolphin vocalizations.",
+        "The drone’s biodynamic hull takes design cues from penguins to minimize drag. Equipped with hydrogen fuel cells, the longest-endurance variant can remain at sea for up to 16 months."
+      ],
+      "more": [
+        "The Greyshark relies on a sweep-spread carrier modulation technique that adapts acoustic signals to changing underwater conditions, maintaining clear bitrates even in noisy harbors or echo-prone shallow waters. While the signals take physical inspiration from marine life rather than copying dolphin squeaks directly, they were convincing enough during NATO’s REPMUS naval exercise that wild dolphins repeatedly swam alongside the drone.",
+        "Undersea internet cables and power lines face growing risks from anchor-dragging incidents and military reconnaissance. Greyshark swarms can operate in waters as shallow as 16 feet, working autonomously to inspect suspicious items on the sea floor or track potential threats without human intervention.",
+        "If a Greyshark detects a hostile submarine, it uses its dolphin-like communications to alert the rest of the swarm silently. While the main group continues its patrol, the drone farthest from the threat accelerates to its top speed of 14 knots, travels to a safe distance, and surfaces to transmit a report back to base.",
+        "Despite its military application, the vehicle carries no offensive weaponry. Its onboard AI handles target recognition, collision avoidance, and swarm coordination, leaving any tactical response entirely to human operators. A shorter-range version using rechargeable batteries offers three to five days of continuous operation for routine coastal patrols."
+      ],
+      "source": {
+        "id": "ars-technica",
+        "name": "Ars Technica",
+        "url": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/"
+      },
+      "wiki": "Autonomous_underwater_vehicle",
+      "imageUrl": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GREYSHARK-with-dolphins-1152x648.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "science-how-dinosaurs-lost-their-four-wings-and-gave-bir",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "explainer",
+      "tags": [
+        "evolution",
+        "paleontology",
+        "birds",
+        "dinosaurs",
+        "biology"
+      ],
+      "title": "How Dinosaurs Lost Their Four Wings and Gave Birds Fuzzy Ankles",
+      "snippet": "Feathers covering modern birds' lower legs once served as rear flight surfaces on four-winged dinosaurs. Evolution let them disappear, then brought them back 29 times for completely different jobs.",
+      "body": [
+        "Take a look at an owl or a snowy ptarmigan, and you will notice something peculiar: unlike the bare, scaly legs seen on most birds, their lower limbs are clad in feathers. Known as tarsal feathers, these structures sprout right down to the ankle and toes.",
+        "A team of researchers from Tel Aviv University analyzed the evolutionary record across 170 million years, evaluating fossils from 44 dinosaur taxa alongside 10,566 living bird species—roughly 95 percent of all known modern birds. Their finding: leg feathers are an ancient evolutionary trait that vanished, reappeared, and underwent an astonishing change of career.",
+        "Early pennaraptoran dinosaurs like Microraptor possessed long, asymmetrical leg feathers that essentially formed a rear set of wings, helping them glide, steer, or generate lift. While later bird ancestors completely ditched these hind wings, the trait quietly returned roughly 29 separate times in modern bird lineages to tackle entirely new challenges on the ground."
+      ],
+      "more": [
+        "In the deep evolutionary history of paravian dinosaurs, the leg plumage looked far different from the soft down on an owl's foot today. On creatures like Microraptor, tarsal feathers were elongated flight structures, turning the animal into an aerodynamic, four-winged glider. As modern avian lineages emerged and refined flapping flight using their forelimbs alone, tarsal feathers vanished almost entirely, leaving behind the bare, scaly legs that dominate avian biodiversity today.",
+        "Yet evolution kept resurrecting the design. The researchers estimated that tarsal feathers independently re-emerged roughly 29 times. Rather than assisting flight, these revived feathers were repurposed for specific ecological lifestyles: insulating limbs against frigid snow, as seen in certain terrestrial Galliformes, or cushioning the legs and assisting in grasping struggling prey, as seen predominantly in owls.",
+        "Unsurprisingly, bird species with webbed feet designed for aquatic propulsion were significantly less likely to regain these feathers, where wet plumage on the feet would be an aerodynamic and hydrodynamic liability.",
+        "The repeated resurrection of leg feathers raises a major developmental question for biologists: did these diverse bird families continually hit on identical, separate genetic mutations to re-grow plumage on their lower legs, or do modern birds still harbor a dormant, ancient developmental switch inherited from four-winged dinosaurs that occasionally gets switched back on?",
+        "Answering that will require future genomic and developmental studies. For now, it offers a striking example of evolutionary repurposing—a trait that started out as an ancient flight surface, vanished for tens of millions of years, and returned as thermal snow boots and hunting pads."
+      ],
+      "source": {
+        "id": "sci-news",
+        "name": "Sci.News",
+        "url": "https://www.sci.news/biology/dinosaur-bird-tarsal-feathers-15275.html"
+      },
+      "wiki": "Microraptor",
+      "imageUrl": "https://cdn.sci.news/images/2026/12/image_15275f-Tarsal-Feathers.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "science-nasa-s-dragonfly-rotorcraft-gets-its-subsurface",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "news",
+      "tags": [
+        "space-exploration",
+        "nasa",
+        "titan",
+        "planetary-science",
+        "physics"
+      ],
+      "title": "NASA's Dragonfly Rotorcraft Gets Its Subsurface Elemental Scanner",
+      "snippet": "Engineers have mounted DraGNS to Dragonfly, giving the nuclear-powered Titan flyer a way to map underground water ice and organic chemistry without needing a powered cryocooler.",
+      "body": [
+        "NASA's Dragonfly rotorcraft, slated to launch in July 2028 and touch down on Saturn’s giant moon Titan in 2034, has just received one of its primary scientific senses. The Dragonfly Gamma-ray and Neutron Spectrometer (DraGNS) has been officially integrated into the spacecraft chassis at the Johns Hopkins Applied Physics Laboratory.",
+        "Titan is a cryogenic wonderland where methane and ethane rain into rivers and lakes over bedrock of solid water ice, creating a landscape that mirrors Earth's geology in reverse. DraGNS is designed to read the elemental composition of that bizarre terrain each time the rotorcraft hops to a new site, revealing prebiotic chemicals and measuring the exact depth of buried water-ice sheets.",
+        "The instrument takes clever advantage of Titan's brutal climate. Because surface temperatures hover around minus 290 degrees Fahrenheit (minus 179 degrees Celsius), the high-purity germanium detectors don't need heavy mechanical cryocoolers—the moon’s freezing convective atmosphere cools them for free."
+      ],
+      "more": [
+        "Titan’s surface environment is notoriously opaque. Its dense atmosphere shields the ground from cosmic rays, which planetary geologists typically rely on to stimulate gamma-ray and neutron emissions for orbital and lander spectroscopy. To bypass that barrier, DraGNS brings its own light source.",
+        "The spectrometer is split between two distinct zones on the rotorcraft. One piece, mounted directly on the landing skid, exposes the gamma-ray spectrometer directly to the ground and the bitter local atmosphere. The neutron spectrometer sits tucked inside Dragonfly's insulated interior, counting neutrons that bounce back up from the terrain beneath the craft.",
+        "To illuminate that ground beneath the landing skids, the instrument includes an active neutron source called FIRE (Field Illumination with Radioactive Elements). Scheduled for installation in spring 2027, FIRE uses a shielded capsule of americium-beryllium that continually produces neutrons as it radioactively decays, exciting the atoms in Titan's soil and ice so the sensors can parse their elemental signatures.",
+        "DraGNS leverages sensor heritage from earlier planetary missions developed by APL and Lawrence Livermore National Laboratory, such as MESSENGER at Mercury and Psyche at its metal-rich asteroid. However, operating in Titan’s frigid environment required custom electronics paired with passive convective cooling, trimming significant mass and power consumption.",
+        "Managed under NASA's New Frontiers Program, Dragonfly will spend its mission hopping across varied landing zones, helping scientists determine whether Titan’s hydrocarbon chemistry has ever kickstarted the precursor chemical reactions needed for life."
+      ],
+      "source": {
+        "id": "nasa",
+        "name": "NASA News",
+        "url": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/"
+      },
+      "wiki": "Dragonfly_(spacecraft)",
+      "imageUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/dragonfly/DraGNS_Install.jpg?w=1024&h=682&fit=clip",
+      "lang": "en"
+    },
+    {
+      "id": "design-from-4-am-sketches-to-wieden-kennedy-the-vintage",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-17",
+      "style": "explainer",
+      "tags": [
+        "illustration",
+        "graphic-design",
+        "typography",
+        "freelance"
+      ],
+      "title": "From 4 AM Sketches to Wieden+Kennedy: The Vintage Craft of Jake Foreman",
+      "snippet": "Told early on that illustration was an impossible career in Adelaide, Jake Foreman drew before dawn until the world caught on.",
+      "body": [
+        "Jake Foreman spent an entire year waking at 4 a.m. in suburban Adelaide to sketch in the dark before his day job at a design agency. He had been warned during his studies that making a living as an illustrator in a small city was unrealistic, so he initially took the standard route through studios and agency life, followed by a tattoo apprenticeship.",
+        "Everything shifted when he began posting personal work on Instagram, specifically combining clear philosophical quotes and bold typography with surreal scenes rendered in saturated colours and heavy stipple texture. The distinct aesthetic eventually secured him commissions from the New York Times, Apple, Adobe, and Spotify.",
+        "His visual language avoids the polished, overly digital look of modern screen design by deliberately referencing historical production methods, like paste-ups, mechanicals, and vintage printing processes found in the work of Milton Glaser and Seymour Chwast."
+      ],
+      "more": [
+        "Foreman's illustrations read like pocket-sized surrealist posters: a cyclist coasting down a green hillside, or an explorer atop a palm tree searching for happiness. Beyond the mid-century poster giants, he weaves in undertones from thinkers like Alan Watts and Ram Dass, giving the images a contemplative tone balanced by cheerfully unusual figures.",
+        "His process starts with thumbnails and tight line sketches on a Wacom Cintiq in Photoshop, followed by careful outlining, colouring, and texturing. While he previously drew all his stippling and hatching entirely by hand, he has recently been developing a custom Photoshop plugin to replicate that meticulous manual texture.",
+        "Commercial assignments still leave room for quirky problem-solving. For a recent Wieden+Kennedy project covering the Ad Age roundup, Foreman turned the Portland agency’s beaver sculpture into a Mad Men-style executive lounging behind an office desk with a phone in hand. An early draft featuring a smoking beaver was eventually cut, but the character kept its charm.",
+        "He also tackled the layout and typesetting for 'Very Vedic', a meditation course book that channels the aesthetic of Ram Dass’s 'Be Here Now'. To match the vintage feel and work within time constraints, Foreman integrated found clip-art from old books alongside playful graphics like a karma slot machine.",
+        "Having recently parted ways with his agency representation to manage client relationships directly, Foreman points back to an early six-hour tattoo session by artist Jacob Gardner as his creative compass: watching a true craftsman get completely lost in the execution of their work."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/inspiration/how-illustrator-jake-foreman-swapped-agency-life-for-4am-sketching-sessions-and-a-global-client-list/"
+      },
+      "wiki": "Milton_Glaser",
+      "imageUrl": "https://media.creativeboom.com/ede1e85c-b40f-4268-b3a7-dc995aa958d3/conversions/a937972220b2410e3dc40345560600624905289f-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "design-spark-2027-brings-eurovision-stage-tech-and-game",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-16",
+      "style": "news",
+      "tags": [
+        "event",
+        "lighting-design",
+        "stage-design",
+        "creative-industry"
+      ],
+      "title": "Spark 2027 Brings Eurovision, Stage Tech, and Game Engines to Barcelona",
+      "snippet": "A creative conference in Barcelona gathers lighting designers, composers, and digital producers around 'The Art of And'.",
+      "body": [
+        "On 3 and 4 February, the Spark conference heads to Barcelona for its second edition, setting up in a 2,500-square-metre space at Fira Montjuïc. The event gathers professionals from across film, live entertainment, game development, and music to explore where disparate visual mediums are beginning to intersect.",
+        "The conference theme, 'The Art of And', targets the current reality of cross-disciplinary production: film teams adopting real-time game engines, stage concerts turning into interactive streams, and brands building internal digital studios.",
+        "The speaker roster brings together figures like BAFTA-winning lighting designer Tim Routledge, Eurovision digital lead Rob Holley, Red Bull Symphonic conductor Adam Howard, and Duo TV show director Tito Sabatini, alongside teams from Boiler Room, Cirque du Soleil, and Disguise."
+      ],
+      "more": [
+        "Spark debuted in 2026, pulling over 2,000 attendees from nearly 80 countries. For 2027, the move to Hall 8 at Fira Montjuïc provides room for expansive physical tech showcases alongside dual discussion stages, the Spark Arena and Spark Forum.",
+        "Presentations are framed around practical production problems rather than high-level industry cheerleading. Sessions aim to address the transition from blue-sky artistic concepts into deployable stage and broadcast tech, covering unified pipeline tools, advanced sound techniques, and emerging visual formats.",
+        "The venue also hosts experimental installations. 'Fashion:Recoded' features a mixed runway setup where participants walk alongside digital doubles mirrored on an LED wall, while the 'Immersive Pavilion', led by Immensiva and Espronceda, showcases hands-on XR storytelling.",
+        "Another installation, 'Sol Garden', combines spatial audio and dynamic projections to reshape the physical environment. As digital pipelines continue to blur the boundaries between live staging, motion graphics, and software, events like Spark reflect how production teams are borrowing tools across previously separated disciplines."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/news/spark-2027-learn-from-the-creatives-behind-eurovision-twitch-and-red-bull-symphonic-in-barcelona/"
+      },
+      "wiki": "Fira_de_Barcelona",
+      "imageUrl": "https://media.creativeboom.com/c5ce734b-3af7-48c0-ac00-2f37fb5bf649/conversions/0be950155bb54ed29fa6f8afb932376c8f2ceea1-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "design-stefani-nedelcheva-and-the-art-of-the-accidental",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-16",
+      "style": "news",
+      "tags": [
+        "graphic-design",
+        "typography",
+        "poster-design",
+        "branding"
+      ],
+      "title": "Stefani Nedelcheva and the Art of the Accidental Brief",
+      "snippet": "In Sofia, designer Stefani Nedelcheva makes a case for posters that cross over into social feeds and music venues.",
+      "body": [
+        "Sofia-based designer Stefani Nedelcheva started out studying architecture in secondary school, a path that crumbled during her very first construction class. She quickly pivoted to Poster and Visual Communication at Sofia’s National Academy of Art, embarking on an education immersed in drawing, typography, and conceptual layout.",
+        "After stints in design studios and advertising agencies, she transitioned to freelance work, building visual identities and print ephemera for cultural festivals, independent publishers, and music spaces like Sofia's Low Key Records. Her work deliberately bridges graphic design, illustration, and expressive lettering.",
+        "Despite recurring declarations across the industry that the poster is dead, Nedelcheva disagrees. While physical formats frequently morph into digital assets for social channels, the core discipline of communicating an idea through structured visual hierarchy remains unchanged."
+      ],
+      "more": [
+        "Nedelcheva's collaboration with Low Key Records began through an unlikely exchange. The shop's team stumbled upon a poster she had made and reached out to ask if she could recommend the artist behind it. Her immediate reply: 'That’s me! LET’S MEET!' The resulting working relationship gave her free rein to steer the record store’s event identities and weekly DJ session graphics.",
+        "Her workflow has adapted significantly since abandoning agency life. Free from rigid briefs, she starts by interviewing clients directly, treating early discussions as an open-ended dialogue to unpack what the project actually needs before sketching or arranging type on an iPad.",
+        "Her collaborative work includes the identity for 180° – Laboratory for Innovative Art, developed alongside close design partner Dimitar Ilchev. The two share an aesthetic philosophy rooted in expressive geometry and vibrant colour palettes, combined with what Nedelcheva describes as a mutual perfectionism.",
+        "While she jokes about the intensity of the work and navigating creative burnout, her visual output reflects personal everyday rituals—crate-digging for vinyl records, examining vintage record sleeves, and walking her dog, Mavro. For Nedelcheva, maintaining flexibility across projects beats clinging to a uniform, prescriptive style."
+      ],
+      "source": {
+        "id": "creative-boom",
+        "name": "Creative Boom",
+        "url": "https://www.creativeboom.com/inspiration/thats-me-lets-meet-stefani-nedelcheva-on-making-it-as-a-freelance-designer/"
+      },
+      "imageUrl": "https://media.creativeboom.com/8a046b66-b5ae-4dac-a8ab-d43b9098b9ae/conversions/fecf08841e19fb63b92cd71f033bfe1dae682211-medium.webp",
+      "lang": "en"
+    },
+    {
+      "id": "pt-vai-viajar-ate-ao-brasil-o-roteiro-de-vacinas-e",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "explainer",
+      "tags": [
+        "saude",
+        "viagens",
+        "vacinacao",
+        "brasil"
+      ],
+      "title": "Vai viajar até ao Brasil? O roteiro de vacinas e consultas a tratar em Portugal",
+      "snippet": "Embora o Brasil não exija comprovativos na fronteira, as autoridades recomendam consultas prévias e vacinas em dia.",
+      "body": [
+        "Com a aproximação das viagens de férias e de Carnaval para o verão brasileiro, as autoridades de saúde reforçam os cuidados preventivos para viajantes. Embora o Brasil não imponha um comprovativo obrigatório de imunização à entrada, recomenda que turistas tenham vacinas chave rigorosamente atualizadas.",
+        "Entre as principais preocupações destacam-se a febre amarela, a dengue, o sarampo, o tétano e a difteria, cuja adequação deve ser avaliada individualmente consoante o itinerário e a duração da estadia."
+      ],
+      "more": [
+        "A vacina contra a febre amarela continua a ser uma das prioridades para quem visita regiões com recomendação de vacinação ativa. A administração deve ocorrer pelo menos dez dias antes da partida, tempo necessário para criar imunidade. Uma única toma garante proteção vitalícia, assim como o respetivo Certificado Internacional de Vacinação ou Profilaxia (CIVP), inclusive para boletins emitidos antes de 2016.",
+        "Em Portugal, a vacina da febre amarela só pode ser administrada nos Centros de Vacinação Internacional (CVI), mediante prescrição médica e taxa associada. O Serviço Nacional de Saúde recomenda agendar a Consulta do Viajante com um a dois meses de antecedência, de forma a planear esquemas vacinais que exigem várias tomas.",
+        "No caso da dengue, que regista picos no verão tropical, existe agora a vacina Qdenga disponível na União Europeia para maiores de quatro anos, embora requeira duas doses espaçadas por três meses. A decisão de toma deve ser discutida em consulta médica em função do destino exato e histórico clínico.",
+        "Para vacinas de rotina, como sarampo ou tétano-difteria, os centros de saúde aplicam gratuitamente as doses em falta através do Programa Nacional de Vacinação (PNV). Se após a viagem surgirem febres, dores retro-oculares ou dores musculares intensas, a orientação passa por contactar o SNS 24 (808 24 24 24) e referir de imediato o regresso recente do Brasil."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://dnbrasil.dn.pt/vai-ao-brasil-quais-vacinas-atualizar-antes-da-viagem-e-onde-se-vacinar-em-portugal"
+      },
+      "wiki": "Yellow_fever_vaccine",
+      "imageUrl": "https://media.assettype.com/dn/2026-11-23/e6b6pu2i/vacina-.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-mais-de-metade-dos-portugueses-ja-usa-inteligenc",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "news",
+      "tags": [
+        "inteligencia-artificial",
+        "tecnologia",
+        "portugal",
+        "eurostat"
+      ],
+      "title": "Mais de metade dos portugueses já usa inteligência artificial generativa",
+      "snippet": "Portugal ultrapassou a média europeia no uso de IA generativa em 2026, com foco especial na criação de imagens e vídeo.",
+      "body": [
+        "Segundo dados recentes do Eurostat revelados pela Rádio Observador, 54,37% dos portugueses entre os 16 e os 74 anos utilizaram ferramentas de inteligência artificial generativa ao longo de 2026. O número coloca Portugal acima da média da União Europeia, que não chega aos 48%.",
+        "A liderança europeia pertence à Dinamarca, com 67,7%, acompanhada de perto pela Finlândia e por Chipre, enquanto Itália, Polónia e Roménia registam a menor adesão.",
+        "Em território nacional, o recurso a estas tecnologias tem um cariz essencialmente pessoal: metade dos inquiridos recorreu à IA para projetos pessoais, 30% no contexto profissional e 17% no âmbito do ensino."
+      ],
+      "more": [
+        "O relatório anual de pesquisas da Google em Portugal confirma a viragem: se em anos anteriores a dúvida mais comum era tentar perceber o que era afinal a inteligência artificial, as procuras em 2026 focaram-se abertamente no «como utilizar». Entre os tópicos com maior volume de pesquisa destacam-se a geração de imagens, a criação gratuita de vídeos, a edição fotográfica, a criação musical e o apoio ao estudo e programação.",
+        "A par da crescente popularidade, surgem também novos alertas de regulação e defesa do consumidor. A DECO emitiu um aviso relativamente ao agente pessoal de inteligência artificial Muse, lançado pela Meta no início de dezembro em Portugal. O sistema promete executar tarefas de forma autónoma, gerindo correspondência, calendários ou realizando compras online.",
+        "Após testar a ferramenta e simular reservas de alojamento, a associação de defesa do consumidor concluiu que várias cláusulas contratuais colidem com a legislação portuguesa. Em causa está a imputação total de responsabilidade ao utilizador em caso de falhas ou perdas financeiras do agente, bem como a obrigatoriedade de renunciar a litígios contra a tecnológica.",
+        "A DECO aponta igualmente fragilidades de privacidade, notando que a cedência de interações para treino de modelos vem ativada por defeito e que o assistente acede a comunicações de terceiros. A organização aconselha cautela máxima, recomendando evitar autorizações automáticas e exigir sempre a validação humana prévia em compras e pagamentos."
+      ],
+      "source": {
+        "id": "observador",
+        "name": "Observador",
+        "url": "https://observador.pt/programas/m-quinas-que-pensam/ia-esta-nos-temas-mais-pesquisados-pelo-portugueses-em-2026/"
+      },
+      "wiki": "Generative_artificial_intelligence",
+      "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2024/04/04200042/770-podcast-maquinas-que-pensam.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "pt-aos-180-paises-visitados-engenheiro-portugues-qu",
+      "topic": "pt",
+      "sub": "curiosidades",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "story",
+      "tags": [
+        "viagens",
+        "mundo",
+        "curiosidades",
+        "aventura"
+      ],
+      "title": "Aos 180 países visitados, engenheiro português quer completar o mundo antes dos 40",
+      "snippet": "Luís Santos já visitou 180 territórios soberanos sem nunca largar o emprego e prepara a reta final para fechar a contagem global.",
+      "body": [
+        "Com 38 anos, o engenheiro mecânico Luís Santos, natural de Vila Chã, Esposende, tem uma meta invulgar: visitar todos os países do mundo antes de completar 40 anos, em janeiro de 2028. Para já, a contagem pessoal vai em 180 nações visitadas, faltando apenas 17 para atingir o objetivo.",
+        "A ambição de Luís baseia-se numa contagem de 197 estados — incluindo os 193 membros da ONU mais o Vaticano, Kosovo, Palestina e Taiwan —, o que poderá transformá-lo no português mais jovem de sempre a concluir este périplo mundial."
+      ],
+      "more": [
+        "O gosto começou em 2008 durante o programa Erasmus na Alemanha, beneficiando da proximidade com várias fronteiras europeias e dos bilhetes baratos de comboio e companhias aéreas de baixo custo. Mais tarde, estabeleceu a sua vida profissional fora de Portugal a partir de 2012, passando pelo Dubai e pela Arábia Saudita.",
+        "Ao contrário de viajantes a tempo inteiro, Luís sempre manteve a atividade profissional. Durante anos acumulou os destinos exclusivamente nos períodos regulamentares de férias de trabalho por conta de outrem. Nos últimos dois anos, a liderar a sua própria empresa, passou a recorrer ao trabalho remoto enquanto se desloca entre continentes.",
+        "Nem todas as paragens exigiram demoras: o recorde de menor permanência pertenceu à Guiana, onde passou sensivelmente 24 horas na capital, Georgetown. Já os maiores entraves têm sido diplomáticos e sanitários.",
+        "O visto para a República do Congo, por exemplo, revelou-se um quebra-cabeças devido à ausência de representações diplomáticas nos Emirados ou em Portugal. Além disso, surtos de Ébola na região implicam quarentenas obrigatórias de 21 dias no regresso, um obstáculo logístico que tem adiado a entrada nesse bloco africano antes do fecho final da lista."
+      ],
+      "source": {
+        "id": "observador",
+        "name": "Observador",
+        "url": "https://observador.pt/programas/conversas-do-fim-do-mundo/todos-os-paises-do-mundo-antes-dos-40/"
+      },
+      "wiki": "List_of_sovereign_states",
+      "imageUrl": "https://bordalo.observador.pt/v2/rs:fill:770:403/c:770:433:nowe:0:0/q:70/plain/https://s3.observador.pt/wp-content/uploads/2021/04/13105241/770-podcast-conversas-do-fim-do-mundo.jpg",
+      "lang": "pt"
+    },
+    {
+      "id": "books-turn-corporate-rejection-into-creative-ownership",
+      "topic": "books",
+      "sub": "creativity",
+      "kind": "evergreen",
+      "published": "2026-12-18",
+      "style": "book",
+      "tags": [
+        "entrepreneurship",
+        "music-business",
+        "creative-ownership",
+        "jay-z"
+      ],
+      "title": "Turn Corporate Rejection into Creative Ownership",
+      "snippet": "When traditional gatekeepers refuse to sign you, you don't wait around—you build your own company and treat your word as collateral.",
+      "body": [
+        "In the 1990s, major labels refused to sign Jay-Z, who was competing against stars like Nas and Tupac. Rather than fading away, Jay-Z teamed up with Damon Dash and Kareem 'Biggs' Burke to start Roc-A-Fella Records.",
+        "Music journalist Sowmya Krishnamurthy analyzes this rise not as pure lore, but as an American business masterclass built on street-level risk analysis, fair contracts, and sharp ambition."
+      ],
+      "source": {
+        "id": "npr-books",
+        "name": "NPR · Books",
+        "url": "https://www.npr.org/2026/12/18/nx-s1-5935519/author-sowmya-krishnamurthy-discusses-her-new-book-the-blueprint"
+      },
+      "wiki": "Jay-Z",
+      "imageUrl": "https://media.npr.org/include/images/facebook-default-wide-s1400-c85.jpg",
+      "lang": "en",
+      "book": {
+        "title": "The Blueprint: Inside the Business of Roc-A-Fella Records",
+        "author": "Sowmya Krishnamurthy",
+        "lessons": [
+          {
+            "title": "Build your own table after rejection",
+            "text": "Roc-A-Fella was born because major record companies shut the door on Jay-Z. By founding their own independent label, the partners took direct control over their catalog, distribution, and destiny."
+          },
+          {
+            "title": "A fair deal beats a short-term cut",
+            "text": "The industry standard was to shortchange beginners, but Roc-A-Fella leaned into being artist-first. Operating on handshake integrity—never shorting anyone and never letting anyone short you—proved to be an enduring competitive edge."
+          },
+          {
+            "title": "Get close to the rooms where decisions happen",
+            "text": "Partnering with Def Jam exposed Jay-Z to veteran executives and corporate boardrooms. Proximity expanded his perspective, pushing him to evolve from an artist on the roster into an autonomous executive."
+          }
+        ],
+        "takeaway": "Instead of waiting for an external gatekeeper's permission, spend two hours outlining a path to self-publish, release, or independently pitch your current project.",
+        "forWho": "Founders, independent creators, and artists looking to turn institutional rejection into ownership."
+      }
+    },
+    {
+      "id": "ideas-hospital-rituals-exist-to-assert-institutional-a",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "idea",
+      "tags": [
+        "healthcare",
+        "birth",
+        "anthropology",
+        "medicine"
+      ],
+      "title": "Hospital rituals exist to assert institutional authority",
+      "snippet": "Routine clinical procedures often reinforce control rather than patient well-being.",
+      "body": [
+        "In her landmark study, anthropologist Robbie Davis-Floyd highlighted how routine clinical procedures in childbirth often function as cultural rituals. Practices like hospital gowns, strict positioning, and standardized interventions convey institutional authority over personal sovereignty.",
+        "When clinical systems organize entirely around risk management, safety gets reduced to what hospitals can measure and chart, transforming active participants into compliant patients."
+      ],
+      "more": [
+        "The spectrum of modern maternity care stretches between high-tech intervention and radical non-intervention. While advanced obstetric procedures are life-saving during genuine complications, treating routine births as impending medical failures carries subtle costs.",
+        "Davis-Floyd noted that medicalized customs often silently broadcast a cultural bias: machines over bodies, science over nature, and institutions over individuals. Routine clinical protocols can strip people of agency at moments when they are physically most vulnerable.",
+        "Recent systemic reviews, such as inquiries into birth trauma in Australia, emphasize the importance of continuity of care. Evidence shows that when pregnant women are guided continuously by a known practitioner rather than rotating hospital staff, the need for surgical intervention falls and long-term psychological outcomes improve."
+      ],
+      "source": {
+        "id": "aeon",
+        "name": "Aeon",
+        "url": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness"
+      },
+      "wiki": "Robbie_Davis-Floyd",
+      "imageUrl": "https://images.aeonmedia.co/images/dd2649cb-acd1-4c1d-aed0-88a6af09cf7a/essay-ilsawynnehoelscher_12m_image5.jpg?width=1200&quality=75&format=jpeg",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-when-a-story-spirals-drop-into-the-body-s-sensat",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-17",
+      "style": "idea",
+      "tags": [
+        "psychology",
+        "neuroscience",
+        "mindfulness",
+        "relationships"
+      ],
+      "title": "When a story spirals, drop into the body's sensations",
+      "snippet": "Focusing on physical sensations breaks the loop of reactive mental narratives.",
+      "body": [
+        "In moments of interpersonal tension, the brain quickly spins assumptions into absolute facts. As psychologist Norman Farb explains, human identity balances between two states: the narrative self, which invents stories about who we are and what others mean, and the minimal self, which tracks immediate bodily presence.",
+        "When an argument brews, pausing to locate the physical anger or tightness in your body pulls focus away from mental fiction. Prioritizing physical sensation creates space to ask questions rather than react defensively."
+      ],
+      "more": [
+        "Rooted in Jean-Paul Sartre's phenomenological philosophy, the distinction between minimal and narrative selves has gained traction in modern neuroscience. The minimal self handles the basic physical boundary separating your physical form from the external environment, establishing presence and agency.",
+        "When friction arises—such as a partner seeming quiet over dinner—the narrative self tends to invent defensive scenarios to explain the distance. This reflexive reaction traps you inside what researchers call a Perception Box.",
+        "By intentionally anchoring your attention in bodily sensory input instead of internal monologue, you disrupt speculative stories before they provoke impulsive reactions."
+      ],
+      "source": {
+        "id": "big-think",
+        "name": "Big Think",
+        "url": "https://bigthink.com/perception-box/how-sensory-awareness-and-self-representation-shape-emotional-response/"
+      },
+      "wiki": "Phenomenology_(philosophy)",
+      "imageUrl": "https://bigthink.com/wp-content/uploads/2026/12/Article2_SENSATION_Web_f.gif?w=480",
+      "lang": "en"
+    },
+    {
+      "id": "ideas-endure-dark-times-through-the-union-of-will-and",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-18",
+      "style": "idea",
+      "tags": [
+        "philosophy",
+        "resilience",
+        "bertrand-russell",
+        "mindset"
+      ],
+      "title": "Endure dark times through the union of will and intelligence",
+      "snippet": "Bertrand Russell's formula for staying sane when personal and public worlds fall apart.",
+      "body": [
+        "In his essay on useless knowledge, philosopher Bertrand Russell argued that suffering cannot be escaped through triviality or myths. Instead, enduring misfortune requires two distinct tools: will and intelligence.",
+        "Will is the stubborn refusal to deny reality or accept false comforts. Intelligence is the effort to understand the crisis, cure whatever is fixable, and contextualize what cannot be changed against the vast backdrop of history and the cosmos."
+      ],
+      "more": [
+        "Russell formulated his perspective between two world wars, witnessing severe global crises alongside personal hardship. He observed that pain frequently pushes people toward diversion, self-deception, or collective mythmaking, all of which worsen suffering over time.",
+        "Instead of retreat, Russell proposed a disciplined balance. The will serves as an anchor, confronting evil without compromise. Intelligence steps in to diagnose practical solutions or, when disaster is inevitable, to frame hardship against deep time and astronomical scale.",
+        "Philosopher Martha Nussbaum later added an important caveat to Russell's rational framework: emotions are not mere impediments to clear thought, but essential parts of human reasoning. Surviving hardship requires both lucid calculation and emotional tenderness."
+      ],
+      "source": {
+        "id": "marginalian@ideas",
+        "name": "The Marginalian",
+        "url": "https://www.themarginalian.org/2026/12/18/bertrand-russell-sanity/"
+      },
+      "wiki": "Bertrand_Russell",
+      "imageUrl": "https://www.themarginalian.org/wp-content/uploads/2016/05/bertrandrussell3-1.jpg?fit=872%2C458&ssl=1",
+      "lang": "en"
+    },
+    {
+      "id": "f1-ferrari-evaluates-a-fading-finish-to-2026-as-ceo",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "news",
+      "tags": [
+        "formula-1",
+        "ferrari",
+        "scuderia-ferrari",
+        "motorsport"
+      ],
+      "title": "Ferrari Evaluates a Fading Finish to 2026 as CEO Calls for Harmony",
+      "snippet": "Despite claiming second in the constructors' championship, Ferrari's CEO admits the Scuderia is far from satisfied after rivals out-developed them late in the year.",
+      "body": [
+        "At Ferrari’s annual Christmas media lunch in Maranello, CEO Benedetto Vigna delivered a pointed review of the Scuderia's 2026 campaign. While Ferrari secured second place in the constructors' championship, a strong mid-season surge dissipated over the final rounds as rivals developed at a faster rate.",
+        "Vigna praised the engineering team for daring to introduce radical concepts—such as the experimental 'Macarena' wing and the FTM exhaust winglet—arguing that technical courage matters even when parts don't fully translate into race wins.",
+        "However, management made it clear that raw ingenuity is not enough. With former team boss Fred Vasseur departed and driver tensions surfacing late in the season, Vigna emphasized the need to rebuild 'mutual trust' and 'harmony' among the factory's 1,600 employees."
+      ],
+      "more": [
+        "Ferrari entered the middle part of the 2026 championship looking like a genuine threat before their competitiveness tapered off in the final stretch. Rivals out-paced Maranello in their development curves, turning the team's promising early form into a frustrating defense of second place.",
+        "Vigna pointed to the technical risks taken by the design office as a positive foundation. The aggressive aerodynamic solutions introduced during the year captured the paddock's attention, but the final races revealed a clear development ceiling, with some inside the team even deeming late-season upgrades unnecessary and potentially costly for 2027 preparation.",
+        "Addressing the internal atmosphere, Vigna repeatedly highlighted the word 'harmony' and refused to pin blame on specific individuals, the drivers, or the exit of Vasseur. Instead, he framed championship execution as an ecosystem relying on 1,600 personnel operating in sync rather than individual stars.",
+        "The message was reinforced by Ferrari chairman John Elkann, who visited Maranello to call for greater rigour and operational discipline. For Ferrari's leadership, the 2026 campaign served as a reminder that an innovative design team without flawless collective execution will always struggle to deliver a title."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/ferrari-unhappy-with-fading-finish-to-f1-2026-as-ceo-calls-for-harmony-to-be-restored/10883702/"
+      },
+      "wiki": "Scuderia_Ferrari",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/63QaRBb2/s6/charles-leclerc-ferrari.jpg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-why-soaring-f1-valuations-are-driving-investment",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "explainer",
+      "tags": [
+        "formula-1",
+        "formula-2",
+        "lando-norris",
+        "motorsport-business"
+      ],
+      "title": "Why Soaring F1 Valuations Are Driving Investment Down into Formula 2",
+      "snippet": "With Formula 1 teams averaging $5.2 billion, investors and drivers like Lando Norris are turning to F2 as the new entry point for serious team ownership.",
+      "body": [
+        "Lando Norris is preparing to launch his LN4 Fusion team into Formula 2 and Formula 3 for 2027, acquiring entries and assets from the departing AIX Racing squad. Backed by former Prema bosses and karting partners, the project reflects a structural shift across single-seater racing.",
+        "As Formula 1 franchise values have skyrocketed to an average of $5.2 billion according to 2026 Forbes figures, owning an F1 team has become nearly impossible for private individuals. In response, high-net-worth investors and motorsport figures are targeting the junior ladder instead.",
+        "With F2 team entries costing roughly $10 million to $20 million, the feeder series now offers institutional backing, global Grand Prix paddock access, and guaranteed television exposure at a fraction of the top-tier cost."
+      ],
+      "more": [
+        "The economic landscape of junior open-wheel racing has shifted fundamentally since Liberty Media took over F1 and the FIA unified the feeder ladder into standardized F3 and F2 championships. Former team principal Trevor Carlin noted that F1's astronomical entry barrier has actively pulled up valuations in the tiers directly beneath it, making an F2 team an appealing alternative for wealthy figures wanting paddock status without a multi-billion-dollar outlay.",
+        "Otmar Szafnauer, now CEO of Van Amersfoort Racing, pointed out the stark commercial comparison: title sponsorships in Formula 1 routinely exceed $100 million, whereas a key partner can secure comparable weekend trackside access, Paddock Club hospitality, and broadcast presence in F2 for around $1.5 million to $2 million.",
+        "This dynamic has triggered the decline of traditional independent privateers in favor of larger corporate outfits. Invicta Racing team principal James Robinson observed that modern F2 and F3 outfits like Invicta, Hitech, VAR, and Rodin rival the workforce sizes and turnovers of mid-2000s Formula 1 operations.",
+        "Norris’s LN4 Fusion will stretch across multiple championships, spanning British, German, and Italian Formula 4, Formula Regional, and the FIA F2/F3 paddocks. Beyond branding, the platform links directly into the LN4 Legacy Programme, giving Norris an in-house pipeline to develop, fund, and potentially manage young drivers from karting all the way to the doorstep of Grand Prix racing."
+      ],
+      "source": {
+        "id": "f1-the-race",
+        "name": "The Race",
+        "url": "https://www.the-race.com/business/has-lando-norris-team-entered-f2-at-perfect-time/"
+      },
+      "wiki": "FIA_Formula_2_Championship",
+      "imageUrl": "https://storage.ghost.io/c/dd/af/ddafbd99-2ccd-468c-b622-4b3cccf80b49/content/images/2026/12/HVtaUxVWMAER1oS--1-.jpeg",
+      "lang": "en"
+    },
+    {
+      "id": "f1-cadillac-opens-its-north-carolina-engine-factory",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-19",
+      "style": "news",
+      "tags": [
+        "formula-1",
+        "cadillac",
+        "general-motors",
+        "engine-dyno"
+      ],
+      "title": "Cadillac Opens Its North Carolina Engine Factory for F1's 2030 Rules",
+      "snippet": "General Motors has officially unveiled the 238,000-square-foot facility where it plans to build works V8 engines for Formula 1's next regulation cycle.",
+      "body": [
+        "Cadillac and partner TWG have opened GM Performance Power Units in Concord, North Carolina. The 238,000-square-foot plant is built next to GM's Charlotte Technical Center and represents the first purpose-built full-works F1 engine facility in the United States.",
+        "The operation will design and manufacture Cadillac's works power units when Formula 1 transitions to lighter, 2.1-litre turbocharged V8 powertrains with simplified Energy Recovery Systems in 2030. Until then, Cadillac will continue using customer Ferrari power units through 2029.",
+        "The new factory consolidates several core departments under one roof, housing nine engine dynos, six component test cells, a battery test lab, and dedicated development machine shops as the staff expands towards 350 engineers."
+      ],
+      "more": [
+        "Cadillac, which entered the Formula 1 grid in 2026, relies on a customer deal with Scuderia Ferrari to get through its formative seasons. The extended customer agreement runs through the end of 2029, effectively bridging the entire regulatory span until the new engine formula kicks in.",
+        "When the 2030 regulations take effect, GM will officially become the championship's sixth recognized power unit manufacturer. F1's upcoming technical overhaul pivots the championship away from the previous architecture toward 2.1-litre turbocharged V8 engines running paired with simpler hybrid recovery packages.",
+        "To hit that target, GMPPU is moving its core functions—including power-unit builds, dyno testing, calibration, test planning, and analysis—from an older secondary plant in Concord into the newly opened hub. The facility has room for expansion, with GM confirming the engineering roster will grow from 325 to 350 personnel almost immediately.",
+        "According to GM president Mark Reuss, the capital investment is intended to establish tangible, long-term permanence in F1 rather than operating merely as a branding exercise. Cadillac F1 CEO Dan Towriss noted that having an integrated American works operation with in-house dynos and battery testing cells is the central pillar of their push to compete on equal footing with European heritage teams."
+      ],
+      "source": {
+        "id": "f1-autosport",
+        "name": "Autosport",
+        "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/"
+      },
+      "wiki": "Cadillac",
+      "imageUrl": "https://cdn-1.motorsport.com/images/amp/YpbA4gd0/s6/general-motors-performance-pow-2.jpg",
+      "lang": "en"
+    }
+  ]
+}

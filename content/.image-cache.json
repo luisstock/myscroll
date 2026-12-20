@@ -701,5 +701,10 @@
   "v2:en:Ste._Genevieve,_Missouri": {
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Maison_Bequette-Ribault.jpg/1280px-Maison_Bequette-Ribault.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:Maison_Bequette-Ribault.jpg"
-  }
+  },
+  "v2:en:Fort_de_Chartres": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fort_de_Chartres_02Aug2007-32.jpg/1280px-Fort_de_Chartres_02Aug2007-32.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Fort_de_Chartres_02Aug2007-32.jpg"
+  },
+  "og:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": null
 }

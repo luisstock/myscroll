@@ -706,5 +706,13 @@
     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Fort_de_Chartres_02Aug2007-32.jpg/1280px-Fort_de_Chartres_02Aug2007-32.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:Fort_de_Chartres_02Aug2007-32.jpg"
   },
-  "og:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": null
+  "og:https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": null,
+  "v2:en:Baratashvili_Bridge": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/River_Mtkvari%2C_the_Baratashvili_Bridge_%26_Presidential_Palace_in_Tbilisi_%282010%29.jpg/1280px-River_Mtkvari%2C_the_Baratashvili_Bridge_%26_Presidential_Palace_in_Tbilisi_%282010%29.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:River_Mtkvari,_the_Baratashvili_Bridge_&_Presidential_Palace_in_Tbilisi_(2010).jpg"
+  },
+  "v2:en:Stone_Bridge_(Skopje)": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/08_Skopje.jpg/1280px-08_Skopje.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:08_Skopje.jpg"
+  }
 }

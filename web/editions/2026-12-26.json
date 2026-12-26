@@ -1,0 +1,1231 @@
+{
+  "date": "2026-12-26",
+  "number": 46,
+  "longread": {
+    "id": "design-the-unglamorous-arsenal-that-actually-makes-3d-p",
+    "topic": "design",
+    "kind": "longread",
+    "published": "2026-12-26",
+    "style": "story",
+    "tags": [
+      "3d-printing",
+      "maker",
+      "hardware",
+      "prototyping",
+      "tools"
+    ],
+    "title": "The Unglamorous Arsenal That Actually Makes 3D Prints Work",
+    "snippet": "Unboxing a 3D printer is pure anticipation, but the machine is only half the story. The quiet secret of maker craft lives in flush cutters, dryers, and humble flexible plates.",
+    "body": [
+      "You tear through the tape, lift the foam inserts, and place a brand-new 3D printer onto your workspace. The impulse is immediate: load whatever sample filament came bundled in the box, pick a digital file, and hit print. Yet every maker quickly discovers that the shiny machine sitting on the desk is only half the equation.",
+      "Almost instantly, reality intervenes. Plastic adheres like concrete when you desperately need it to release, or curls into a useless birds nest when it refuses to stick. Stray drafts sweep through the room, cracking delicate models as they cool. Even when a print finishes intact, layers often appear stringy, edges come out flared, and the undersides stubbornly cling to supports.",
+      "The secret shared among seasoned makers is that fixing these frustrations rarely involves buying an exotic machine. Instead, salvation lies in an assortment of unglamorous, inexpensive accessories that quietly bridge the gap between digital vision and physical object.",
+      "First comes the foundation. While stock beds can be unforgiving, an upgrade like Bambu Lab's dual-sided textured and smooth PEI plate completely rewrites the workflow. Its textured side offers stubborn grip that imparts a clean pattern, while the smooth side delivers a refined matte finish. Best of all, once cooled down, a simple flex pops the part right off without a struggle.",
+      "Then there is the invisible enemy: ambient moisture. Plastic behaves like a sponge, drinking in humidity until it begins to pop, bubble, and produce fragile prints littered with strings. A heated container such as Sunlu's S4 dryer warms up to 70°C, baking up to four spools at a time and feeding dry strands directly into the extruder—an absolute necessity for unruly materials like PETG, TPU, and nylon.",
+      "Surrounding the machine matters just as much. Open-frame models live at the mercy of household drafts and erratic temperatures. Dropping a fire-resistant fabric enclosure over the printer traps steady warmth inside, keeps dust at bay, and offers dedicated exhaust ports to vent plastic fumes while you watch through a clear viewing window.",
+      "Once the print finally lifts free, precision hand tools take over. Cheap Hakko flush cutters snip clean lines through brims and supports, while a swivelling Noga deburring tool shaves down that sharp, flared first layer faster and far safer than any craft knife. Paired with digital calipers to measure exact tolerances down to fractions of a millimetre, you shift from guessing to crafting.",
+      "Eventually, you step into repair and refinement. A specialized smoothing kit equipped with an adjustable soldering iron and interchangeable tips lets you mend fractures, iron out stubborn surface textures, and reshape finished prints. What started as an uncooperative plastic spool becomes a disciplined, satisfying craft built on humble, thoughtful tools."
+    ],
+    "source": {
+      "id": "creative-bloq",
+      "name": "Creative Bloq",
+      "url": "https://www.creativebloq.com/deals/just-unboxed-a-new-3d-printer-these-accessories-will-save-you-lots-of-failed-prints"
+    },
+    "wiki": "3D_printing",
+    "lang": "en",
+    "image": {
+      "src": "editions/2026-12-26/design-the-unglamorous-arsenal-that-actually-makes-3d-p.jpg",
+      "credit": "www.creativebloq.com"
+    },
+    "minutes": 2,
+    "added": "2026-12-26"
+  },
+  "items": [
+    {
+      "id": "til-the-800-foot-ferry-running-continuously-since-19",
+      "topic": "til",
+      "sub": "cracked",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "cracked",
+      "tags": [
+        "ferries",
+        "california",
+        "transportation",
+        "history"
+      ],
+      "title": "The 800-foot ferry running continuously since 1919",
+      "snippet": "Southern California's only car ferry started as an oversized rowboat with an on-demand phone service—and it's still run by the same family.",
+      "body": [
+        "Measuring an 800-foot hop across Newport Harbor, the Balboa Island Ferry is the oldest continuously operating business in Newport Beach, California. Founded in 1919 by Joseph Beek, it remains managed by the same family over a century later.",
+        "In its earliest days, the business operated without fixed hours. Beek used an oversized rowboat outfitted with a single-cylinder engine dubbed 'The Ark,' and passengers simply phoned him whenever they needed a nickel ride to the other side.",
+        "Today, the fleet relies on three 64-foot double-ended wooden boats built locally in the mid-1950s: The Admiral, The Captain, and The Commodore. Because cars drive onto one end and straight off the other, crossing the harbor takes just three to five minutes without any turning around."
+      ],
+      "more": [
+        "The Balboa Island Ferry holds the unique title of being the only automobile ferry running in Southern California. Each vessel can accommodate three vehicles alongside up to 75 pedestrians and cyclists, charging pedestrians around $2 for the scenic harbor route.",
+        "The passage is so brief that ferry operators routinely host riders who never plan to leave the boat. Tourists and locals frequently pay for round-trip voyages back and forth purely to take in the water views of Newport Harbor.",
+        "Over the decades, the quirky wooden crafts have caught the eye of filmmakers, showing up in Hollywood productions including the 1949 noir 'The Reckless Moment' and the 1999 Disney Channel movie 'The Thirteenth Year.'",
+        "Even after a century of operation, the infrastructure continues to modernize. The family business is currently undertaking a $10 million conversion project to shift the mid-century wooden fleet over to electric power, making it California's first all-electric ferry fleet."
+      ],
+      "source": {
+        "id": "atlas-obscura",
+        "name": "Atlas Obscura",
+        "url": "https://www.atlasobscura.com/places/balboa-island-ferry"
+      },
+      "wiki": "Balboa_Island_Ferry",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/til-the-800-foot-ferry-running-continuously-since-19.jpg",
+        "credit": "File:Balboa_Island_Ferry_Photo_Don_Ramey_Logan.jpg"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "til-how-john-williams-took-on-home-alone-just-two-mo",
+      "topic": "til",
+      "sub": "story",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "story",
+      "tags": [
+        "film-scores",
+        "john-williams",
+        "cinema",
+        "soundtracks"
+      ],
+      "title": "How John Williams took on Home Alone just two months before release",
+      "snippet": "Bruce Broughton walked away over a scheduling conflict, leaving Home Alone without a score until John Williams stepped into uncharted comedy territory.",
+      "body": [
+        "When director Chris Columbus was wrapping up production on Home Alone in the fall of 1990, he hit an eleventh-hour crisis. His original composer, Bruce Broughton, abruptly backed out to score Disney's The Rescuers Down Under, despite his name already being printed on promotional posters and teasers.",
+        "With barely two months until the movie hit theaters, Columbus sent a rough cut to John Williams. Williams, who had never composed a comedy score before, saw the film's dialogue-light slapstick as an open canvas.",
+        "Williams treated the sequence of booby traps like theatrical burlesque or a classical ballet piece. His frantic, orchestral approach transformed the slapstick into an enduring blockbuster staple."
+      ],
+      "more": [
+        "By the autumn of 1990, John Williams already possessed legendary status thanks to his massive orchestral work on Star Wars, Jaws, Raiders of the Lost Ark, and E.T. Taking on a suburban family comedy was completely outside his wheelhouse, particularly within an already crowded holiday-music landscape.",
+        "Williams recognized that Kevin McCallister’s defensive battle against the burglars relied almost entirely on pantomime rather than spoken lines. As he later explained in an interview, the absence of heavy dialogue offered the orchestra room to fully drive the action, treating physical comedy with the rhythmic precision of a staged performance.",
+        "Director Chris Columbus noted that Williams' music acted as an emotional bridge, immersing viewers directly into the world instead of keeping them at arm's length. The score swung between Marv's terror at a spider and the emotional reunion between Old Man Marley and his family.",
+        "Made on an $18 million budget, Home Alone grossed over $478 million globally. Williams' signature track, 'Somewhere in My Memory,' earned an Academy Award nomination for Best Original Score in 1991, leading him to return two years later to score the sequel in New York."
+      ],
+      "source": {
+        "id": "mental-floss",
+        "name": "Mental Floss",
+        "url": "https://www.mentalfloss.com/entertainment/movies/last-minute-decision-saved-home-alone-soundtrack?utm_source=RSS"
+      },
+      "wiki": "Home_Alone_(soundtrack)",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/til-how-john-williams-took-on-home-alone-just-two-mo.jpg",
+        "credit": "www.mentalfloss.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "til-charles-dickens-wrote-a-christmas-carol-in-just",
+      "topic": "til",
+      "sub": "til",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "til",
+      "tags": [
+        "charles-dickens",
+        "literature",
+        "victorian-era",
+        "books"
+      ],
+      "title": "Charles Dickens wrote A Christmas Carol in just six weeks during spare moments",
+      "snippet": "In the autumn of 1843, Charles Dickens churned out his holiday masterpiece in a feverish six-week sprint—while simultaneously writing an entirely different monthly novel.",
+      "body": [
+        "In the autumn of 1843, Charles Dickens was 31 years old and facing a commercial slump. Sales of his monthly installment novel, Martin Chuzzlewit, had dropped to barely twenty thousand copies. After giving a speech in Manchester on educating the poor in early October, inspiration struck.",
+        "Dickens began drafting A Christmas Carol by mid-October and completed the heavily revised 66-page manuscript before the end of November. Remarkably, he wrote the entire story only during spare moments of leisure snatched between working on installments of Chuzzlewit.",
+        "The project reached bookstore shelves on December 19, a mere three weeks after he finished it. Dickens personally funded the printing and hand-colored illustrations, selling out the initial run of 6,000 copies on day one."
+      ],
+      "more": [
+        "According to his close friend and biographer John Forster, the narrative completely seized Dickens while he was creating it. Dickens confessed that he wept and laughed aloud over the pages, taking nighttime walks across London of fifteen to twenty miles in pitch-black streets while normal citizens slept, turning the scenes over in his mind.",
+        "Once finished, Dickens sent the manuscript to be bound in red goatskin as a gift for his solicitor, Thomas Mitton. Decades later, American financier Pierpont Morgan acquired the manuscript in the 1890s. It remains housed today at New York's Morgan Library & Museum, traditionally displayed open during the holidays to the scene where Scrooge checks beneath his furniture just before hearing chains rattle.",
+        "Despite its immense popularity, the book proved to be an immediate financial headache for its author. Because Dickens had insisted on elaborate, hand-colored illustrations by John Leech and covered all the publishing expenses out of pocket, the ledger returns arrived with devastating news.",
+        "In a frantic letter to Forster on February 10, 1844, Dickens lamented that the sold-out first run of 6,000 copies netted him a mere £230. He had been relying on a clear £1,000 to resolve his finances, writing of the intolerable anxiety and disappointment caused by such a massive creative success that yielded so little up front. Still, the story endured, becoming the centerpiece for his very first public readings a decade later."
+      ],
+      "source": {
+        "id": "mental-floss",
+        "name": "Mental Floss",
+        "url": "https://www.mentalfloss.com/literature/books/charles-dickens-short-time-write-christmas-carol?utm_source=RSS"
+      },
+      "wiki": "A_Christmas_Carol",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/til-charles-dickens-wrote-a-christmas-carol-in-just.jpg",
+        "credit": "www.mentalfloss.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "fun-what-if-cats-could-talk-a-cartoonist-captures-th",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "cracked",
+      "tags": [
+        "cats",
+        "comics",
+        "humor",
+        "illustration"
+      ],
+      "title": "What If Cats Could Talk? A Cartoonist Captures Their Filterless Chaos",
+      "snippet": "Illustrator Raul Sauvé turns the silent, judging stare of household felines into brutally honest, laugh-out-loud comic strips.",
+      "body": [
+        "Anyone who has ever lived with a cat knows the exact feeling: behind those wide eyes and delicate paws lurks an unapologetic anarchist. Artist and illustrator Raul Sauvé took that dynamic and ran with it, creating a comic series called 'A**hole Cats' that gives voice to feline inner monologues.",
+        "Rather than portraying cats as sweet, fluffy companions, Sauvé's minimalist panels imagine them as brutally direct roommates who hold nothing back. Whether knocking objects off tables or demanding impossible things, the strips turn the utter absurdity of living under feline house arrest into sharp, relatable comedy."
+      ],
+      "more": [
+        "Sauvé's journey into drawing felines began during a sudden career pivot. He previously worked as a New York City tour guide, but when the COVID-19 pandemic shut everything down, his daily routine shifted entirely indoors. As he joked, his primary duties suddenly shrank to keeping out of the background of his wife's Zoom calls and entertaining an adopted kitten.",
+        "To stay creative, he began sketching cartoons, using his household pets as immediate muses. Managing two cats with contrasting temperaments felt like writing a sitcom—only, in his words, instead of punchy one-liners and studio laughter, the reality was territory scuffles and hairballs.",
+        "Much of the dialogue draws inspiration from his cat Babadook, whom Sauvé describes with immense affection as both a sweet companion and an irredeemable scoundrel. Sauvé admits that putting biting words into his characters' mouths is also a bit of personal wish-fulfillment: cats never filter their demands or disguise their annoyance, something human etiquette rarely permits.",
+        "The response from fellow pet owners has been overwhelmingly validating. Readers frequently reach out with stories that match his comics with frightening precision, from emergency vet trips to retrieve swallowed household clutter to pets that deliberately miss the litter box for over a decade. Ultimately, Sauvé sees the project not as an insult to felines, but as a sincere love letter to their chaos and the humans devoted to serving them."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/cats-hilariously-brutal-comics-raul-sauve/"
+      },
+      "wiki": "Cat",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/fun-what-if-cats-could-talk-a-cartoonist-captures-th.jpg",
+        "credit": "www.boredpanda.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "fun-why-drive-a-marathon-when-you-can-get-terrible-a",
+      "topic": "fun",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "list",
+      "tags": [
+        "bad-advice",
+        "humor",
+        "psychology",
+        "internet-culture"
+      ],
+      "title": "Why Drive a Marathon When You Can Get Terrible Advice on the Internet?",
+      "snippet": "From saving business costs by not paying workers to curing anxiety with a shrug, unhelpful life advice has become an art form.",
+      "body": [
+        "Struggling to afford rent? Just buy three properties and lease them. Overwhelmed by chronic stress? Simply decide not to worry anymore. The internet has never suffered a shortage of utterly useless solutions to complicated real-world problems.",
+        "Whether crafted as deliberate deadpan satire or delivered by self-appointed life coaches with unearned confidence, terrible tips offer a funny mirror to our frustrations. They reveal just how absurd easy answers sound when applied to the stubborn messiness of daily life."
+      ],
+      "more": [
+        "A roundup of comically bad suggestions features classics of the genre: saving company overhead by withholding employee paychecks, firing warning shots in your own yard to keep neighborhood rent low, or skipping marathon training by simply using a sedan. The humor works precisely because it takes genuine structural headaches and offers a solution that creates five immediate legal or financial disasters.",
+        "There is also real psychology at play behind our urge to hand out guidance. A 2018 research paper found that offering advice reliably boosts people's subjective sense of power by making them feel influential. People with a heightened appetite for dominance were particularly prone to jumping in with fixes, which helps explain the endless supply of unsolicited coaching online.",
+        "Author Michael Bungay Stanier tackled this phenomenon in his book 'The Advice Trap,' exploring how our instinct to solve problems often prevents us from actually listening. People frequently leap into advice-giving mode before the other person has finished explaining what is wrong, treating a complex dilemma like a puzzle to be cleared in ten seconds flat.",
+        "Meanwhile, formulating intentionally awful recommendations might actually be good mental exercise. A 2015 study indicated that producing and deciphering sarcasm enhances creative thinking, since the brain has to bridge the gap between literal meaning and intent. Laughing at horrific advice is not just an escape—it is an exercise in spotting the ridiculous."
+      ],
+      "source": {
+        "id": "bored-panda",
+        "name": "Bored Panda",
+        "url": "https://www.boredpanda.com/people-give-advice-nobody-needs/"
+      },
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/fun-why-drive-a-marathon-when-you-can-get-terrible-a.jpg",
+        "credit": "www.boredpanda.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "motion-a-fraying-red-ribbon-traces-eighty-years-of-huma",
+      "topic": "motion",
+      "sub": "inspiration",
+      "kind": "evergreen",
+      "published": "2026-12-14",
+      "style": "news",
+      "tags": [
+        "motion-design",
+        "3d",
+        "compositing",
+        "vfx"
+      ],
+      "title": "A Fraying Red Ribbon Traces Eighty Years of Humanitarian Law",
+      "snippet": "To mark eight decades of wartime rules, studio 1984 London wove a single 3D thread through archival footage and conflict zones.",
+      "body": [
+        "Eighty years after global rules were established to limit wartime suffering, the International Committee of the Red Cross asked creative studio 1984 London to make those principles tangible. The resulting film, Humanity in War, translates the concept into a single striking visual motif: one continuous red ribbon navigating decades of crisis.",
+        "Directed by Christopher Jarrett, who also handled the 3D and sound design, the project threads a digital ribbon from Second World War archival material right through to modern conflict zones. Words like 'War Within Limits' and 'Family United' run along its fabric, anchoring abstract legal ideas to human moments on screen."
+      ],
+      "more": [
+        "Technically, the piece relies on weaving a 3D simulated ribbon seamlessly into mixed-media footage. Jarrett composited the rendered ribbon directly into archival records from the ICRC and Reuters, as well as live-action sequences and VFX plates. The ribbon moves past civilians, the wounded, and frontline caretakers.",
+        "As the film progresses across eras, the ribbon begins to visibly fray and unravel. Jarrett noted that this deliberate deterioration reflects the extreme fragility of humanitarian principles and highlights the devastation caused when international law is abandoned or weakened under pressure.",
+        "The short film was produced specifically for 'Upholding Humanity in War,' a diplomatic conference held in Jordan on December 7, 2026. The gathering brought together world leaders and officials to reaffirm their legal commitments, using this stark visual metaphor to remind them that while the thread still holds, it is wearing perilously thin.",
+        "Creative and film direction, 3D, and sound design were handled directly by Christopher Jarrett, alongside ICRC creative lead and voiceover artist Nicola Eva Fell and communications advisor Christoph Hanger."
+      ],
+      "source": {
+        "id": "motionographer",
+        "name": "Motionographer",
+        "url": "https://motionographer.com/quickie/1984-london-humanity-in-war/"
+      },
+      "wiki": "International_Committee_of_the_Red_Cross",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/motion-a-fraying-red-ribbon-traces-eighty-years-of-huma.jpg",
+        "credit": "motionographer.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ai-the-friend-ai-pendant-pivots-to-errand-running-f",
+      "topic": "ai",
+      "sub": "innovation",
+      "kind": "news",
+      "published": "2026-12-22",
+      "style": "cracked",
+      "tags": [
+        "hardware",
+        "ai-hardware",
+        "agents",
+        "startups"
+      ],
+      "title": "The Friend AI Pendant Pivots to Errand-Running for $12,000 a Year",
+      "snippet": "After struggling to sell wearable friendship, the Friend pendant is now an autonomous errand runner with a jaw-dropping subscription fee.",
+      "body": [
+        "Remember Friend, the AI companion necklace meant to chat with you throughout the day? After struggling to capture mainstream interest—even after sticking a tiny speaker on it so it could talk aloud—founder Avi Schiffmann is taking the hardware in an unexpected direction: an errand-running agent with an eye-watering $999 monthly price tag.",
+        "Instead of just offering emotional support via text, the upgraded pendant can now autonomously browse the web and purchase items on your behalf. But having a necklace that buys your groceries will cost nearly $12,000 annually.",
+        "Schiffmann defends the pricing by claiming that inference costs for an active user hover between $500 and $900 per month, insisting that true, high-touch companionship is simply a luxury product until compute costs drop."
+      ],
+      "more": [
+        "To back up the astronomical price hike, Schiffmann leaned into techno-utopian economics on X, writing: 'You can afford friend when we have UHI next year,' referencing the popular speculative theory of an AI-induced post-scarcity economy where Universal High Income replaces mundane wages.",
+        "For those who don't want to strap a luxury computer to their chest, the web-only chatbot version of Friend offers 50 free messages a month before jumping to a $199 monthly subscription. Customers who swallow the full $999 hardware-plus-software bundle get free hardware replacements, free upgrades, and five interchangeable colored accessories.",
+        "The updated physical device itself sports a beefed-up 40-hour battery life, improved speaker recognition, and a revamped onboarding flow. Existing pendant owners are reportedly being granted three months of free service on the new app tier.",
+        "Whether any significant market exists at four figures a month remains an open question. Friend currently claims around 5,000 users, only a couple hundred of whom actually wear the physical device. Unless those early adopters are flush with frontier AI equity, pitching a five-figure necklace as an essential digital buddy might prove to be a lonely venture."
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch · AI",
+        "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
+      },
+      "wiki": "Virtual_assistant",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ai-the-friend-ai-pendant-pivots-to-errand-running-f.webp",
+        "credit": "techcrunch.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ai-sam-altman-calls-for-a-dedicated-federal-agency",
+      "topic": "ai",
+      "sub": "frontier",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "news",
+      "tags": [
+        "sam-altman",
+        "openai",
+        "ai-safety",
+        "frontier-models"
+      ],
+      "title": "Sam Altman Calls for a Dedicated Federal Agency to Cap AI Intelligence",
+      "snippet": "OpenAI's CEO is proposing a federal agency tasked with setting capability limits on models that outsmart humans.",
+      "body": [
+        "OpenAI CEO Sam Altman has publicly called on the U.S. government to establish a brand-new federal agency dedicated to overseeing artificial intelligence. The proposed department would be tasked with both protecting the public from catastrophic harms and ensuring widespread benefits from the technology.",
+        "Altman argued that frontier models have already crossed a threshold, becoming 'smarter than people in some important ways,' which he believes represents a qualitative shift demanding direct federal intervention.",
+        "Under his outline, the agency would not regulate every startup. Instead, it would focus exclusively on the most capable frontier labs developing systems capable of catastrophic damage, requiring them to comply with strict safety case thresholds."
+      ],
+      "more": [
+        "Altman's proposal places a strong emphasis on upper capability ceilings. In his public post on X, he suggested that the regulatory body would eventually need to enforce mandatory caps on how intelligent an AI can be relative to human capability to ensure humans remain in control of the future, though these limits could gradually rise over time.",
+        "The call aligns with a broader sentiment shared among some frontier lab heads. Figures like Anthropic CEO Dario Amodei and xAI's Elon Musk have previously voiced support for slowing the breakneck pace of model development. Amodei has argued in his writing on 'pacing the frontier' that managing this deceleration will require tight coordination between leading labs and national governments.",
+        "Altman made clear that OpenAI's internal safety measures would proceed regardless of federal action, but insisted that government coordination is necessary for systemic oversight.",
+        "The proposal will likely reignite sharp debates across the AI landscape. While safety advocates welcome structured constraints, skeptics and rival developers frequently question whether government-enforced capability gates will simply entrench early frontrunners and create an insurmountable regulatory moat."
+      ],
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch · AI",
+        "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+      },
+      "wiki": "Sam_Altman",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ai-sam-altman-calls-for-a-dedicated-federal-agency.jpg",
+        "credit": "techcrunch.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ai-open-source-ai-backers-unite-to-lobby-capitol-hi",
+      "topic": "ai",
+      "sub": "local-llm",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "news",
+      "tags": [
+        "open-source-ai",
+        "hugging-face",
+        "ai-regulation",
+        "tech-policy"
+      ],
+      "title": "Open-Source AI Backers Unite to Lobby Capitol Hill",
+      "snippet": "Fearing strict regulations that favor massive proprietary labs, open-source AI advocates are building an official coalition in Washington.",
+      "body": [
+        "A loose alliance of AI researchers, tech companies, and non-profits is coalescing in Washington to defend open-source artificial intelligence. With well-funded proprietary labs like OpenAI and Anthropic already commanding significant legislative attention, proponents of open models want to ensure lawmakers don’t accidentally outlaw or handicap public research.",
+        "The coalition features key industry players, including Hugging Face CEO Clément Delangue, Mozilla, the Open Intelligence Foundation, and the Finney Foundation. Their mission is to educate the incoming Congress on open weights and offer alternatives to heavy-handed restrictions.",
+        "A major target of their opposition is the bipartisan TRACE Act, which would force platforms such as GitHub and Hugging Face to verify the identities of users who upload or download specific AI models originating from adversarial nations like China, Iran, and North Korea."
+      ],
+      "more": [
+        "The push marks an evolution from informal discussions in private group chats and social media into direct political organizing. To establish a foothold, the Finney Foundation has spun up dedicated Slack channels to align various factions, while the DeFi Education Fund is inviting lawmakers and congressional aides to an upcoming cybersecurity summit in January.",
+        "The urgency has grown as open-source AI’s most influential corporate champion, Nvidia, finds itself bogged down by its own congressional scrutiny and antitrust investigations. At the same time, Hugging Face is navigating regulatory pushback over its planned acquisition by Nvidia. Delangue pointed out that each week spent caught in regulatory limbo penalizes open-source development while deep-pocketed competitors continue advancing.",
+        "Organizers are intentionally looking beyond software developers to recruit free-speech advocacy groups and non-tech allies. They argue that open weights protect software freedom, decentralization, and democratic access to critical infrastructure.",
+        "For seasoned tech observers, the dynamic mirrors previous regulatory showdowns over user-generated content. Smaller web platforms like Reddit once had to rally together against broad legislation that would have cemented Google and Meta’s dominance; open-source AI groups now face a similar risk of being regulated out of existence by frameworks tailor-made for frontier giants."
+      ],
+      "source": {
+        "id": "hacker-news",
+        "name": "Hacker News",
+        "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight"
+      },
+      "wiki": "Open-source_model",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ai-open-source-ai-backers-unite-to-lobby-capitol-hi.jpg",
+        "credit": "www.semafor.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "bike-bodge-or-brilliance-fitting-full-mudguards-to-a",
+      "topic": "bike",
+      "sub": "gear",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "video",
+      "tags": [
+        "bike-maintenance",
+        "gear-hacks",
+        "winter-riding",
+        "road-tech"
+      ],
+      "title": "Bodge or Brilliance: Fitting Full Mudguards to a Superbike",
+      "snippet": "Can you actually fit full-coverage metal fenders onto a purebred race machine with zero mounting eyelets? GCN tested the sacrilege on a Pinarello Dogma F.",
+      "body": [
+        "Dedicated winter bikes exist for a reason: thoroughbred race frames typically lack mudguard eyelets, offer vanishingly tight tire clearance, and generally repel practical wet-weather gear. Conor at GCN Tech set out to test whether that limitation could be bypassed entirely.",
+        "Armed with a set of Portland Design Works metal fenders, rolls of frame protection tape, and an unapologetic collection of zip ties, he attempted to bolt full-coverage fenders directly onto a Pinarello Dogma F. The result was a high-stakes mechanical experiment to see if the bodge could endure a real-world test ride without destroying carbon paint or rubbing tires."
+      ],
+      "more": [
+        "The project forced a clash between elite aerodynamic design and winter riding realities. Installing traditional clip-on alternatives is usually the compromise for race frames, but full metal fenders offer vastly superior spray protection for both the rider and the drivetrain. Achieving that on an aggressive frame required engineering workarounds around the fork crown and tight rear stays.",
+        "To avoid scarring the Pinarello's high-end finish, frame protection tape served as the buffer between raw zip ties and carbon surfaces. The tightest battle was managing tire clearance: on a frame built strictly around narrow race rubber, the tolerance between metal guard, tire tread, and frame tubes left virtually no margin for wheel flex or road debris.",
+        "The build highlights an ongoing debate in modern bike tech: while clip-ons exist, riders heading into relentless winter rains often crave the rigidity and quietness of fixed full fenders. Whether riders should subject a premium superbike to grit, salt, and bodged hardware remains an open mechanical dilemma, but Conor proved that sufficient patience—and enough zip ties—can technically bridge the gap."
+      ],
+      "source": {
+        "id": "gcn",
+        "name": "GCN (YouTube)",
+        "url": "https://www.youtube.com/watch?v=BZKoSmt5Tnw"
+      },
+      "video": {
+        "provider": "youtube",
+        "id": "BZKoSmt5Tnw",
+        "title": "Can You Fit Fenders To A Superbike?"
+      },
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/bike-bodge-or-brilliance-fitting-full-mudguards-to-a.jpg",
+        "credit": "YouTube"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "news-deadly-clash-near-lake-chad-leaves-dozens-of-cha",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "news",
+      "tags": [
+        "chad",
+        "lake-chad",
+        "boko-haram",
+        "security"
+      ],
+      "title": "Deadly clash near Lake Chad leaves dozens of Chadian soldiers dead",
+      "snippet": "A five-hour battle near the Niger border has claimed the lives of 56 soldiers, highlighting persistent instability around the Lake Chad basin.",
+      "body": [
+        "A five-hour engagement between the Chadian army and Boko Haram militants near the Niger border has left 56 soldiers dead and 145 wounded. Chad's military reported that more than 200 militants, including four commanders, were killed in the fighting.",
+        "The confrontation highlights the fragile security landscape around the Lake Chad basin, a vital regional water source bordered by Chad, Cameroon, Nigeria, and Niger. Regional defense coalitions have struggled to maintain stability, particularly following Niger's withdrawal from the joint task force earlier this year.",
+        "Chad faces the dual challenge of reforming its domestic defensive lines and re-evaluating external alliances, having recently restarted joint military exercises with France after revising their defense agreements."
+      ],
+      "more": [
+        "The attack occurred on Thursday near the frontier with Niger, according to an announcement broadcast on state television by Chadian military spokesman Gen Chanane Issakha Acheikha. Among the 145 injured Chadian personnel was the local area commander, with three soldiers reported in critical condition.",
+        "For over a decade, the marshes and islands of Lake Chad have served as hideouts for insurgent factions, primarily Boko Haram and the Islamic State West Africa Province (Iswap). The groups launch frequent ambushes on isolated military posts and cross-border raids into neighbouring states.",
+        "Regional responses have suffered significant setbacks. The Multinational Joint Task Force (MNJTF)—originally established in 2015 between Chad, Nigeria, Cameroon, and Niger—lost Niger's participation in March 2025 when Niamey's military government opted to redirect resources toward domestic oil security.",
+        "African Union Commission chair Mahmoud Ali Youssouf issued a statement urging renewed regional cooperation and broader international backing. French President Emmanuel Macron also condemned the assault, coming just weeks after French troops resumed joint training exercises in Chad following a renegotiation of their bilateral defense terms."
+      ],
+      "source": {
+        "id": "bbc-world",
+        "name": "BBC News · World",
+        "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss"
+      },
+      "wiki": "Boko_Haram",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/news-deadly-clash-near-lake-chad-leaves-dozens-of-cha.jpg",
+        "credit": "www.bbc.co.uk"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "news-strikes-resume-in-ukraine-minutes-after-christma",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "news",
+      "tags": [
+        "ukraine-war",
+        "geopolitics",
+        "europe",
+        "kyiv"
+      ],
+      "title": "Strikes resume in Ukraine minutes after Christmas truce expires",
+      "snippet": "A temporary two-day ceasefire ended late Friday night, followed almost immediately by Russian missile strikes on Kyiv's municipal water infrastructure.",
+      "body": [
+        "A 48-hour Christmas truce between Russia and Ukraine officially expired late Friday night, and strikes resumed almost immediately. Ballistic missiles struck Kyiv shortly after midnight, killing at least one person, injuring 14, and knocking out water access across the city's east bank and sections of the west bank.",
+        "The short-lived pause, brokered with US backing, saw both sides report thousands of minor violations before running its course. Moscow declined to extend the pause across the full holiday week, leaving Kyiv and regional centres like Zaporizhzhia, Vinnytsia, and Odessa vulnerable to renewed bombardments.",
+        "While fighting has resumed, two additional 48-hour pauses remain scheduled: one over New Year's Day and a second between 5 and 7 January for Orthodox Christmas. Repair crews in Kyiv are working to restore municipal water services to affected districts."
+      ],
+      "more": [
+        "The resumption of strikes followed a tense 48 hours where both armies remained locked in position. Russia's defence ministry claimed Ukraine had breached the temporary terms 3,210 times within 24 hours, while the Ukrainian military logged 7,383 Russian violations over the two days, including fatal drone attacks in Zaporizhzhia and Sloviansk.",
+        "In the capital, Kyiv Mayor Vitali Klitschko confirmed that hits on an infrastructure site cut the water supply to the Dnipro River's entire eastern side, an area housing nearly 40% of the city's three million residents. A high-rise residential structure and an educational institution in the Dniprovsky district also sustained damage from falling debris and nearby blasts.",
+        "Tensions extended into neighbouring airspace during the final hours of the pause. Finland's defence ministry reported detecting a Russian military aircraft over the Gulf of Finland, closely following a 23 December incident where an unmanned Russian missile was intercepted over Finnish territory.",
+        "Chairman of Finland's defence committee Heikki Autto downplayed any imminent military threat to the Nordic nation but noted that the ongoing invasion continues to trigger dangerous border incidents across Northern and Eastern Europe. Attention now turns to whether the upcoming New Year and Orthodox Christmas truces will hold any better than the first."
+      ],
+      "source": {
+        "id": "bbc-world",
+        "name": "BBC News · World",
+        "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
+      },
+      "wiki": "Russian_invasion_of_Ukraine",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/news-strikes-resume-in-ukraine-minutes-after-christma.jpg",
+        "credit": "www.bbc.co.uk"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "news-pope-leo-xiv-targets-ai-and-conflicts-in-christm",
+      "topic": "news",
+      "sub": "world",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "news",
+      "tags": [
+        "vatican",
+        "artificial-intelligence",
+        "geopolitics",
+        "human-rights"
+      ],
+      "title": "Pope Leo XIV targets AI and conflicts in Christmas address",
+      "snippet": "Delivering the Urbi et Orbi blessing, Pope Leo XIV urged world leaders to awaken their consciences regarding ongoing wars and the unchecked advance of AI.",
+      "body": [
+        "Delivering his annual Christmas 'Urbi et Orbi' address to 25,000 people in St. Peter's Square, Pope Leo XIV focused his message on civilian suffering in global conflicts, including Gaza, Ukraine, and Sudan. The address departed from standard diplomatic greetings to challenge systemic issues of human dignity.",
+        "Beyond active war zones, the pontiff warned against societies driven by profit over communal well-being and singled out artificial intelligence as a primary challenge facing contemporary society. He reiterated warnings from his May encyclical, urging developers and governments to impose strict guardrails.",
+        "The Vatican will continue pressing international bodies on technological and humanitarian fronts, emphasizing that economic and technical progress cannot come at the expense of human life."
+      ],
+      "more": [
+        "Speaking from the central balcony of St. Peter's Basilica, Pope Leo XIV decried the conditions faced by displaced populations, highlighting inadequate humanitarian relief in Gaza, relentless war in Sudan, and civilian tolls in Ukraine. His address invoked darkness as a metaphor for international law violations and the neglect of vulnerable populations.",
+        "Inside the basilica, during his homily beneath the bronze baldachin, Leo directed his remarks toward modern economic structures. He criticized an ethos that 'exalts efficiency and individual success' while ignoring widespread poverty and marginalization.",
+        "A central focus of his papacy has been the rise of automated technologies. In May, Leo published his first encyclical, 'Magnifica Humanitas' ('Magnificent Humanity'), directly addressing the rapid adoption of AI. The text urged developers to prioritize the common good over commercial revenue and called for comprehensive global regulation.",
+        "Leo also maintained the tradition of offering Christmas blessings in ten languages, closing his address with appeals for internal peace and reconciliation across divided regions."
+      ],
+      "source": {
+        "id": "npr-world",
+        "name": "NPR · World",
+        "url": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
+      },
+      "wiki": "Urbi_et_Orbi",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/news-pope-leo-xiv-targets-ai-and-conflicts-in-christm.jpg",
+        "credit": "www.npr.org"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "tech-inside-volkswagen-s-multi-billion-dollar-crisis",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "news",
+      "tags": [
+        "volkswagen",
+        "evs",
+        "automotive-tech",
+        "china"
+      ],
+      "title": "Inside Volkswagen's multi-billion-dollar crisis in China",
+      "snippet": "Volkswagen is facing an existential crisis brought on by a massive third-quarter loss and a rapid loss of market share to local electric vehicle makers in China.",
+      "body": [
+        "German automotive titan Volkswagen posted a €5.8 billion ($6.5 billion) loss in the third quarter of 2026, triggering severe restructuring plans that threaten up to 50,000 jobs. Unlike the 2015 Dieselgate scandal, which hurt the company’s finances but left its core engine intact, experts warn this crisis directly threatens VW’s long-term market relevance.",
+        "The primary driver of the crash is China, formerly VW's most profitable region. Sales in China are down 30 percent so far this year as buyers turn to domestic EV brands like BYD. Software delays from VW’s internal Cariad division left older-looking electric models sitting on lots while local competitors updated their tech lineups every few months."
+      ],
+      "more": [
+        "For decades, foreign auto brands dominated China by supplying superior mechanical technology and leveraging prestige. However, the rapidly growing Chinese domestic market has pivoted sharply toward software-defined vehicles, electric powertrains, and fast development cycles. Domestic automakers now hold the upper hand, turning legacy Western branding into what some analysts call a liability.",
+        "In response, Volkswagen announced its 'Future Plan 2030' initiative, aiming to slash its total vehicle portfolio in half and cut options complexity by 75 percent. Execution will be fraught, given resistance from German labor unions and the regional government of Lower Saxony, which holds significant voting rights and equity in the company.",
+        "To fix its software woes, VW is adopting a regional strategy. In Western markets, it is relying on a $5.8 billion partnership with Rivian to supply modern vehicle software architectures, which will underpin upcoming Scout Motors off-roaders and budget EVs. In China, however, VW has inverted its historical role by partnering with local firms like XPeng and Horizon Robotics to supply the modern zonal software architectures and automated driver assistance systems it needs to remain competitive."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning"
+      },
+      "wiki": "Volkswagen_Group",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/tech-inside-volkswagen-s-multi-billion-dollar-crisis.jpg",
+        "credit": "www.theverge.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "tech-unredacted-court-filings-reveal-meta-internal-de",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-24",
+      "style": "news",
+      "tags": [
+        "meta",
+        "ai-training",
+        "copyright",
+        "llama"
+      ],
+      "title": "Unredacted court filings reveal Meta internal debate over AI web traffic",
+      "snippet": "Internal messages exposed in a copyright lawsuit show Meta staff acknowledging that AI summaries divert web traffic away from the publishers whose content trained the models.",
+      "body": [
+        "An unredacted court filing from a copyright infringement lawsuit filed by Entrepreneur magazine against Meta details internal discussions among Meta staff regarding how large language models affect web publishers. Quotes within the document show employees openly recognizing that generating direct answers reduces traffic to original source links.",
+        "The lawsuit alleges that Meta ingested 715,000 web pages from Entrepreneur's properties to train its Llama 4 model. Internal testing cited in the filing revealed that Meta AI responses included external citations just 0.24% of the time, directly competing with the publishers providing the raw training material."
+      ],
+      "more": [
+        "The unredacted statements provide an unvarnished look at how platform engineering teams view the trade-offs of generative AI. One employee quoted in the documents noted that the company was benefit-sharing unevenly, writing that Meta was 'benefitting from their content without sharing the benefits.' Another employee summarized the structural tension plainly, stating: 'Value to users is in opposition to value to publishers.'",
+        "Entrepreneur claims the impact of this training strategy is measurable on its revenue streams. According to data in the filing, sales of specific published books whose text directly tracked Llama's generated answers dropped by 60 percent following the release of Llama 3, compared to titles with less overlap.",
+        "The suit also addresses the technical logistics of Meta's data gathering practices. Filings state that while acquiring a 236TB dataset of pirated book libraries via BitTorrent protocol, Meta left upload seeding enabled, resulting in the company automatically distributing roughly 83TB of copyrighted material back to peer-to-peer networks during the download process."
+      ],
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge",
+        "url": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes"
+      },
+      "wiki": "Llama_(language_model)",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/tech-unredacted-court-filings-reveal-meta-internal-de.jpg",
+        "credit": "www.theverge.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "tech-tuning-the-hardware-features-on-the-oled-touchsc",
+      "topic": "tech",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "explainer",
+      "tags": [
+        "macbook-pro",
+        "apple",
+        "macos",
+        "hardware"
+      ],
+      "title": "Tuning the hardware features on the OLED touchscreen MacBook Pro",
+      "snippet": "Apple’s latest flagship laptop introduces an OLED panel, touch support, and the Dynamic Island, opening up a new set of system adjustments.",
+      "body": [
+        "Apple’s redesign of the MacBook Pro incorporates several hardware features previously confined to iPhones or separate device categories: an OLED display, a multi-touch screen, and the top-of-screen Dynamic Island.",
+        "The shift brings new macOS interface controls, display calibration options, and touch gesture configurations, alongside fresh community tweaks for custom hardware features like the illuminated lid logo."
+      ],
+      "more": [
+        "The addition of an OLED screen brings enhanced contrast and color presets tailored to specific workflows, accessible in System Settings under Displays. Users can adjust panel parameters for photo editing, digital cinema, or web design. Furthermore, the updated display panel features variable refresh rates driven by ProMotion technology, scaling down to 10 Hz during static tasks to minimize power draw.",
+        "Touch support introduces dedicated system preferences under System Settings > Touch Display. Here, users can adjust or disable specific multi-touch shortcuts—such as edge-swiping to invoke the Dock or Notification Center—or turn off touch input entirely. The Dynamic Island interface element can also be expanded via down-swipes on the physical glass or customized through menu bar settings to filter which applications send Live Activity alerts.",
+        "For power users looking to tweak smaller details, third-party utilities like Backglow are filling gaps left by native settings. While macOS allows users to toggle the returning back-illuminated Apple lid logo via Terminal commands, community software enables reactive lighting profiles based on battery levels, system audio, or coding assistant activity."
+      ],
+      "source": {
+        "id": "wired",
+        "name": "WIRED",
+        "url": "https://www.wired.com/story/4-tips-to-get-the-most-out-of-your-new-oled-touchscreen-macbook-pro/"
+      },
+      "wiki": "MacBook_Pro",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/tech-tuning-the-hardware-features-on-the-oled-touchsc.jpg",
+        "credit": "www.wired.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "science-a-secret-bird-species-was-trapped-in-china-s-kar",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "explainer",
+      "tags": [
+        "ornithology",
+        "evolution",
+        "genomics",
+        "biodiversity"
+      ],
+      "title": "A Secret Bird Species Was Trapped in China’s Karst Hills for Eight Million Years",
+      "snippet": "Long dismissed as just another regional variation, a tiny ground-dwelling bird in northern Guangxi turned out to be an ancient lineage separated since the Miocene.",
+      "body": [
+        "In the dense evergreen broadleaf forests of southwestern China's limestone hills, a modest, ground-feeding insectivore has been living in near-total isolation. Previously cataloged as merely a subspecies of the streaked wren-babbler (Gypsophila brevicaudata), new genomic research published in Avian Research shows it is actually a distinct species entirely: the Huanjiang wren-babbler (Gypsophila huanjiangensis).",
+        "The first specimen was collected in 1994, but lack of material left it largely ignored in global bird checklists. Now, whole-genome sequencing reveals this population diverged from its relatives roughly 8.16 million years ago during the Late Miocene. That makes it an exceptionally old lineage, preserved in an ancient karst cradle cut off by rugged river valleys and unsuitable lowlands."
+      ],
+      "more": [
+        "Physically, the differences are subtle to an untrained eye but definitive under close inspection. While standard streaked wren-babblers display conspicuous white spots on their wing coverts and dark lower beaks, the Huanjiang wren-babbler completely lacks those wing spots, possesses a pale yellow lower mandible, and features a distinctly darker gray chin.",
+        "The primary reason this bird remained genetically marooned for millions of years lies in its lifestyle and habitat. As a sedentary bird that spends its life foraging near the forest floor, it has poor dispersal capabilities. Deep river canyons and lowland terrain between karst outcrops formed impassable barriers, preventing it from ever mixing with southern populations that continued to exchange genes.",
+        "However, that extreme isolation comes with significant biological risks. The genomic analysis showed low overall genetic diversity, signs of elevated inbreeding, and a buildup of potentially harmful mutations. Because it survives only in specialized pockets of northern Guangxi's limestone formations, any disruption to its habitat poses an immediate threat.",
+        "The researchers are urging for the Huanjiang wren-babbler to be formally classified as Vulnerable under IUCN criteria. Lumping unique lineages into broader umbrella species often obscures local extinction crises; giving this eight-million-year-old survivor its own name offers conservationists a much stronger legal handle to protect its karst forest refuge."
+      ],
+      "source": {
+        "id": "sci-news",
+        "name": "Sci.News",
+        "url": "https://www.sci.news/biology/gypsophila-huanjiangensis-15288.html"
+      },
+      "wiki": "Wren-babbler",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/science-a-secret-bird-species-was-trapped-in-china-s-kar.jpg",
+        "credit": "www.sci.news"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "science-nasa-rolls-out-the-artemis-iii-sls-short-stack-t",
+      "topic": "science",
+      "kind": "news",
+      "published": "2026-12-22",
+      "style": "news",
+      "tags": [
+        "spaceflight",
+        "nasa",
+        "artemis",
+        "rocketry"
+      ],
+      "title": "NASA Rolls Out the Artemis III SLS Short Stack to Tame Its Hydrogen Leaks",
+      "snippet": "The 212-foot core stage and boosters are heading to Launch Pad 39B for a crucial cryogenic tanking test before flying astronauts to orbit.",
+      "body": [
+        "NASA is moving forward on the path toward the Artemis III mission, preparing to roll the Space Launch System (SLS) \"short stack\" out to Launch Pad 39B at Kennedy Space Center. The configuration—consisting of the massive 212-foot core stage and twin solid rocket boosters without the upper stage—will crawl 4 miles across the spaceport on a 12-hour journey.",
+        "Once situated at the launch pad, engineers will pump roughly 733,000 gallons of cryogenic propellants into the rocket's tanks. The objective is to validate newly redesigned quick disconnect hardware, tackling the notorious liquid hydrogen leaks that plagued the countdowns of previous Artemis flights."
+      ],
+      "more": [
+        "Transporting the massive hardware from the Vehicle Assembly Building to Launch Pad 39B is done at a steady pace of about 1 mph aboard NASA's crawler-transporter. This marks the second time this year an SLS rocket has rolled to the pad, following the Artemis II mission.",
+        "The tanking test will run the launch team through a complete terminal countdown sequence down to T-30 seconds. That is the exact moment ground systems hand control over to the rocket's automated sequencer. Teams will then scrub, reset the clock to T-10 minutes, and perform pressurization checks on the cryogenic lines to ensure no contaminants compromise the quick disconnect interfaces.",
+        "These connections have been a persistent headache for ground crews throughout the SLS program. Hydrogen is notoriously difficult to handle due to its minuscule atomic size, making tiny seal imperfections prone to stubborn leaks at cryogenic temperatures.",
+        "Artemis III is slated to carry NASA astronauts Randy Bresnik, Frank Rubio, Andre Douglas, and ESA astronaut Luca Parmitano aboard Orion. During the mission, the crew will demonstrate rendezvous and docking operations in low Earth orbit with commercial human landing system prototypes, setting the stage for planned lunar surface returns starting with Artemis IV."
+      ],
+      "source": {
+        "id": "nasa",
+        "name": "NASA News",
+        "url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/"
+      },
+      "wiki": "Space_Launch_System",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/science-nasa-rolls-out-the-artemis-iii-sls-short-stack-t.jpg",
+        "credit": "www.nasa.gov"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "design-the-low-tech-secret-behind-kevin-s-splitting-gro",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "explainer",
+      "tags": [
+        "practical-effects",
+        "filmmaking",
+        "prop-design",
+        "cinema"
+      ],
+      "title": "The Low-Tech Secret Behind Kevin's Splitting Grocery Bags in Home Alone",
+      "snippet": "For years fans debated how Macaulay Culkin's paper bags split open simultaneously. A veteran prop master reveals the simple, string-based trick.",
+      "body": [
+        "In Home Alone, there is a famous moment where young Kevin walks back from the store and both of his heavy grocery bags tear open at the exact same split-second. The synchronized failure looks effortless, prompting long-running fan theories involving hidden magnets in the pavement pulling metal weights through the paper.",
+        "The reality was far simpler and purely mechanical. On the film's 25th anniversary DVD commentary, Macaulay Culkin recalled that he controlled the gag directly by letting go of hidden strings so the bottoms dropped out right on cue.",
+        "Now, professional TV and film prop master Scott Reeder has demonstrated how to replicate the effect cleanly. By pre-slicing the paper bottoms, tacking them closed with a glue stick, and tethering fishing line to a light, broad base, the whole rig collapses instantly without ruining the scene or creating a sticky mess on set."
+      ],
+      "more": [
+        "Reeder’s recreation breaks down the delicate balance required for repeatable practical effects on a movie set. To make the gag work without tearing unpredictably, the bottom perimeter of each brown paper bag is cut open beforehand and lightly adhered shut using a standard glue stick. This holds the structure intact under light pressure, but offers almost zero resistance once an internal anchor is yanked or dropped.",
+        "Inside the bags, fishing lines are tethered to the largest, flattest item sitting right at the base—in this test, a multipack of toilet paper. Placing the tension point on the widest base item ensures that all the groceries stacked above it fall cleanly at once, rather than wedging against the sides or tumbling out in an awkward cascade.",
+        "Prop rigging also requires planning for retakes. To avoid soaking the set or drenching the actor in real dairy during multiple camera setups, the milk cartons are emptied out to shave off weight and prevent spills. The lightweight, dry items can be quickly picked up, the flap re-glued, and the line reset within minutes.",
+        "Culkin’s own recollection during the anniversary commentary confirms the physical simplicity of director Chris Columbus's approach: 'At the right time, I just let go of the strings and the whole bottom would fall out.' It is a textbook reminder of early-90s cinema ingenuity, solving a comic timing problem with physical rigging instead of expensive post-production trickery."
+      ],
+      "source": {
+        "id": "creative-bloq",
+        "name": "Creative Bloq",
+        "url": "https://www.creativebloq.com/news/prop-designer-reveals-how-home-alone-could-have-achieved-one-of-its-most-iconic-scenes"
+      },
+      "wiki": "Home_Alone",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/design-the-low-tech-secret-behind-kevin-s-splitting-gro.jpg",
+        "credit": "www.creativebloq.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "design-why-fans-are-divided-over-the-desaturated-look-o",
+      "topic": "design",
+      "kind": "news",
+      "published": "2026-12-23",
+      "style": "news",
+      "tags": [
+        "colour-grading",
+        "cinematography",
+        "zelda",
+        "visual-design"
+      ],
+      "title": "Why Fans Are Divided Over the Desaturated Look of the Live-Action Zelda",
+      "snippet": "Sony and Columbia Pictures unveiled the first trailer for The Legend of Zelda, but its muted, cold palette is stirring up an aesthetic debate.",
+      "body": [
+        "Sony and Columbia Pictures have released the debut teaser for the live-action adaptation of The Legend of Zelda, and the visual direction has immediately split the fanbase. While the teaser showcases iconic landmarks like Hyrule Castle, Kokiri Forest, and a blood moon, viewers have zeroed in on its moody, desaturated grading.",
+        "Instead of the vibrant greens and warm golden hues that defined titles like Breath of the Wild and the classic games, the live-action footage leans into cooler, desaturated tones. Critics argue this leaves Hyrule Field looking pale and yellowish rather than lush and fantastical.",
+        "The debate mirrors recent disputes over colour grading across big fantasy franchises. While some praise the faithfulness of the creature and costume designs, others feel the cinematic trend toward grounded, washed-out realism strips Nintendo's universe of its signature charm."
+      ],
+      "more": [
+        "The trailer, which features no spoken dialogue, confirms an ensemble cast including Benjamin Evan Ainsworth as Link, Bo Bragason as Princess Zelda, Uli Latukefu as Ganondorf, Dichen Lachman as Impa, and the late Sam Neill as King Rhoam. Visually, the film appears to weave together several eras of the franchise, mixing Deku Trees and Koroks with musical motifs like Link playing the ocarina.",
+        "However, the overarching aesthetic choices have quickly sparked online backlash. Commenters across social media have pointed out that the grading feels closer to modern prestige gritty fantasy than the vivid fantasy landscape that players have inhabited for four decades. 'The colors are far too muted. You could intercut this with Rings of Power and nobody would be able to tell this is Zelda,' remarked one critic on X.",
+        "Aesthetic tension between live-action adaptations and stylised source material is an ongoing creative challenge. When translation teams push for realism, they often default to reduced contrast and cooler shadow tints to blend digital assets with live camera plates. For Zelda fans who expected the saturated blues of the Zora domain and verdant fields, the resulting palette feels unexpectedly cold.",
+        "With the film scheduled for release on April 30, it remains to be seen whether final post-production passes will dial in more warmth or if this desaturated, atmospheric look represents the director's locked vision for Hyrule."
+      ],
+      "source": {
+        "id": "creative-bloq",
+        "name": "Creative Bloq",
+        "url": "https://www.creativebloq.com/news/cold-and-muted-zelda-trailer-leaves-fans-divided"
+      },
+      "wiki": "The_Legend_of_Zelda",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/design-why-fans-are-divided-over-the-desaturated-look-o.jpg",
+        "credit": "www.creativebloq.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pt-arcadia-atinge-marco-de-50-lojas-em-portugal-com",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "news",
+      "tags": [
+        "arcadia",
+        "caldas-da-rainha",
+        "negocios"
+      ],
+      "title": "Arcádia atinge marco de 50 lojas em Portugal com abertura nas Caldas da Rainha",
+      "snippet": "A emblemática marca de chocolates portuense continua a expansão pelo país e inaugura um novo espaço na região Oeste com uma imagem renovada.",
+      "body": [
+        "A histórica marca de chocolates Arcádia abriu um novo espaço na Rua da Liberdade, nas Caldas da Rainha. Esta abertura assinala um marco importante na trajetória da empresa, tornando-se na sua 50.ª loja em Portugal.",
+        "O novo espaço adota a recente identidade visual da marca, combinando o habitual tom azul com cores inspiradas no cacau e elementos artísticos desenvolvidos por criadores convidados."
+      ],
+      "more": [
+        "Com 93 anos de história no fabrico de chocolates tradicionais, a Arcádia continua a apostar na modernização dos seus espaços e no alargamento da rede de retalho sem abdicar das receitas originais.",
+        "Francisco Bastos, administrador da empresa, destaca que este investimento visa aproximar a marca de novas públicos e regiões, mantendo o foco na qualidade artesanal do produto.",
+        "A inauguração coincide com o lançamento de novos produtos na gama da marca, que incluem bombons recheados de caramelo salgado e pistácio, além de parcerias internacionais como a linha de panettones confecionados em conjunto com a Pasticceria Filippi."
+      ],
+      "source": {
+        "id": "nit",
+        "name": "NiT",
+        "url": "https://www.nit.pt/comida/restaurantes/arcadia-chega-as-caldas-da-rainha-com-uma-nova-loja-ja-sao-50-em-portugal"
+      },
+      "wiki": "Chocolate",
+      "lang": "pt",
+      "image": {
+        "src": "editions/2026-12-26/pt-arcadia-atinge-marco-de-50-lojas-em-portugal-com.jpg",
+        "credit": "www.nit.pt"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "pt-o-chef-lucas-azevedo-traz-a-gastronomia-do-enso",
+      "topic": "pt",
+      "sub": "news",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "news",
+      "tags": [
+        "gastronomia",
+        "lisboa",
+        "restaurantes"
+      ],
+      "title": "O chef Lucas Azevedo traz a gastronomia do Enso para Lisboa",
+      "snippet": "Depois de conquistar dois toques no prestigiado guia Gault & Millau em Marrocos, o chef traz a sua visão da cozinha japonesa para a capital portuguesa.",
+      "body": [
+        "O chef Lucas Azevedo inaugurou em Lisboa a primeira unidade nacional do restaurante japonês Enso. O projeto estreou-se originalmente em Casablanca, Marrocos, onde valeu ao chef a distinção de \"dois toques\" (numa escala de cinco) no conceituado Guia Gault & Millau.",
+        "Com um percurso marcado pela passagem pelo emblemático restaurante Bonsai em Lisboa e por uma temporada de estudos no Japão, a proposta de Azevedo foca-se na essência do produto, na técnica refinada e na simplicidade, dispensando artifícios ou pirotecnias."
+      ],
+      "more": [
+        "A chegada do Enso a Lisboa representa mais uma etapa na consolidação da carreira de Lucas Azevedo no panorama gastronómico internacional. Há 25 anos a viver em Portugal, o chef carioca já tinha conquistado Um Sol no Guia Repsol com o restaurante Ryoshi, aberto em Lisboa em 2024, além de ter expandido a marca Enso para Rabat.",
+        "O conceito do novo espaço privilegia a leveza do quotidiano e o respeito pelas matérias-primas. Segundo o chef, a única fumaça presente na cozinha vem do carvão, sem qualquer intenção de camuflar os sabores genuínos dos ingredientes.",
+        "Para fundar a sua abordagem, Azevedo procurou aprofundar os estudos diretamente no Japão antes de assumir papéis de destaque na restauração japonesa em Lisboa. O seu trabalho no Bonsai, um espaço historicamente ligado à embaixada japonesa, ajudou a educar o paladar do público ocidental para a cozinha tradicional centrada na frescura e na precisão.",
+        "Integrado no Grupo Champ, um conglomerado luso-francês, o chef continua a desenvolver projetos autorais que combinam a tradição nipónica com as suas vivências pessoais."
+      ],
+      "source": {
+        "id": "dn",
+        "name": "Diário de Notícias",
+        "url": "https://dnbrasil.dn.pt/portugal-de-oportunidades/aps-prmio-no-marrocos-chef-brasileiro-lucas-azevedo-traz-restaurante-japons-enso-a-lisboa"
+      },
+      "wiki": "Japanese_cuisine",
+      "lang": "pt",
+      "image": {
+        "src": "editions/2026-12-26/pt-o-chef-lucas-azevedo-traz-a-gastronomia-do-enso.png",
+        "credit": "dnbrasil.dn.pt"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "books-when-an-ai-pioneer-gets-trapped-on-the-competiti",
+      "topic": "books",
+      "sub": "science",
+      "kind": "evergreen",
+      "published": "2026-12-23",
+      "style": "book",
+      "tags": [
+        "artificial-intelligence",
+        "demis-hassabis",
+        "deepmind",
+        "tech-biography"
+      ],
+      "title": "When an AI pioneer gets trapped on the competitive treadmill",
+      "snippet": "Demis Hassabis's path from chess prodigy to Nobel laureate shows how personal agency vanishes once an unstoppable tech race takes hold.",
+      "body": [
+        "Sebastian Mallaby tracks the life of DeepMind founder Demis Hassabis, covering his journey as a chess prodigy, game designer, neuroscientist, and architect of AlphaFold, which earned him a Nobel Prize in Chemistry.",
+        "Yet the book evolves from a traditional cradle-to-present biography into an examination of economic competition. While early choices belonged to Hassabis, the release of ChatGPT forced tech giants onto a frantic treadmill of computing power, data, and algorithms where coordination became impossible."
+      ],
+      "source": {
+        "id": "five-books",
+        "name": "Five Books",
+        "url": "https://fivebooks.com/best-books/the-best-economics-books-of-2026-jason-furman/"
+      },
+      "wiki": "Demis_Hassabis",
+      "lang": "en",
+      "book": {
+        "title": "The Infinity Machine",
+        "author": "Sebastian Mallaby",
+        "lessons": [
+          {
+            "title": "Competition can erase agency",
+            "text": "Early founders steer their vision with distinctive judgment. Once massive rivals join the fray, external market pressure dictates the technological roadmap instead of individual choice."
+          },
+          {
+            "title": "The AI treadmill defies normal logic",
+            "text": "Market competition usually lowers prices and fuels steady progress while blocking collusion. In frontier AI, however, runaway competition makes necessary global coordination nearly impossible."
+          },
+          {
+            "title": "Institutions overtake great founders",
+            "text": "Frontier research starts with extraordinary polymaths, but maintaining the frontier quickly shifts power away from lone innovators and into massive organizational engines."
+          }
+        ],
+        "takeaway": "Audit your primary creative projects to distinguish decisions driven by genuine curiosity from tasks dictated purely by peer pressure.",
+        "forWho": "Anyone curious about the human minds behind frontier AI and how high-stakes tech races strip founders of control."
+      },
+      "image": {
+        "src": "editions/2026-12-26/books-when-an-ai-pioneer-gets-trapped-on-the-competiti.jpg",
+        "credit": "fivebooks.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "books-redefining-aging-by-building-intentional-shared",
+      "topic": "books",
+      "sub": "life",
+      "kind": "evergreen",
+      "published": "2026-12-20",
+      "style": "book",
+      "tags": [
+        "aging",
+        "co-housing",
+        "community",
+        "relationships"
+      ],
+      "title": "Redefining aging by building intentional shared community",
+      "snippet": "The residents of a pioneering co-housing community share how collective living and shared responsibility beat modern isolation in later life.",
+      "body": [
+        "Written by the female residents of New Ground, a senior co-housing community in North London founded by Shirley Meredeen, this book reimagines how we enter the later stages of life.",
+        "Instead of resigning themselves to solitary households or sterile care facilities, the authors show how building cooperative living structures helps people combat ageist stereotypes, resolve interpersonal friction, and sustain purposeful independence."
+      ],
+      "source": {
+        "id": "five-books",
+        "name": "Five Books",
+        "url": "https://fivebooks.com/best-books/the-best-audiobooks-of-2026-the-british-audio-awards/"
+      },
+      "wiki": "Cohousing",
+      "lang": "en",
+      "book": {
+        "title": "Our Later Years: Shared Wisdom on Ageing Powerfully Together",
+        "author": "The Women of New Ground",
+        "lessons": [
+          {
+            "title": "Isolation is a modern flaw, not an inevitability",
+            "text": "Living apart from a supportive circle damages well-being in old age. Intentional co-housing establishes a collective safety net where members stay engaged every single day."
+          },
+          {
+            "title": "Navigating conflict keeps communities alive",
+            "text": "Shared living is not an effortless utopia. A resilient communal model requires practical skills and frank communication to resolve domestic friction without alienating neighbors."
+          },
+          {
+            "title": "Purpose grows through shared living",
+            "text": "The third age offers profound joy when paired with agency. Redefining aging means actively designing an environment that champions mutual aid over passive care."
+          }
+        ],
+        "takeaway": "Set up a shared weekly meal, tool pool, or routine check-in with your immediate neighbors to build everyday community ties.",
+        "forWho": "Anyone thinking about sustainable aging, alternative housing models, and living in tight-knit community."
+      },
+      "image": {
+        "src": "editions/2026-12-26/books-redefining-aging-by-building-intentional-shared.jpg",
+        "credit": "fivebooks.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ideas-infinite-space-does-not-guarantee-an-infinite-nu",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-25",
+      "style": "idea",
+      "tags": [
+        "physics",
+        "cosmology",
+        "multiverse",
+        "quantum-mechanics",
+        "mathematics"
+      ],
+      "title": "Infinite space does not guarantee an infinite number of exact copies of you",
+      "snippet": "Whether you exist in a parallel universe depends on a battle between two different sizes of infinity.",
+      "body": [
+        "Astrophysicist Ethan Siegel points out a common misconception about the multiverse: people assume an infinitely large universe automatically means endless identical copies of ourselves exist. However, in mathematics, some infinities are vastly larger than others.",
+        "To get an exact duplicate of you, the volume of space must grow faster than the total number of possible quantum particle configurations. If quantum possibilities grow at a larger order of infinity than the physical volume of the multiverse, you remain truly unique—even across an infinite expanse of space."
+      ],
+      "more": [
+        "In quantum physics, any system of particles has a finite but astronomically large number of potential quantum outcomes. As you add more particles and interactions, the number of possible configurations grows exponentially.",
+        "For identical copies of an entire observable universe to exist, the physical space containing parallel universes must be truly infinite, but it also must exceed the combinatorial possibilities of quantum states. If the space is 'countably infinite' while the quantum possibilities scale at a higher order of infinity, the probability of finding an identical arrangement of particles drops to zero.",
+        "This mathematical nuance reframes how we think about cosmological infinities: simply saying space is infinite isn't enough to prove that everything that can happen does happen infinitely many times."
+      ],
+      "source": {
+        "id": "big-think",
+        "name": "Big Think",
+        "url": "https://bigthink.com/starts-with-a-bang/how-many-copies-in-the-multiverse/"
+      },
+      "wiki": "Multiverse",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ideas-infinite-space-does-not-guarantee-an-infinite-nu.webp",
+        "credit": "bigthink.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ideas-perception-is-shaped-by-the-physical-skills-of-y",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-24",
+      "style": "idea",
+      "tags": [
+        "cognitive-science",
+        "philosophy",
+        "embodied-cognition",
+        "skateboarding",
+        "perception"
+      ],
+      "title": "Perception is shaped by the physical skills of your body",
+      "snippet": "We don't just passively look at the world—our physical habits actively program what we notice and imagine.",
+      "body": [
+        "In a essay for Psyche, researchers introduce the concept of the 'skater’s eye' to explain embodied cognition. When an architect, a sculptor, and a skateboarder stand in front of the same courthouse, they do not see the same place. The skater perceives ledges, steps, and handrails as 'affordances'—opportunities for action shaped by their physical skill set.",
+        "Your brain's visual processing is deeply linked to your body's capabilities. You can deploy this insight by recognizing that picking up a new physical discipline doesn't just build muscle; it alters the fundamental perceptual filter through which you view your surroundings."
+      ],
+      "more": [
+        "The concept traces back to psychological theories of affordances pioneered by James J. Gibson, combined with philosopher Cecilia Heyes’s idea of 'cognitive gadgets.' Cognitive gadgets are specialized mental mechanisms shaped not by genetic evolution, but by cultural evolution and social learning. Learning to see the world like a skater requires intense, risky physical activity alongside social observation.",
+        "Just as learning to read rewires the visual cortex to recognize letters as language, physical training rewires the brain to interpret physical structures as invitations to act. The cognitive activity of evaluating a space isn't happening purely inside the skull—it extends into the body, the tool (the skateboard), and the environment itself.",
+        "This embodied perspective counters the traditional view of the mind as an isolated computer processor that simply receives raw data from the eyes. Instead, what you see is bound to what your body knows how to do."
+      ],
+      "source": {
+        "id": "psyche",
+        "name": "Psyche",
+        "url": "https://psyche.co/ideas/what-does-it-take-to-see-the-world-with-a-skaters-eye"
+      },
+      "wiki": "Embodied_cognition",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ideas-perception-is-shaped-by-the-physical-skills-of-y.jpg",
+        "credit": "psyche.co"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "ideas-quantum-supremacy-is-a-milestone-but-quantum-adv",
+      "topic": "ideas",
+      "kind": "news",
+      "published": "2026-12-24",
+      "style": "idea",
+      "tags": [
+        "quantum-computing",
+        "tech",
+        "physics",
+        "computer-science"
+      ],
+      "title": "Quantum supremacy is a milestone, but quantum advantage is what actually matters",
+      "snippet": "Solving an arbitrary math problem faster than a supercomputer means little until it solves a real-world problem.",
+      "body": [
+        "As Ethan Siegel explains on Big Think, quantum computing hype often conflates 'quantum supremacy' with 'quantum advantage.' Supremacy simply means a quantum device performed a specific calculation—often artificial and useless—faster than a classical computer.",
+        "Quantum advantage, by contrast, occurs only when a quantum computer performs a practical, real-world task faster or more efficiently than any classical machine. Until a quantum processor tackles real chemistry, cryptography, or logistics problems better than classical hardware, the technology remains fundamentally experimental."
+      ],
+      "more": [
+        "Classical computers process binary bits that exist deterministically as 0 or 1. Quantum computers rely on qubits, which leverage quantum superposition to exist in an intermediate combination of both states while operations take place. It is only upon final measurement that the qubit collapses into a definite 0 or 1.",
+        "While this mathematical property allows quantum systems to process certain complex problem spaces simultaneously, managing qubits is notoriously difficult. Systems suffer from decoherence—noise from the surrounding environment that collapses the quantum state prematurely.",
+        "Demonstrating supremacy often involves custom, contrived tasks like sampling random quantum circuits specifically designed to defeat classical algorithms. Reaching quantum advantage requires fault-tolerant error correction and thousands of stable qubits working in harmony on practical algorithms like Shor's or Grover's."
+      ],
+      "source": {
+        "id": "big-think",
+        "name": "Big Think",
+        "url": "https://bigthink.com/starts-with-a-bang/quantum-supremacy-explained/"
+      },
+      "wiki": "Quantum_supremacy",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/ideas-quantum-supremacy-is-a-milestone-but-quantum-adv.png",
+        "credit": "bigthink.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "f1-guenther-steiner-roasts-toto-wolff-over-a-used-f",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "news",
+      "tags": [
+        "formula-1",
+        "toto-wolff",
+        "guenther-steiner",
+        "fia"
+      ],
+      "title": "Guenther Steiner roasts Toto Wolff over a used F1 engine piston gift",
+      "snippet": "Toto Wolff presented an uncleaned piston to FIA president Mohammed Ben Sulayem, drawing sharp criticism from former Haas team principal Guenther Steiner.",
+      "body": [
+        "At the FIA Prize Giving ceremony in Shanghai, Mercedes team boss Toto Wolff presented FIA President Mohammed Ben Sulayem with an uncleaned, used engine piston from George Russell’s winning 2025 Singapore Grand Prix car. Wolff included an inscription thanking the FIA chief for making the season anything but boring.",
+        "Former Haas team boss Guenther Steiner did not mince words when reviewing the moment on The Red Flags Podcast, calling the gesture a publicity stunt designed to curry political favour rather than a genuine act of sportsmanship."
+      ],
+      "more": [
+        "Steiner argued that if the paddock truly wanted to recognize the governing body, it should have been a joint gift from all 11 team principals rather than a solo act of self-promotion. While calling the trophy presentation a 'bullsh*t award', Steiner nevertheless praised Wolff's ruthless political instincts for pulling it off before any of his rivals thought to do so.",
+        "Despite mocking the stage routine, Steiner acknowledged that the FIA handled several mid-season adjustments effectively in 2026, praising quick refinements to energy deployment and approval of the upcoming 2030 V8 engine framework.",
+        "However, Steiner pointed out that execution on race weekends remains sloppy. He pointed to operational headaches across the season, including a pitlane speed measurement error in Monaco, late-season grid marshal incidents in Qatar, and a formation-lap software bug in Malaysia."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/culture/news/basically-sucking-up-to-him-guenther-steiner-roasts-toto-wolffs-used-piston-gift-to-the-fia-preside/10884313/"
+      },
+      "wiki": "Toto_Wolff",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/f1-guenther-steiner-roasts-toto-wolff-over-a-used-f.jpg",
+        "credit": "www.motorsport.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "f1-the-telemetry-case-for-fernando-alonso-as-f1-202",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "explainer",
+      "tags": [
+        "formula-1",
+        "fernando-alonso",
+        "telemetry",
+        "aston-martin"
+      ],
+      "title": "The telemetry case for Fernando Alonso as F1 2026’s third-best driver",
+      "snippet": "Despite driving an Aston Martin that was seconds off the pace, telemetry data and racecraft suggest Fernando Alonso outperformed almost the entire grid.",
+      "body": [
+        "Evaluating driver performance in a struggling car is notoriously difficult, but a deeper look into 2026 GPS telemetry suggests 45-year-old Fernando Alonso was performing at a top-three level despite finishing far down the standings.",
+        "When adjusting for the significant horsepower deficit of the 2026 Honda power unit on full-throttle circuit sectors, Alonso’s qualifying laps at Sepang, Singapore, and Austin theoretically put him on par with top-four machinery. His performance gap over teammate Lance Stroll was also his widest in four seasons together."
+      ],
+      "more": [
+        "Beyond raw qualifying speed, Alonso demonstrated unmatched racecraft throughout the season. Highlights included carving from 17th to 10th on the opening lap in Melbourne and 18th to 9th in Shanghai using sheer positioning instinct in a car that inherently lacked straight-line pace.",
+        "Alonso also exploited complex energy management dynamics under the 2026 regulations. He regularly manipulated tow distances and engine boost modes to drag himself along with faster cars ahead while denying boost availability to chasing rivals.",
+        "While driver rankings often penalize drivers for team radio outbursts or mid-race frustration, peak capability across variable car characteristics remains Alonso's strongest suit, adapting faster to handling quirks than anyone else on the grid short of Max Verstappen."
+      ],
+      "source": {
+        "id": "f1-the-race",
+        "name": "The Race",
+        "url": "https://www.the-race.com/formula-1/why-alonsos-actually-f1-2026s-third-best-driver/"
+      },
+      "wiki": "Fernando_Alonso",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/f1-the-telemetry-case-for-fernando-alonso-as-f1-202.jpg",
+        "credit": "www.the-race.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    },
+    {
+      "id": "f1-why-honda-s-unique-f1-engine-tech-collapsed-unde",
+      "topic": "f1",
+      "kind": "news",
+      "published": "2026-12-26",
+      "style": "explainer",
+      "tags": [
+        "formula-1",
+        "engineering",
+        "honda",
+        "motorsport"
+      ],
+      "title": "Why Honda’s unique F1 engine tech collapsed under the 2026 rules",
+      "snippet": "After dominant championship runs with Red Bull, Honda suffered a 50% retirement rate with Aston Martin in 2026. Here is the technical reason why their secret weapon stopped working.",
+      "body": [
+        "Honda's first year powering Aston Martin was a disaster, finishing ahead of only Cadillac with a 50% DNF rate across the season. The primary culprit was a fundamental breakdown in their proprietary combustion technology, which had previously yielded multiple world championships with Red Bull.",
+        "Under the previous engine cycle, Honda mastered rapid combustion using pre-chamber jet ignition and custom 3D-printed steel pistons with specialized cooling channels. This allowed precise thermal control for partial self-ignition in the main chamber without engine knocking. However, regulatory shifts in 2026 drastically altered fuel flow limits, reduced compression ratios, and banned cylinder pressure sensors, wiping out Honda's thermal sweet spot entirely."
+      ],
+      "more": [
+        "Chief engineer Shintaro Orihara explained that Honda tried using its proven rapid combustion setup as a baseline for the 2026 regulations, but poor ignition characteristics immediately left them behind rival power unit manufacturers. Without the MGU-H to assist the turbocharger and lacking real-time data from banned pressure sensors, controlling rapid combustion under leaner fuel flows became nearly impossible.",
+        "To fix the deficit, Honda brought hardware revisions to the turbocharger and internal engine components during the season using ADUO tokens. However, Orihara acknowledged these changes offered minimal relative performance gains because competing manufacturers were using their own tokens to advance at an equal pace.",
+        "Honda is currently developing a completely new combustion concept on dyno single-cylinder testbeds, targeting an introduction during the 2027 season. The manufacturer admits there are no quick fixes in Formula 1 when starting from a flawed baseline."
+      ],
+      "source": {
+        "id": "f1-motorsport-com",
+        "name": "Motorsport.com",
+        "url": "https://www.motorsport.com/f1/news/honda-reveals-why-its-unique-technology-no-longer-worked-under-f1s-new-rules/10884961/"
+      },
+      "wiki": "Formula_One_engines",
+      "lang": "en",
+      "image": {
+        "src": "editions/2026-12-26/f1-why-honda-s-unique-f1-engine-tech-collapsed-unde.jpg",
+        "credit": "www.motorsport.com"
+      },
+      "minutes": 1,
+      "added": "2026-12-26"
+    }
+  ]
+}

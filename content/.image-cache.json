@@ -724,5 +724,21 @@
     "credit": "File:NapervilleWoodridgeGraphic.jpg"
   },
   "v2:en:Prefix_sum": null,
-  "og:http://chunkofcoal.com/posts/gpu-json/": null
+  "og:http://chunkofcoal.com/posts/gpu-json/": null,
+  "v2:en:Waukesha,_Wisconsin": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Old_Waukesha_County_Courthouse_-_corner_view_2012.jpg/1280px-Old_Waukesha_County_Courthouse_-_corner_view_2012.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Old_Waukesha_County_Courthouse_-_corner_view_2012.jpg"
+  },
+  "v2:en:Portsmouth,_New_Hampshire": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Portsmouth%2C_NH.jpg/1280px-Portsmouth%2C_NH.jpg?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Portsmouth,_NH.jpg"
+  },
+  "v2:en:Houdini_(software)": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/SideFX_Houdini_21_user_interface%2C_example_0.png/1280px-SideFX_Houdini_21_user_interface%2C_example_0.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:SideFX_Houdini_21_user_interface,_example_0.png"
+  },
+  "v2:en:Terragen": {
+    "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/TG2_Deep_UI.png/330px-TG2_Deep_UI.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:TG2_Deep_UI.png"
+  }
 }

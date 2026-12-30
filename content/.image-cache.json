@@ -740,5 +740,10 @@
   "v2:en:Terragen": {
     "url": "https://thumb.wikimedia.org/wikipedia/en/thumb/a/ab/TG2_Deep_UI.png/330px-TG2_Deep_UI.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
     "credit": "File:TG2_Deep_UI.png"
+  },
+  "v2:en:Ryzen_Threadripper": null,
+  "v2:en:Blender_(software)": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Blender_4.5.1_startup_screen.png/1280px-Blender_4.5.1_startup_screen.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail",
+    "credit": "File:Blender_4.5.1_startup_screen.png"
   }
 }
